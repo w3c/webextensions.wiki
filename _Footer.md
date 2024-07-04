@@ -1,0 +1,1 @@
+[Home](https://github.com/w3c/webextensions/wiki/Home)
