@@ -17,3 +17,4 @@ Logistics for our previous in-person events has been a bit higgledy-piggledy. To
 | Name                     | Affiliation       | Days                 | 
 | ------------------------ | ----------------- | -------------------- |
 | Simeon Vincent           | Mozilla           | Monday - Friday      |
+| Kiara Rose               | Apple             | Monday - Friday      |
