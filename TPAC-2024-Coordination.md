@@ -4,3 +4,16 @@ Logistics for our previous in-person events has been a bit higgledy-piggledy. To
 
 * [Main TPAC 2024 site](https://www.w3.org/2024/09/TPAC/)
 * [Registration](https://www.w3.org/register/tpac2024)
+
+## Scheduled activities
+
+* Monday
+* Tuesday
+* Thursday
+* Friday
+
+## Attendees
+
+| Name                     | Affiliation       | Days                 | 
+| ------------------------ | ----------------- | -------------------- |
+| Simeon Vincent           | Mozilla           | Monday - Friday      |
