@@ -7,7 +7,7 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 
 ## Schedule
 
-* Monday, Room 1, 11:00 - 12:30 and 16:30 - 18:00
+* Monday, Room 1, 09:00 - 12:30
 * Tuesday, Room 2, all day
 * Thursday, Room 3, 11:00 - 12:30 and then 16:30 - 18:00
 * Friday, Room 3, all day
@@ -15,9 +15,9 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 
 | Start | Monday | Tuesday | Wednesday | Thursday | Friday |
 | ----- | ------ | ------- | --------- | -------- | ------ |
-| 09:00 | ❌      | ✅      | ❓        | ❌       | ✅      |
-| 09:30 | ❌      | ✅      | ❓        | ❌       | ✅      |
-| 10:00 | ❌      | ✅      | ❓        | ❌       | ✅      |
+| 09:00 | ✅      | ✅      | ❓        | ❌       | ✅      |
+| 09:30 | ✅      | ✅      | ❓        | ❌       | ✅      |
+| 10:00 | ✅      | ✅      | ❓        | ❌       | ✅      |
 | 10:30 | break   | break  | break     | break    | break   |
 | 11:00 | ✅      | ✅      | ❓        | ✅       | ✅      |
 | 11:30 | ✅      | ✅      | ❓        | ✅       | ✅      |
@@ -30,9 +30,9 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 | 15:00 | ❌      | ✅      | ❓        | ❌       | ✅      |
 | 15:30 | ❌      | ✅      | ❓        | ❌       | ✅      |
 | 16:00 | break   | break   | break    | break    | break   |
-| 16:30 | ✅      | ✅      | ❓        | ✅       | ✅      |
-| 17:00 | ✅      | ✅      | ❓        | ✅       | ✅      |
-| 17:30 | ✅      | ✅      | ❓        | ✅       | ✅      |
+| 16:30 | ❌      | ✅      | ❓        | ✅       | ✅      |
+| 17:00 | ❌      | ✅      | ❓        | ✅       | ✅      |
+| 17:30 | ❌      | ✅      | ❓        | ✅       | ✅      |
 | 18:00 | EOD     | EOD     | EOD      | EOD      | EOD     |
 
 
