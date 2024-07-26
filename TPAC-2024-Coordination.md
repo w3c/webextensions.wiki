@@ -41,3 +41,4 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 | Name                     | Affiliation       | Days                 | 
 | ------------------------ | ----------------- | -------------------- |
 | Simeon Vincent           | Mozilla           | Monday - Friday      |
+| Timothy Hatcher          | Apple             | Monday (remote), Tuesday - Friday (in-person) |
