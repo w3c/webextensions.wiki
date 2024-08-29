@@ -7,10 +7,10 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 
 ## Schedule
 
-* Monday, Room 1, 09:00 - 12:30
-* Tuesday, Room 2, all day
-* Thursday, Room 3, 11:00 - 12:30 and then 16:30 - 18:00
-* Friday, Room 3, all day
+* Monday, Room 1, 09:00 – 12:30 ([w3 calendar event](https://www.w3.org/events/meetings/f000ded1-5f74-4eb4-ac91-2328c44bb90a/))
+* Tuesday, Room 2, all day ([w3 calendar event](https://www.w3.org/events/meetings/9ded3543-e2cd-4dec-92ed-85df81ef110c/))
+* Thursday, Room 3, 11:00 – 12:30 ([w3 calendar event](https://www.w3.org/events/meetings/3abb0d62-fb42-4d03-847f-d57393c85607/)) and then 16:30 – 18:00 ([w3 calendar event](https://www.w3.org/events/meetings/6a6be196-75d1-4a1f-95a5-bb9d37ea93dd/))
+* Friday, Room 3, all day ([w3 calendar event](https://www.w3.org/events/meetings/ef263e93-a81e-42cb-91f6-7a75a43d94d8/))
 
 
 | Start | Monday | Tuesday | Wednesday | Thursday | Friday |
