@@ -44,3 +44,4 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 | Timothy Hatcher          | Apple             | Monday (remote), Tuesday - Friday (in-person) |
 | David Johnson            | Apple             | Monday - Friday      |
 | Rob Wu                   | Mozilla           | Monday - Friday      |
+| Oliver Dunk              | Google            | Monday - Friday      |
