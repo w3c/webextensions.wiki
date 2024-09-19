@@ -69,14 +69,14 @@ TODO
   <tr> <th align=left>Other notes</th>  <td>Other groups will use the room after lunch. <br>We are in Catalina 2 on Tuesday.</td></tr>
 </table>
 
-#### 9:00 AM - 10:30 AM
+<h4>9:00 AM - 10:30 AM</h4>
 
 * [15 min] Kickoff - Review the week’s agenda & format
 * [15 min] Topic discussion
 * [30 min] Native messaging
 * [30 min] postMessage() replacement (#77, #78)
 
-#### 11:00 AM - 12:30 PM
+<h4>11:00 AM - 12:30 PM</h4>
 
 * [30 min] API development, rollout, and launching
 * [30 min] API Inconsistencies 
@@ -146,20 +146,17 @@ _Add interesting looking breakouts here_
 ### Thursday
 
 <table>
-  <tr> <th align=left>Location</th>   <td>Your hotel room?</td> </tr>
+  <tr> <th align=left>Location</th>   <td>Catalina 7, Lower Level -1</td> </tr>
   <tr> <th align=left>Time</th>       <td>
                                         8:00 AM - 9:00 AM (<a href="https://www.w3.org/events/meetings/a97adab8-e1ae-4a2b-85cf-e6b6d3d35f00/20240926T080000/">calendar</a>)<br>
                                         11:00 AM - 12:30 PM (<a href="https://www.w3.org/events/meetings/3abb0d62-fb42-4d03-847f-d57393c85607/">calendar</a>)<br>
                                         4:30 PM - 6:00 PM (<a href="https://www.w3.org/events/meetings/6a6be196-75d1-4a1f-95a5-bb9d37ea93dd/">calendar</a>)
-</td> </tr>
                                       </td> </tr>
-  <tr> <th align=left>Duration</th>   <td>60 minutes</td> </tr>
-
 </table>
 
 #### 8:00 AM - 9:00 AM - WECG Meeting
 
-
+This is our regularly scheduled WECG Meeting. We do not (currently) The agenda 
 
 #### 11:00 AM - 12:30 PM
 
@@ -219,3 +216,4 @@ _Add interesting looking breakouts here_
 | Rob Wu                   | Mozilla           | Monday - Friday                               |
 | Simeon Vincent           | Mozilla           | Monday - Friday                               |
 | Tomislav Jovanovic       | Mozilla           | Monday - Friday                               |
+
