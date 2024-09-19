@@ -206,16 +206,16 @@ _Add interesting looking breakouts here_
 
 ## Attendees
 
-| Name                     | Affiliation       | Days                 |
-| ------------------------ | ----------------- | -------------------- |
-| Simeon Vincent           | Mozilla           | Monday - Friday      |
-| Rob Wu                   | Mozilla           | Monday - Friday      |
-| Tomislav Jovanovic       | Mozilla           | Monday - Friday      |
+| Name                     | Affiliation       | Days                                          |
+| ------------------------ | ----------------- | --------------------------------------------- |
+| Brian Weinstein          | Apple             | Monday - Friday                               |
+| David Johnson            | Apple             | Monday - Friday                               |
+| Elijah Sawyers           | Apple             | Monday - Friday                               |
 | Timothy Hatcher          | Apple             | Monday (remote), Tuesday - Friday (in-person) |
-| David Johnson            | Apple             | Monday - Friday      |
-| Brian Weinstein          | Apple             | Monday - Friday      |
-| Elijah Sawyers           | Apple             | Monday - Friday      |
-| Oliver Dunk              | Google            | Monday - Friday      |
-| Devlin Cronin            | Google            | Monday - Friday      |
-| Mukul P.                 | Microsoft         | Monday - Friday (remote, mornings) |
-| Mohamed Elgendi          | Malwarebytes      | Monday - Friday      |
+| Devlin Cronin            | Google            | Monday - Friday                               |
+| Oliver Dunk              | Google            | Monday - Friday                               |
+| Mohamed Elgendi          | Malwarebytes      | Monday - Friday                               |
+| Mukul P.                 | Microsoft         | Monday - Friday (remote, mornings)            |
+| Rob Wu                   | Mozilla           | Monday - Friday                               |
+| Simeon Vincent           | Mozilla           | Monday - Friday                               |
+| Tomislav Jovanovic       | Mozilla           | Monday - Friday                               |
