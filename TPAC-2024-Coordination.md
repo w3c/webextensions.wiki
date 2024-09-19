@@ -52,16 +52,22 @@ Simeon (@dotproto) is still working on the agenda. If you'd like to suggest chan
 
 TODO
 
+* [ ] Restructure days to reduce the number of H3 headers
 * [ ] Identify topic leads
 * [ ] Reach out to topic leads to provide more instructions
 
-### Monday, Slot 1
+### Monday
 
 <table>
   <tr> <th align=left>Location</th>   <td>Catalina 7, Lower Level -1</td> </tr>
+  <tr> <th align=left></th>   <td>Catalina 7, Lower Level -1</td> </tr>
   <tr> <th align=left>Start time</th> <td>9:00 AM - 10:30 AM (<a href="https://www.w3.org/events/meetings/f000ded1-5f74-4eb4-ac91-2328c44bb90a/">calendar</a>)</td> </tr>
   <tr> <th align=left>Duration</th>   <td>90 minutes</td> </tr>
 </table>
+
+#### Slot 1
+
+
 
 * [15 min] Kickoff - Review the week’s agenda & format
 * [15 min] Topic discussion
