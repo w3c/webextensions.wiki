@@ -60,37 +60,25 @@ TODO
 
 <table>
   <tr> <th align=left>Location</th>   <td>Catalina 7, Lower Level -1</td> </tr>
-  <tr> <th align=left></th>   <td>Catalina 7, Lower Level -1</td> </tr>
-  <tr> <th align=left>Start time</th> <td>9:00 AM - 10:30 AM (<a href="https://www.w3.org/events/meetings/f000ded1-5f74-4eb4-ac91-2328c44bb90a/">calendar</a>)</td> </tr>
+  <tr> <th align=left>Sessions</th>   <td>
+                                        9:00 AM - 10:30 AM (<a href="https://www.w3.org/events/meetings/f000ded1-5f74-4eb4-ac91-2328c44bb90a/">calendar</a>)<br>
+                                        11:00 - 12:30 AM (<a href="https://www.w3.org/events/meetings/f000ded1-5f74-4eb4-ac91-2328c44bb90a/">calendar</a>)
+                                      </td></tr>
   <tr> <th align=left>Duration</th>   <td>90 minutes</td> </tr>
 </table>
 
-#### Slot 1
-
-
+#### 9:00 AM - 10:30 AM
 
 * [15 min] Kickoff - Review the week’s agenda & format
 * [15 min] Topic discussion
 * [30 min] Native messaging
 * [30 min] postMessage() replacement (#77, #78)
 
-### Monday, Slot 2
-
-<table>
-  <tr> <th align=left>Location</th>   <td>Catalina 7, Lower Level -1</td> </tr>
-  <tr> <th align=left>Start time</th> <td>11:00 AM - 12:30 AM (<a href="https://www.w3.org/events/meetings/f000ded1-5f74-4eb4-ac91-2328c44bb90a/">calendar</a>)</td> </tr>
-  <tr> <th align=left>Duration</th>   <td>90 minutes</td> </tr>
-</table>
+#### 11:00 AM - 12:30 PM
 
 * [30 min] API development, rollout, and launching
 * [30 min] API Inconsistencies 
 * [30 min] User gestures in async event handlers
-
-### Monday, Slot 3
-_No meeting_
-
-### Monday, Slot 4
-_No meeting_
 
 ### Tuesday, Slot 1
 
