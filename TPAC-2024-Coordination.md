@@ -61,12 +61,12 @@ TODO
 ### Monday
 
 <table>
-  <tr> <th align=left>Location</th>   <td>Catalina 7, Lower Level -1</td> </tr>
-  <tr> <th align=left>Sessions</th>   <td>
-                                        9:00 AM - 10:30 AM (<a href="https://www.w3.org/events/meetings/f000ded1-5f74-4eb4-ac91-2328c44bb90a/">calendar</a>)<br>
-                                        11:00 - 12:30 AM (<a href="https://www.w3.org/events/meetings/f000ded1-5f74-4eb4-ac91-2328c44bb90a/">calendar</a>)
-                                      </td></tr>
-  <tr> <th align=left>Duration</th>   <td>90 minutes</td> </tr>
+  <tr> <th align=left>Location</th>     <td>Catalina 7, Lower Level -1</td> </tr>
+  <tr> <th align=left>Sessions</th>     <td>
+                                          9:00 AM - 10:30 AM (<a href="https://www.w3.org/events/meetings/f000ded1-5f74-4eb4-ac91-2328c44bb90a/">calendar</a>)<br>
+                                          11:00 - 12:30 AM
+                                        </td></tr>
+  <tr> <th align=left>Other notes</th>  <td>Other groups will use the room after lunch. <br>We are in Catalina 2 on Tuesday.</td></tr>
 </table>
 
 #### 9:00 AM - 10:30 AM
@@ -82,107 +82,91 @@ TODO
 * [30 min] API Inconsistencies 
 * [30 min] User gestures in async event handlers
 
-### Tuesday, Slot 1
+### Tuesday
 
 <table>
-  <tr> <th align=left>Location</th>   <td>Catalina 2, Lower Level -1</td> </tr>
-  <tr> <th align=left>Time</th>       <td>9:00 AM - 10:30 AM (<a href="https://www.w3.org/events/meetings/9ded3543-e2cd-4dec-92ed-85df81ef110c/">calendar</a>)</td> </tr>
-  <tr> <th align=left>Duration</th>   <td>90 minutes</td> </tr>
+  <tr> <th align=left>Location</th> <td>Catalina 2, Lower Level -1</td> </tr>
+  <tr> <th align=left>Sessions</th> <td>
+                                      9:00 AM - 10:30 AM (<a href="https://www.w3.org/events/meetings/9ded3543-e2cd-4dec-92ed-85df81ef110c/">calendar</a>)<br>
+                                      11:00 AM - 12:30 PM<br>
+                                      2:00 PM - 4:00 PM<br>
+                                      4:30 PM - 6:00 PM
+                                    </td> </tr>
 </table>
+
+#### 9:00 AM - 10:30 AM
 
 * [5 min] Agenda review
 * [25 min] Converting to a working group
 * [60 min] Community prioritization of medium-scoped features we've all agreed are reasonable (Oliver)
 
-### Tuesday, Slot 2
-
-<table>
-  <tr> <th align=left>Location</th>   <td>Catalina 2, Lower Level -1</td> </tr>
-  <tr> <th align=left>Time</th>       <td>11:00 AM - 12:30 PM (<a href="https://www.w3.org/events/meetings/9ded3543-e2cd-4dec-92ed-85df81ef110c/">calendar</a>)</td> </tr>
-  <tr> <th align=left>Duration</th>   <td>90 minutes</td> </tr>
-</table>
+#### 11:00 AM - 12:30 PM
 
 * [90 min] Leads sync (closed session)
 
-### Tuesday, Slot 3
-
-<table>
-  <tr> <th align=left>Location</th>   <td>Catalina 2, Lower Level -1</td> </tr>
-  <tr> <th align=left>Time</th>       <td>2:00 PM - 4:00 PM (<a href="https://www.w3.org/events/meetings/9ded3543-e2cd-4dec-92ed-85df81ef110c/">calendar</a>)</td> </tr>
-  <tr> <th align=left>Duration</th>   <td>120 minutes</td> </tr>
-</table>
+#### 2:00 PM - 4:00 PM
 
 * [30 min] Declarative cosmetic rules (#362)
 * [30 min] TBD
 * [30 min] TBD
 * [30 min] TBD
 
-### Tuesday, Slot 4
-
-<table>
-  <tr> <th align=left>Location</th>   <td>Catalina 2, Lower Level -1</td> </tr>
-  <tr> <th align=left>Time</th>       <td>4:30 PM - 6:00 PM (<a href="https://www.w3.org/events/meetings/9ded3543-e2cd-4dec-92ed-85df81ef110c/">calendar</a>)</td> </tr>
-  <tr> <th align=left>Duration</th>   <td>90 minutes</td> </tr>
-</table>
+#### 4:30 PM - 6:00 PM
 
 * [90 min] Issue triage & backlog cleanup
 
-### Wednesday, Session 1
+### Wednesday
+
+Breakouts! See the full schedule here: https://www.w3.org/2024/09/TPAC/breakouts.html
+
+#### Session 1
 
 _Add interesting looking breakouts here_
 
-### Wednesday, Session 2
+#### Session 2
 
 _Add interesting looking breakouts here_
 
-### Wednesday, Session 3
+#### Session 3
 
 _Add interesting looking breakouts here_
 
-### Wednesday, Session 4
+#### Session 4
 
 _Add interesting looking breakouts here_
 
-### Wednesday, Session 5
+#### Session 5
 
 _Add interesting looking breakouts here_
 
-### Wednesday, Session 6
+#### Session 6
 
 _Add interesting looking breakouts here_
 
-### Thursday, WECG Meeting
+### Thursday
 
 <table>
   <tr> <th align=left>Location</th>   <td>Your hotel room?</td> </tr>
-  <tr> <th align=left>Time</th>       <td>8:00 AM - 9:00 AM (<a href="https://www.w3.org/events/meetings/9ded3543-e2cd-4dec-92ed-85df81ef110c/">calendar</a>)</td> </tr>
+  <tr> <th align=left>Time</th>       <td>
+                                        8:00 AM - 9:00 AM (<a href="https://www.w3.org/events/meetings/a97adab8-e1ae-4a2b-85cf-e6b6d3d35f00/20240926T080000/">calendar</a>)<br>
+                                        11:00 AM - 12:30 PM (<a href="https://www.w3.org/events/meetings/3abb0d62-fb42-4d03-847f-d57393c85607/">calendar</a>)<br>
+                                        4:30 PM - 6:00 PM (<a href="https://www.w3.org/events/meetings/6a6be196-75d1-4a1f-95a5-bb9d37ea93dd/">calendar</a>)
+</td> </tr>
+                                      </td> </tr>
   <tr> <th align=left>Duration</th>   <td>60 minutes</td> </tr>
+
 </table>
 
-### Thursday, Slot 1
-_No meeting_
+#### 8:00 AM - 9:00 AM - WECG Meeting
 
-### Thursday, Slot 2
 
-<table>
-  <tr> <th align=left>Location</th>   <td>Catalina 7, Lower Level -1</td> </tr>
-  <tr> <th align=left>Time</th>       <td>11:00 AM - 12:30 PM (<a href="https://www.w3.org/events/meetings/9ded3543-e2cd-4dec-92ed-85df81ef110c/">calendar</a>)</td> </tr>
-  <tr> <th align=left>Duration</th>   <td>90 minutes</td> </tr>
-</table>
+
+#### 11:00 AM - 12:30 PM
 
 * [5 min] Agenda review
 * [85 min] Issue triage & backlog grooming
 
-### Thursday, Slot 3
-_No meeting_
-
-### Thursday, Slot 4
-
-<table>
-  <tr> <th align=left>Location</th>   <td>Catalina 7, Lower Level -1</td> </tr>
-  <tr> <th align=left>Time</th>       <td>4:30 PM - 6:00 PM (<a href="https://www.w3.org/events/meetings/9ded3543-e2cd-4dec-92ed-85df81ef110c/">calendar</a>)</td> </tr>
-  <tr> <th align=left>Duration</th>   <td>90 minutes</td> </tr>
-</table>
+#### 4:30 PM - 6:00 PM
 
 * [30 min] WebExtensions integration into Web Platform Test
 * [30 min] WebExtrensions permission model
@@ -191,44 +175,31 @@ _No meeting_
 
 * [30 min] `browser` namespace
 
-### Friday, Slot 1
+### Friday
 
 <table>
   <tr> <th align=left>Location</th>   <td>Catalina 7, Lower Level -1</td> </tr>
-  <tr> <th align=left>Time</th>       <td>9:00 AM - 10:30 AM (<a href="https://www.w3.org/events/meetings/9ded3543-e2cd-4dec-92ed-85df81ef110c/">calendar</a>)</td> </tr>
-  <tr> <th align=left>Duration</th>   <td>90 minutes</td> </tr>
+  <tr> <th align=left>Time</th>       <td>
+                                        9:00 AM - 10:30 AM (<a href="https://www.w3.org/events/meetings/ef263e93-a81e-42cb-91f6-7a75a43d94d8/">calendar</a>)
+                                        11:00 AM - 12:30 PM<br>
+                                        2:00 PM - 4:00 PM<br>
+                                      </td> </tr>
 </table>
+
+#### 9:00 AM - 10:30 AM
 
 * [5 min] Agenda review
 * [95 min] WebExtensions integration into Web Platform Test
 
-### Friday, Slot 2
-
-<table>
-  <tr> <th align=left>Location</th>   <td>Catalina 7, Lower Level -1</td> </tr>
-  <tr> <th align=left>Time</th>       <td>11:00 AM - 12:30 PM (<a href="https://www.w3.org/events/meetings/9ded3543-e2cd-4dec-92ed-85df81ef110c/">calendar</a>)</td> </tr>
-  <tr> <th align=left>Duration</th>   <td>90 minutes</td> </tr>
-</table>
+#### 11:00 AM - 12:30 PM
 
 * [90 min] WebExtensions Specification
 
-### Friday, Slot 3
-
-<table>
-  <tr> <th align=left>Location</th>   <td>Catalina 7, Lower Level -1</td> </tr>
-  <tr> <th align=left>Time</th>       <td>2:00 PM - 4:00 PM (<a href="https://www.w3.org/events/meetings/9ded3543-e2cd-4dec-92ed-85df81ef110c/">calendar</a>)</td> </tr>
-  <tr> <th align=left>Duration</th>   <td>120 minutes</td> </tr>
-</table>
+#### 2:00 PM - 4:00 PM
 
 * [120 min] TBD
 
-### Friday, Slot 4
-
-<table>
-  <tr> <th align=left>Location</th>   <td>Catalina 7, Lower Level -1</td> </tr>
-  <tr> <th align=left>Time</th>       <td>4:30 PM - 6:00 PM (<a href="https://www.w3.org/events/meetings/9ded3543-e2cd-4dec-92ed-85df81ef110c/">calendar</a>)</td> </tr>
-  <tr> <th align=left>Duration</th>   <td>90 minutes</td> </tr>
-</table>
+#### 4:30 PM - 6:00 PM
 
 * [90 min] TBD
 
