@@ -69,7 +69,7 @@ TODO
   <tr> <th align=left>Other notes</th>  <td>Other groups will use the room after lunch. <br>We are in Catalina 2 on Tuesday.</td></tr>
 </table>
 
-<h4>9:00 AM - 10:30 AM</h4>
+<h4 id="monday-9am">9:00 AM - 10:30 AM (mon)</h4>
 
 * [15 min] Kickoff - Review the week’s agenda & format
 * [15 min] Topic discussion
