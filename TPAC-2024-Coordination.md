@@ -69,14 +69,14 @@ TODO
   <tr> <th align=left>Other notes</th>  <td>Other groups will use the room after lunch. <br>We are in Catalina 2 on Tuesday.</td></tr>
 </table>
 
-<h4 id="monday-9am">9:00 AM - 10:30 AM (mon)</h4>
+#### 9:00 AM - 10:30 AM <a id=m9></a>
 
 * [15 min] Kickoff - Review the week’s agenda & format
 * [15 min] Topic discussion
 * [30 min] Native messaging
 * [30 min] postMessage() replacement (#77, #78)
 
-<h4>11:00 AM - 12:30 PM</h4>
+#### 11:00 AM - 12:30 PM <a id=m11></a>
 
 * [30 min] API development, rollout, and launching
 * [30 min] API Inconsistencies 
@@ -94,24 +94,24 @@ TODO
                                     </td> </tr>
 </table>
 
-#### 9:00 AM - 10:30 AM
+#### 9:00 AM - 10:30 AM <a id=t9></a>
 
 * [5 min] Agenda review
 * [25 min] Converting to a working group
 * [60 min] Community prioritization of medium-scoped features we've all agreed are reasonable (Oliver)
 
-#### 11:00 AM - 12:30 PM
+#### 11:00 AM - 12:30 PM <a id=t11></a>
 
 * [90 min] Leads sync (closed session)
 
-#### 2:00 PM - 4:00 PM
+#### 2:00 PM - 4:00 PM <a id=t14></a>
 
 * [30 min] Declarative cosmetic rules (#362)
 * [30 min] TBD
 * [30 min] TBD
 * [30 min] TBD
 
-#### 4:30 PM - 6:00 PM
+#### 4:30 PM - 6:00 PM <a id=t16></a>
 
 * [90 min] Issue triage & backlog cleanup
 
@@ -154,16 +154,16 @@ _Add interesting looking breakouts here_
                                       </td> </tr>
 </table>
 
-#### 8:00 AM - 9:00 AM - WECG Meeting
+#### 8:00 AM - 9:00 AM - WECG Meeting <a id=r9></a>
 
 This is our regularly scheduled WECG Meeting. We do not (currently) The agenda 
 
-#### 11:00 AM - 12:30 PM
+#### 11:00 AM - 12:30 PM <a id=r11></a>
 
 * [5 min] Agenda review
 * [85 min] Issue triage & backlog grooming
 
-#### 4:30 PM - 6:00 PM
+#### 4:30 PM - 6:00 PM <a id=r16></a>
 
 * [30 min] WebExtensions integration into Web Platform Test
 * [30 min] WebExtrensions permission model
@@ -183,20 +183,20 @@ This is our regularly scheduled WECG Meeting. We do not (currently) The agenda
                                       </td> </tr>
 </table>
 
-#### 9:00 AM - 10:30 AM
+#### 9:00 AM - 10:30 AM <a id=f9></a>
 
 * [5 min] Agenda review
 * [95 min] WebExtensions integration into Web Platform Test
 
-#### 11:00 AM - 12:30 PM
+#### 11:00 AM - 12:30 PM <a id=f11></a>
 
 * [90 min] WebExtensions Specification
 
-#### 2:00 PM - 4:00 PM
+#### 2:00 PM - 4:00 PM <a id=f14></a>
 
 * [120 min] TBD
 
-#### 4:30 PM - 6:00 PM
+#### 4:30 PM - 6:00 PM <a id=f16></a>
 
 * [90 min] TBD
 
