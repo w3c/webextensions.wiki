@@ -13,28 +13,40 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 * Friday, Room 3, all day ([w3 calendar event](https://www.w3.org/events/meetings/ef263e93-a81e-42cb-91f6-7a75a43d94d8/))
 
 
-| Start | Monday | Tuesday | Wednesday | Thursday | Friday |
-| ----- | ------ | ------- | --------- | -------- | ------ |
-| 09:00 | ✅      | ✅      | ❓        | ❌       | ✅      |
-| 09:30 | ✅      | ✅      | ❓        | ❌       | ✅      |
-| 10:00 | ✅      | ✅      | ❓        | ❌       | ✅      |
-| 10:30 | break   | break  | break     | break    | break   |
-| 11:00 | ✅      | ✅      | ❓        | ✅       | ✅      |
-| 11:30 | ✅      | ✅      | ❓        | ✅       | ✅      |
-| 12:00 | ✅      | ✅      | ❓        | ✅       | ✅      |
-| 12:30 | lunch   | lunch  | lunch     | lunch    | lunch   |
-| 13:00 | lunch   | lunch  | lunch     | lunch    | lunch   |
-| 13:30 | lunch   | lunch  | lunch     | lunch    | lunch   |
-| 14:00 | ❌      | ✅      | ❓        | ❌       | ✅      |
-| 14:30 | ❌      | ✅      | ❓        | ❌       | ✅      |
-| 15:00 | ❌      | ✅      | ❓        | ❌       | ✅      |
-| 15:30 | ❌      | ✅      | ❓        | ❌       | ✅      |
-| 16:00 | break   | break   | break    | break    | break   |
-| 16:30 | ❌      | ✅      | ❓        | ✅       | ✅      |
-| 17:00 | ❌      | ✅      | ❓        | ✅       | ✅      |
-| 17:30 | ❌      | ✅      | ❓        | ✅       | ✅      |
-| 18:00 | EOD     | EOD     | EOD      | EOD      | EOD     |
+| Start    | Monday         | Tuesday        | Wednesday              | Thursday       | Friday         |
+| ------   | -------------- | -------------- | ---------------------- | -------------- | -------------- |
+| (Room->) | Catalina 7     | Catalina 2     |                        | Catalina 7     | Catalina 7     |
+| 08:30    | 🌇              | 🌇             | [Breakout Session 1][] | 🌇             | 🌇             |
+| 09:00    | ✅             | ✅              | [Breakout Session 1][] | ❌             | ✅             |
+| 09:30    | ✅             | ✅              | break                  | ❌             | ✅             |
+| 10:00    | ✅             | ✅              | [Breakout Session 2][] | ❌             | ✅             |
+| 10:30    | break          | break          | [Breakout Session 2][] | break          | break         |
+| 11:00    | ✅             | ✅              | [Breakout Session 3][] | ✅             | ✅             |
+| 11:30    | ✅             | ✅              | [Breakout Session 3][] | ✅             | ✅             |
+| 12:00    | ✅             | ✅              | lunch                  | ✅             | ✅             |
+| 12:30    | lunch          | lunch          | lunch                  | lunch          | lunch         |
+| 13:00    | lunch          | lunch          | [Breakout Session 4][] | lunch          | lunch         |
+| 13:30    | lunch          | lunch          | [Breakout Session 4][] | lunch          | lunch         |
+| 14:00    | ❌             | ✅              | break                  | ❌             | ✅             |
+| 14:30    | ❌             | ✅              | [Breakout Session 5][] | ❌             | ✅             |
+| 15:00    | ❌             | ✅              | [Breakout Session 5][] | ❌             | ✅             |
+| 15:30    | ❌             | ✅              | break                  | ❌             | ✅             |
+| 16:00    | break          | break          | [Breakout Session 6][] | break          | break          |
+| 16:30    | ❌             | ✅              | [Breakout Session 6][] | ✅             | ✅             |
+| 17:00    | ❌             | ✅              | [W3C Plenary][]        | ✅             | ✅             |
+| 17:30    | ❌             | ✅              | [W3C Plenary][]        | ✅             | ✅             |
+| 18:00    | EOD            | EOD            | [W3C @ 30][]           | EOD            | EOD            |
 
+
+[Breakouts]: https://www.w3.org/2024/09/TPAC/breakouts.html
+[Breakout Session 1]: https://www.w3.org/2024/09/TPAC/breakouts.html#slot1
+[Breakout Session 2]: https://www.w3.org/2024/09/TPAC/breakouts.html#slot2
+[Breakout Session 3]: https://www.w3.org/2024/09/TPAC/breakouts.html#slot3
+[Breakout Session 4]: https://www.w3.org/2024/09/TPAC/breakouts.html#slot4
+[Breakout Session 5]: https://www.w3.org/2024/09/TPAC/breakouts.html#slot5
+[Breakout Session 6]: https://www.w3.org/2024/09/TPAC/breakouts.html#slot6
+[W3C Plenary]: https://www.w3.org/2024/09/TPAC/ac-agenda.html
+[W3C @ 30]: https://www.w3.org/2024/09/TPAC/w3c-30.html
 
 ## Attendees
 
