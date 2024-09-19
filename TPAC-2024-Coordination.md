@@ -38,7 +38,7 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 
 ## Attendees
 
-| Name                     | Affiliation       | Days                 | 
+| Name                     | Affiliation       | Days                 |
 | ------------------------ | ----------------- | -------------------- |
 | Simeon Vincent           | Mozilla           | Monday - Friday      |
 | Rob Wu                   | Mozilla           | Monday - Friday      |
@@ -49,4 +49,5 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 | Elijah Sawyers           | Apple             | Monday - Friday      |
 | Oliver Dunk              | Google            | Monday - Friday      |
 | Devlin Cronin            | Google            | Monday - Friday      |
+| Mukul P.                 | Microsoft         | Monday - Friday (remote, mornings) |
 | Mohamed Elgendi          | Malwarebytes      | Monday - Friday      |
