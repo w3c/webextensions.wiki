@@ -46,7 +46,9 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 [W3C Plenary]: https://www.w3.org/2024/09/TPAC/ac-agenda.html
 [W3C @ 30]: https://www.w3.org/2024/09/TPAC/w3c-30.html
 
-## Agenda (WIP)
+## Agenda
+
+WORK IN PROGRESS
 
 Simeon (@dotproto) is still working on the agenda. If you'd like to suggest changes or discuss the current draft, please post to our Matrix channel: [#wecg:mozilla.org](https://matrix.to/#/#wecg:mozilla.org)
 
