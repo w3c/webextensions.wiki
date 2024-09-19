@@ -46,3 +46,4 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 | Rob Wu                   | Mozilla           | Monday - Friday      |
 | Oliver Dunk              | Google            | Monday - Friday      |
 | Mohamed Elgendi          | Malwarebytes      | Monday - Friday      |
+| Devlin Cronin            | Google            | Monday - Friday      |
