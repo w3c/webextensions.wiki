@@ -52,7 +52,8 @@ Simeon (@dotproto) is still working on the agenda. If you'd like to suggest chan
   <tr> <th align=left>Location</th>     <td>Catalina 7, Lower Level -1</td> </tr>
   <tr> <th align=left>Sessions</th>     <td>
                                           9:00 AM - 10:30 AM (<a href="https://www.w3.org/events/meetings/f000ded1-5f74-4eb4-ac91-2328c44bb90a/">calendar</a>)<br>
-                                          11:00 - 12:30 AM
+                                          11:00 - 12:30 AM<br>
+                                          <a href="#schedule">View Schedule</a>
                                         </td></tr>
   <tr> <th align=left>Other notes</th>  <td>Other groups will use the room after lunch. <br>We are in Catalina 2 on Tuesday.</td></tr>
 </table>
@@ -103,7 +104,8 @@ _Speaker notes_
                                       9:00 AM - 10:30 AM (<a href="https://www.w3.org/events/meetings/9ded3543-e2cd-4dec-92ed-85df81ef110c/">calendar</a>)<br>
                                       11:00 AM - 12:30 PM<br>
                                       2:00 PM - 4:00 PM<br>
-                                      4:30 PM - 6:00 PM
+                                      4:30 PM - 6:00 PM<br>
+                                      <a href="#schedule">View Schedule</a>
                                     </td> </tr>
 </table>
 
@@ -129,6 +131,8 @@ _Speaker notes_
 * [90 min] Issue triage & backlog cleanup
 
 ### Wednesday
+
+<a href="#schedule">View Schedule</a>
 
 Breakouts! See the full schedule here: https://www.w3.org/2024/09/TPAC/breakouts.html
 
@@ -176,7 +180,8 @@ _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot6)_
   <tr> <th align=left>Time</th>       <td>
                                         8:00 AM - 9:00 AM (<a href="https://www.w3.org/events/meetings/a97adab8-e1ae-4a2b-85cf-e6b6d3d35f00/20240926T080000/">calendar</a>)<br>
                                         11:00 AM - 12:30 PM (<a href="https://www.w3.org/events/meetings/3abb0d62-fb42-4d03-847f-d57393c85607/">calendar</a>)<br>
-                                        4:30 PM - 6:00 PM (<a href="https://www.w3.org/events/meetings/6a6be196-75d1-4a1f-95a5-bb9d37ea93dd/">calendar</a>)
+                                        4:30 PM - 6:00 PM (<a href="https://www.w3.org/events/meetings/6a6be196-75d1-4a1f-95a5-bb9d37ea93dd/">calendar</a>)<br>
+                                        <a href="#schedule">View Schedule</a>
                                       </td> </tr>
 </table>
 
@@ -206,6 +211,7 @@ This is our regularly scheduled WECG Meeting. The agenda discussion is [here](ht
                                         9:00 AM - 10:30 AM (<a href="https://www.w3.org/events/meetings/ef263e93-a81e-42cb-91f6-7a75a43d94d8/">calendar</a>)<br>
                                         11:00 AM - 12:30 PM<br>
                                         2:00 PM - 4:00 PM<br>
+                                        <a href="#schedule">View Schedule</a>
                                       </td> </tr>
 </table>
 
@@ -256,3 +262,4 @@ Topics that are not currently scheduled on the agenda:
 [map]: https://assets.hiltonstatic.com/images/v1694101892/dx/wp/snaahhh-hilton-anaheim/media-library/2023-Function-Space-Brochure-FINAL-ua/2023-Function-Space-Brochure-FINAL-ua.pdf#page=4
 [W3C Plenary]: https://www.w3.org/2024/09/TPAC/ac-agenda.html
 [W3C @ 30]: https://www.w3.org/2024/09/TPAC/w3c-30.html
+[schedule]: #schedule
