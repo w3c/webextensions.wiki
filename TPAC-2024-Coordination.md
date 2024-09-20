@@ -135,8 +135,8 @@ Breakouts! See the full schedule here: https://www.w3.org/2024/09/TPAC/breakouts
 #### 08:30 - 09:30 <a id=s1>
 
 * Deprecation is Hard to Do, and We Can Do it Better ([issue](https://github.com/w3c/tpac2024-breakouts/issues/20), [calendar](https://www.w3.org/events/meetings/713b3d1c-3cef-4d64-bd36-fb853400a6da/))
-* User Research on Permissions ([issue](https://github.com/w3c/tpac2024-breakouts/issues/8), [calendar](https://www.w3.org/events/meetings/a475d392-c679-4db6-95c5-2ff190a98b85/))
-* Web Standards Beyond The Browser ([issue](https://github.com/w3c/tpac2024-breakouts/issues/69), [calendar](https://www.w3.org/events/meetings/efb8564e-dd12-4330-9f0f-029e08516f9d/))
+* User Research on Permissions ([issue](https://github.com/w3c/tpac2024-breakouts/issues/8), [calendar](https://www.w3.org/events/meetings/a475d392-c679-4db6-95c5-2ff190a98b85/)) - @dotproto
+* Web Standards Beyond The Browser ([issue](https://github.com/w3c/tpac2024-breakouts/issues/69), [calendar](https://www.w3.org/events/meetings/efb8564e-dd12-4330-9f0f-029e08516f9d/)) - @oliverdunk
 
 _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot1)_
 
