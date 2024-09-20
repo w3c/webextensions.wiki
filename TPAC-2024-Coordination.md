@@ -120,7 +120,7 @@ _Speaker notes_
 #### 2:00 PM - 4:00 PM <a id=t3></a>
 
 * [30 min] Declarative cosmetic rules (#362)
-* [30 min] TBD
+* [30 min] WebExtensions integration into Web Platform Test
 * [30 min] TBD
 * [30 min] TBD
 
@@ -182,7 +182,7 @@ _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot6)_
 
 #### 8:00 AM - 9:00 AM - WECG Meeting <a id=r0></a>
 
-This is our regularly scheduled WECG Meeting. We do not (currently) The agenda 
+This is our regularly scheduled WECG Meeting. The agenda discussion is [here](https://github.com/w3c/webextensions/issues/686).
 
 #### 11:00 AM - 12:30 PM <a id=r2></a>
 
@@ -191,8 +191,8 @@ This is our regularly scheduled WECG Meeting. We do not (currently) The agenda
 
 #### 4:30 PM - 6:00 PM <a id=r4></a>
 
-* [30 min] WebExtensions integration into Web Platform Test
-* [30 min] WebExtrensions permission model
+* [30 min] Experimental APIs
+* [30 min] WebExtensions permission model
 
   This session will review the permission-related topics that have come up in the past few weeks and open discussions on ways that we can improve the permission model.
 
@@ -203,7 +203,7 @@ This is our regularly scheduled WECG Meeting. We do not (currently) The agenda
 <table>
   <tr> <th align=left>Location</th>   <td>Catalina 7, Lower Level -1</td> </tr>
   <tr> <th align=left>Time</th>       <td>
-                                        9:00 AM - 10:30 AM (<a href="https://www.w3.org/events/meetings/ef263e93-a81e-42cb-91f6-7a75a43d94d8/">calendar</a>)
+                                        9:00 AM - 10:30 AM (<a href="https://www.w3.org/events/meetings/ef263e93-a81e-42cb-91f6-7a75a43d94d8/">calendar</a>)<br>
                                         11:00 AM - 12:30 PM<br>
                                         2:00 PM - 4:00 PM<br>
                                       </td> </tr>
@@ -226,6 +226,12 @@ This is our regularly scheduled WECG Meeting. We do not (currently) The agenda
 
 * [90 min] TBD
 
+
+## Other topics
+
+Topics that are not currently scheduled on the agenda:
+
+* Updates to chrome.ttsEngine API
 
 ## Attendees
 
