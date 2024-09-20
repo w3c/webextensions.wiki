@@ -7,11 +7,6 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 
 ## Schedule
 
-* Monday, Room 1, 09:00 – 12:30 ([w3 calendar event](https://www.w3.org/events/meetings/f000ded1-5f74-4eb4-ac91-2328c44bb90a/))
-* Tuesday, Room 2, all day ([w3 calendar event](https://www.w3.org/events/meetings/9ded3543-e2cd-4dec-92ed-85df81ef110c/))
-* Thursday, Room 3, 11:00 – 12:30 ([w3 calendar event](https://www.w3.org/events/meetings/3abb0d62-fb42-4d03-847f-d57393c85607/)) and then 16:30 – 18:00 ([w3 calendar event](https://www.w3.org/events/meetings/6a6be196-75d1-4a1f-95a5-bb9d37ea93dd/))
-* Friday, Room 3, all day ([w3 calendar event](https://www.w3.org/events/meetings/ef263e93-a81e-42cb-91f6-7a75a43d94d8/))
-
 | Start    | 📅 Monday            | 📅 Tuesday           | 📅 Wednesday          | 📅 Thursday          | 📅 Friday            |
 | -------- | -------------------- | -------------------- | --------------------- | -------------------- | -------------------- |
 | Room ->  | 🚪 [Catalina 7][map] | 🚪 [Catalina 2][map] | 🚪 ---                | 🚪 [Catalina 7][map] | 🚪 [Catalina 7][map] |
@@ -47,7 +42,6 @@ WORK IN PROGRESS
 
 Simeon (@dotproto) is still working on the agenda. If you'd like to suggest changes or discuss the current draft, please post to our Matrix channel: [#wecg:mozilla.org](https://matrix.to/#/#wecg:mozilla.org)
 
-
 * [ ] Identify topic leads
 * [ ] Reach out to topic leads to provide more instructions
 * [X] Restructure days to reduce the number of H3 headers
@@ -65,10 +59,35 @@ Simeon (@dotproto) is still working on the agenda. If you'd like to suggest chan
 
 #### 9:00 AM - 10:30 AM <a id=m1></a>
 
-* [15 min] Kickoff - Review the week’s agenda & format
-* [15 min] Topic discussion
-* [30 min] Native messaging
-* [30 min] postMessage() replacement ([#77](https://github.com/w3c/webextensions/issues/77), [#78](https://github.com/w3c/webextensions/issues/78))
+<details><summary>[15 min] Kickoff - Review the week’s agenda & format</summary><blockquote>
+
+_Speaker notes_
+
+</blockquote></details>
+
+
+<details><summary>[15 min] Topic discussion</summary><blockquote>
+
+_Speaker notes_
+
+</blockquote></details>
+
+
+<details><summary>[30 min] Native messaging</summary><blockquote>
+
+_Speaker notes_
+
+</blockquote></details>
+
+
+<details><summary>[30 min] postMessage() replacement</summary><blockquote>
+
+Related issues: ([#77](https://github.com/w3c/webextensions/issues/77), [#78](https://github.com/w3c/webextensions/issues/78))
+
+_Speaker notes_
+
+</blockquote></details>
+
 
 #### 11:00 AM - 12:30 PM <a id=m2></a>
 
@@ -228,3 +247,6 @@ This is our regularly scheduled WECG Meeting. We do not (currently) The agenda
 
 ### Topic leads
 
+[map]: https://assets.hiltonstatic.com/images/v1694101892/dx/wp/snaahhh-hilton-anaheim/media-library/2023-Function-Space-Brochure-FINAL-ua/2023-Function-Space-Brochure-FINAL-ua.pdf#page=4
+[W3C Plenary]: https://www.w3.org/2024/09/TPAC/ac-agenda.html
+[W3C @ 30]: https://www.w3.org/2024/09/TPAC/w3c-30.html
