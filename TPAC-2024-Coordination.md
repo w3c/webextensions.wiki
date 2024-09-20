@@ -110,56 +110,46 @@ Simeon (@dotproto) is still working on the agenda. If you'd like to suggest chan
 
 ### Wednesday
 
-Breakouts! See the full schedule here: https://www.w3.org/2024/09/TPAC/breakouts.html
+Wednesday is breakout day! Take a look at the [full list of breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html) and add anything that stands out to this page.
+
+There's a very high likelihood that there will be multiple highly relevant sessions occurring at the same time, so let's coordinate to maximize our reach. If there's a session you plan to attend, add your name under the topic and coordinate with other attendees to gather notes & feedback. We will discuss our findings in a follow-up session.
 
 #### 08:30 - 09:30 <a id=s1>
 
-Full list of breakouts for this time lot: https://www.w3.org/2024/09/TPAC/breakouts.html#slot1
+* Deprecation is Hard to Do, and We Can Do it Better ([issue](https://github.com/w3c/tpac2024-breakouts/issues/20), [calendar](https://www.w3.org/events/meetings/713b3d1c-3cef-4d64-bd36-fb853400a6da/))
+* User Research on Permissions ([issue](https://github.com/w3c/tpac2024-breakouts/issues/8), [calendar](https://www.w3.org/events/meetings/a475d392-c679-4db6-95c5-2ff190a98b85/))
+* Web Standards Beyond The Browser ([issue](https://github.com/w3c/tpac2024-breakouts/issues/69), [calendar](https://www.w3.org/events/meetings/efb8564e-dd12-4330-9f0f-029e08516f9d/))
 
-* [Deprecation is Hard to Do, and We Can Do it Better](https://github.com/w3c/tpac2024-breakouts/issues/20) ([calendar](https://www.w3.org/events/meetings/713b3d1c-3cef-4d64-bd36-fb853400a6da/))
-* [User Research on Permissions](https://github.com/w3c/tpac2024-breakouts/issues/8) ([calendar](https://www.w3.org/events/meetings/a475d392-c679-4db6-95c5-2ff190a98b85/))
-* [Web Standards Beyond The Browser](https://github.com/w3c/tpac2024-breakouts/issues/69) ([calendar](https://www.w3.org/events/meetings/efb8564e-dd12-4330-9f0f-029e08516f9d/))
-
-_Add interesting looking breakouts here_
+_[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot1)_
 
 #### 10:00 - 11:00 <a id=s2>
 
-Full list of breakouts for this time lot: https://www.w3.org/2024/09/TPAC/breakouts.html#slot2
+* Community Group Program Enhancements ([issue](https://github.com/w3c/tpac2024-breakouts/issues/63), [calendar](https://www.w3.org/events/meetings/6833d83a-78de-49e2-8ec3-2465a944f409/))
+* Ladybird: A new, independent browser engine — written from scratch ([issue](https://github.com/w3c/tpac2024-breakouts/issues/56), [calendar](https://www.w3.org/events/meetings/8e1ca708-fdbf-4264-a79b-4c953fa85248/))
+* Page Embedded Permission Control (PEPC): Safely embedding permission entry points in web content ([issue](https://github.com/w3c/tpac2024-breakouts/issues/18), [calendar](https://www.w3.org/events/meetings/2912dccd-bd4d-4671-b63f-c045c7a1703a/))
+* The Future of Popups! ([issue](https://github.com/w3c/tpac2024-breakouts/issues/32), [calendar](https://www.w3.org/events/meetings/d7345d9c-5423-42db-9b76-e0c373b5a9a1/))
 
-* [Community Group Program Enhancements](https://github.com/w3c/tpac2024-breakouts/issues/63) ([calendar](https://www.w3.org/events/meetings/6833d83a-78de-49e2-8ec3-2465a944f409/))
-* [Ladybird: A new, independent browser engine — written from scratch](https://github.com/w3c/tpac2024-breakouts/issues/56) ([calendar](https://www.w3.org/events/meetings/8e1ca708-fdbf-4264-a79b-4c953fa85248/))
-* [Page Embedded Permission Control (PEPC): Safely embedding permission entry points in web content](https://github.com/w3c/tpac2024-breakouts/issues/18) ([calendar](https://www.w3.org/events/meetings/2912dccd-bd4d-4671-b63f-c045c7a1703a/))
-* [The Future of Popups!](https://github.com/w3c/tpac2024-breakouts/issues/32) ([calendar](https://www.w3.org/events/meetings/d7345d9c-5423-42db-9b76-e0c373b5a9a1/))
-
-_Add interesting looking breakouts here_
+_[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot2)_
 
 #### 11:15 - 12:15 <a id=s3>
 
-Full list of breakouts for this time lot: https://www.w3.org/2024/09/TPAC/breakouts.html#slot3
+* Purposeful Permissions - Adding data use information to permission prompts ([issue](https://github.com/w3c/tpac2024-breakouts/issues/64), [calendar](https://www.w3.org/events/meetings/5e346b27-9fdb-43cf-b323-0e9254b4b0ec/))
 
-* [Purposeful Permissions - Adding data use information to permission prompts](https://github.com/w3c/tpac2024-breakouts/issues/64) ([calendar](https://www.w3.org/events/meetings/5e346b27-9fdb-43cf-b323-0e9254b4b0ec/))
-
-_Add interesting looking breakouts here_
+_[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot3)_
 
 #### 13:15 - 14:15 <a id=s4>
 
-Full list of breakouts for this time lot: https://www.w3.org/2024/09/TPAC/breakouts.html#slot4
+* Context for credentials and other permissions ([issue](https://github.com/w3c/tpac2024-breakouts/issues/77), [calendar](https://www.w3.org/events/meetings/99b6da9b-7e68-45f8-bd5f-cdc0df7189bd/))
 
-* [Context for credentials and other permissions](https://github.com/w3c/tpac2024-breakouts/issues/77) ([calendar](https://www.w3.org/events/meetings/99b6da9b-7e68-45f8-bd5f-cdc0df7189bd/))
-
-_Add interesting looking breakouts here_
+_[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot4)_
 
 #### 14:45 - 15:45 <a id=s5>
 
-Full list of breakouts for this time lot: https://www.w3.org/2024/09/TPAC/breakouts.html#slot5
-
-_Add interesting looking breakouts here_
+_[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot5)_
 
 #### 16:00 - 16:45 <a id=s6>
 
-Full list of breakouts for this time lot: https://www.w3.org/2024/09/TPAC/breakouts.html#slot6
-
-_Add interesting looking breakouts here_
+_[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot6)_
 
 ### Thursday
 
