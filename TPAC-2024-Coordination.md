@@ -114,7 +114,7 @@ Wednesday is breakout day! Take a look at the [full list of breakouts](https://w
 
 There's a very high likelihood that there will be multiple highly relevant sessions occurring at the same time, so let's coordinate to maximize our reach. If there's a session you plan to attend, add your name under the topic and coordinate with other attendees to gather notes & feedback. We will discuss our findings in a follow-up session.
 
-#### 08:30 - 09:30 <a id=s1>
+#### Slot 1: 08:30 - 09:30 <a id=s1>
 
 * Deprecation is Hard to Do, and We Can Do it Better ([issue](https://github.com/w3c/tpac2024-breakouts/issues/20), [calendar](https://www.w3.org/events/meetings/713b3d1c-3cef-4d64-bd36-fb853400a6da/))
 * User Research on Permissions ([issue](https://github.com/w3c/tpac2024-breakouts/issues/8), [calendar](https://www.w3.org/events/meetings/a475d392-c679-4db6-95c5-2ff190a98b85/))
@@ -122,7 +122,7 @@ There's a very high likelihood that there will be multiple highly relevant sessi
 
 _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot1)_
 
-#### 10:00 - 11:00 <a id=s2>
+#### Slot 2: 10:00 - 11:00 <a id=s2>
 
 * Community Group Program Enhancements ([issue](https://github.com/w3c/tpac2024-breakouts/issues/63), [calendar](https://www.w3.org/events/meetings/6833d83a-78de-49e2-8ec3-2465a944f409/))
 * Ladybird: A new, independent browser engine — written from scratch ([issue](https://github.com/w3c/tpac2024-breakouts/issues/56), [calendar](https://www.w3.org/events/meetings/8e1ca708-fdbf-4264-a79b-4c953fa85248/))
@@ -131,23 +131,23 @@ _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot1)_
 
 _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot2)_
 
-#### 11:15 - 12:15 <a id=s3>
+#### Slot 3: 11:15 - 12:15 <a id=s3>
 
 * Purposeful Permissions - Adding data use information to permission prompts ([issue](https://github.com/w3c/tpac2024-breakouts/issues/64), [calendar](https://www.w3.org/events/meetings/5e346b27-9fdb-43cf-b323-0e9254b4b0ec/))
 
 _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot3)_
 
-#### 13:15 - 14:15 <a id=s4>
+#### Slot 4: 13:15 - 14:15 <a id=s4>
 
 * Context for credentials and other permissions ([issue](https://github.com/w3c/tpac2024-breakouts/issues/77), [calendar](https://www.w3.org/events/meetings/99b6da9b-7e68-45f8-bd5f-cdc0df7189bd/))
 
 _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot4)_
 
-#### 14:45 - 15:45 <a id=s5>
+#### Slot 5: 14:45 - 15:45 <a id=s5>
 
 _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot5)_
 
-#### 16:00 - 16:45 <a id=s6>
+#### Slot 6: 16:00 - 16:45 <a id=s6>
 
 _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot6)_
 
