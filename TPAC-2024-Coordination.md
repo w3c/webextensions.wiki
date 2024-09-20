@@ -1,4 +1,4 @@
-This page will be used to help coordinate the WebExtension Community Group's (WECG) activities during TPAC 2024 in Anaheim, CA. Planning discussions are taking place in [issue 659](https://github.com/w3c/webextensions/issues/659). 
+This page will be used to help coordinate the WebExtension Community Group's (WECG) activities during TPAC 2024 in Anaheim, CA. Planning discussions are taking place in [issue 659](https://github.com/w3c/webextensions/issues/659).
 
 ## Official TPAC Links
 
@@ -92,7 +92,7 @@ _Speaker notes_
 #### 11:00 AM - 12:30 PM <a id=m2></a>
 
 * [30 min] API development, rollout, and launching
-* [30 min] API Inconsistencies 
+* [30 min] API Inconsistencies
 * [30 min] User gestures in async event handlers
 
 ### Tuesday
