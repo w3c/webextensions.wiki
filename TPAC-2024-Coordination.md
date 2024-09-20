@@ -16,45 +16,25 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 | -------- | ------------------ | ------------------ | ------------------------- | ------------------- | ------------------ |
 | Room ->  | 🚪 Catalina 7      | 🚪 Catalina 2      | 🚪 ---                    | 🚪 Catalina 7       | 🚪 Catalina 7      |
 | 08:00    | 💤                 | 💤                 | 💤                        | 🧩 [Meeting](#r8)   | 💤                 |
-| 08:15    | 💤                 | 💤                 | 💤                        | 🧩 [Meeting](#r8)   | 💤                 |
 | 08:30    | 💤                 | 💤                 | 🔴 [Breakout Session 1][] | 🧩 [Meeting](#r8)   | 💤                 |
-| 08:45    | 💤                 | 💤                 | 🔴 [Breakout Session 1][] | 🧩 [Meeting](#r8)   | 💤                 |
 | 09:00    | 🧩 [Meeting](#m9)  | 🧩 [Meeting](#t9)  | 🔴 [Breakout Session 1][] | ❌                  | 🧩 [Meeting](#f9)  |
-| 09:15    | 🧩 [Meeting](#m9)  | 🧩 [Meeting](#t9)  | 🔴 [Breakout Session 1][] | ❌                  | 🧩 [Meeting](#f9)  |
 | 09:30    | 🧩 [Meeting](#m9)  | 🧩 [Meeting](#t9)  | 🚾 break                  | ❌                  | 🧩 [Meeting](#f9)  |
-| 09:45    | 🧩 [Meeting](#m9)  | 🧩 [Meeting](#t9)  | 🚾 break                  | ❌                  | 🧩 [Meeting](#f9)  |
 | 10:00    | 🧩 [Meeting](#m9)  | 🧩 [Meeting](#t9)  | 🟠 [Breakout Session 2][] | ❌                  | 🧩 [Meeting](#f9)  |
-| 10:15    | 🧩 [Meeting](#m9)  | 🧩 [Meeting](#t9)  | 🟠 [Breakout Session 2][] | ❌                  | 🧩 [Meeting](#f9)  |
 | 10:30    | 🚾 break           | 🚾 break           | 🟠 [Breakout Session 2][] | 🚾 break            | 🚾 break           |
-| 10:45    | 🚾 break           | 🚾 break           | 🟠 [Breakout Session 2][] | 🚾 break            | 🚾 break           |
 | 11:00    | 🧩 [Meeting](#m11) | 🧩 [Meeting](#t11) | 🚾 break                  | 🧩 [Meeting](#r11)  | 🧩 [Meeting](#f11) |
-| 11:15    | 🧩 [Meeting](#m11) | 🧩 [Meeting](#t11) | 🟡 [Breakout Session 3][] | 🧩 [Meeting](#r11)  | 🧩 [Meeting](#f11) |
 | 11:30    | 🧩 [Meeting](#m11) | 🧩 [Meeting](#t11) | 🟡 [Breakout Session 3][] | 🧩 [Meeting](#r11)  | 🧩 [Meeting](#f11) |
-| 11:45    | 🧩 [Meeting](#m11) | 🧩 [Meeting](#t11) | 🟡 [Breakout Session 3][] | 🧩 [Meeting](#r11)  | 🧩 [Meeting](#f11) |
 | 12:00    | 🧩 [Meeting](#m11) | 🧩 [Meeting](#t11) | 🟡 [Breakout Session 3][] | 🧩 [Meeting](#r11)  | 🧩 [Meeting](#f11) |
-| 12:15    | 🧩 [Meeting](#m11) | 🧩 [Meeting](#t11) | 🍕 lunch                  | 🧩 [Meeting](#r11)  | 🧩 [Meeting](#f11) |
 | 12:30    | 🍕 lunch           | 🍕 lunch           | 🍕 lunch                  | 🍕 lunch            | 🍕 lunch           |
-| 12:45    | 🍕 lunch           | 🍕 lunch           | 🍕 lunch                  | 🍕 lunch            | 🍕 lunch           |
 | 13:00    | 🍕 lunch           | 🍕 lunch           | 🍕 lunch                  | 🍕 lunch            | 🍕 lunch           |
-| 13:15    | 🍕 lunch           | 🍕 lunch           | 🟢 [Breakout Session 4][] | 🍕 lunch            | 🍕 lunch           |
 | 13:30    | 🍕 lunch           | 🍕 lunch           | 🟢 [Breakout Session 4][] | 🍕 lunch            | 🍕 lunch           |
-| 13:45    | 🍕 lunch           | 🍕 lunch           | 🟢 [Breakout Session 4][] | 🍕 lunch            | 🍕 lunch           |
 | 14:00    | ❌                 | 🧩 [Meeting](#t14) | 🟢 [Breakout Session 4][] | ❌                  | 🧩 [Meeting](#f14) |
-| 14:15    | ❌                 | 🧩 [Meeting](#t14) | 🚾 break                  | ❌                  | 🧩 [Meeting](#f14) |
 | 14:30    | ❌                 | 🧩 [Meeting](#t14) | 🚾 break                  | ❌                  | 🧩 [Meeting](#f14) |
-| 14:45    | ❌                 | 🧩 [Meeting](#t14) | 🔵 [Breakout Session 5][] | ❌                  | 🧩 [Meeting](#f14) |
 | 15:00    | ❌                 | 🧩 [Meeting](#t14) | 🔵 [Breakout Session 5][] | ❌                  | 🧩 [Meeting](#f14) |
-| 15:15    | ❌                 | 🧩 [Meeting](#t14) | 🔵 [Breakout Session 5][] | ❌                  | 🧩 [Meeting](#f14) |
 | 15:30    | ❌                 | 🧩 [Meeting](#t14) | 🔵 [Breakout Session 5][] | ❌                  | 🧩 [Meeting](#f14) |
-| 15:45    | ❌                 | 🧩 [Meeting](#t14) | 🚾 break                  | ❌                  | 🧩 [Meeting](#f14) |
 | 16:00    | 🚾 break           | 🚾 break           | 🟣 [Breakout Session 6][] | 🚾 break            | 🚾 break           |
-| 16:15    | 🚾 break           | 🚾 break           | 🟣 [Breakout Session 6][] | 🚾 break            | 🚾 break           |
 | 16:30    | ❌                 | 🧩 [Meeting](#t16) | 🟣 [Breakout Session 6][] | 🧩 [Meeting](#r16)  | 🧩 [Meeting](#f16) |
-| 16:45    | ❌                 | 🧩 [Meeting](#t16) | 🚾 break                  | 🧩 [Meeting](#r16)  | 🧩 [Meeting](#f16) |
 | 17:00    | ❌                 | 🧩 [Meeting](#t16) | 🗣️ [W3C Plenary][]        | 🧩 [Meeting](#r16)  | 🧩 [Meeting](#f16) |
-| 17:15    | ❌                 | 🧩 [Meeting](#t16) | 🗣️ [W3C Plenary][]        | 🧩 [Meeting](#r16)  | 🧩 [Meeting](#f16) |
 | 17:30    | ❌                 | 🧩 [Meeting](#t16) | 🗣️ [W3C Plenary][]        | 🧩 [Meeting](#r16)  | 🧩 [Meeting](#f16) |
-| 17:45    | ❌                 | 🧩 [Meeting](#t16) | 🗣️ [W3C Plenary][]        | 🧩 [Meeting](#r16)  | 🧩 [Meeting](#f16) |
 | 18:00    | 💤 EOD             | 💤 EOD             | 🎉 [W3C @ 30][]           | 💤 EOD              | 💤 EOD             |
 
 [Breakouts]: https://www.w3.org/2024/09/TPAC/breakouts.html
