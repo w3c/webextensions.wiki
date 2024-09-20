@@ -12,38 +12,31 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 * Thursday, Room 3, 11:00 – 12:30 ([w3 calendar event](https://www.w3.org/events/meetings/3abb0d62-fb42-4d03-847f-d57393c85607/)) and then 16:30 – 18:00 ([w3 calendar event](https://www.w3.org/events/meetings/6a6be196-75d1-4a1f-95a5-bb9d37ea93dd/))
 * Friday, Room 3, all day ([w3 calendar event](https://www.w3.org/events/meetings/ef263e93-a81e-42cb-91f6-7a75a43d94d8/))
 
-| Start    | 📅 Monday          | 📅 Tuesday         | 📅 Wednesday              | 📅 Thursday         | 📅 Friday          |
-| -------- | ------------------ | ------------------ | ------------------------- | ------------------- | ------------------ |
-| Room ->  | 🚪 Catalina 7      | 🚪 Catalina 2      | 🚪 ---                    | 🚪 Catalina 7       | 🚪 Catalina 7      |
-| 08:00    | 💤                 | 💤                 | 💤                        | 🧩 [Meeting](#r8)   | 💤                 |
-| 08:30    | 💤                 | 💤                 | 🔴 [Breakout Session 1][] | 🧩 [Meeting](#r8)   | 💤                 |
-| 09:00    | 🧩 [Meeting](#m9)  | 🧩 [Meeting](#t9)  | 🔴 [Breakout Session 1][] | ❌                  | 🧩 [Meeting](#f9)  |
-| 09:30    | 🧩 [Meeting](#m9)  | 🧩 [Meeting](#t9)  | 🚾 break                  | ❌                  | 🧩 [Meeting](#f9)  |
-| 10:00    | 🧩 [Meeting](#m9)  | 🧩 [Meeting](#t9)  | 🟠 [Breakout Session 2][] | ❌                  | 🧩 [Meeting](#f9)  |
-| 10:30    | 🚾 break           | 🚾 break           | 🟠 [Breakout Session 2][] | 🚾 break            | 🚾 break           |
-| 11:00    | 🧩 [Meeting](#m11) | 🧩 [Meeting](#t11) | 🚾 break                  | 🧩 [Meeting](#r11)  | 🧩 [Meeting](#f11) |
-| 11:30    | 🧩 [Meeting](#m11) | 🧩 [Meeting](#t11) | 🟡 [Breakout Session 3][] | 🧩 [Meeting](#r11)  | 🧩 [Meeting](#f11) |
-| 12:00    | 🧩 [Meeting](#m11) | 🧩 [Meeting](#t11) | 🟡 [Breakout Session 3][] | 🧩 [Meeting](#r11)  | 🧩 [Meeting](#f11) |
-| 12:30    | 🍕 lunch           | 🍕 lunch           | 🍕 lunch                  | 🍕 lunch            | 🍕 lunch           |
-| 13:00    | 🍕 lunch           | 🍕 lunch           | 🍕 lunch                  | 🍕 lunch            | 🍕 lunch           |
-| 13:30    | 🍕 lunch           | 🍕 lunch           | 🟢 [Breakout Session 4][] | 🍕 lunch            | 🍕 lunch           |
-| 14:00    | ❌                 | 🧩 [Meeting](#t14) | 🟢 [Breakout Session 4][] | ❌                  | 🧩 [Meeting](#f14) |
-| 14:30    | ❌                 | 🧩 [Meeting](#t14) | 🚾 break                  | ❌                  | 🧩 [Meeting](#f14) |
-| 15:00    | ❌                 | 🧩 [Meeting](#t14) | 🔵 [Breakout Session 5][] | ❌                  | 🧩 [Meeting](#f14) |
-| 15:30    | ❌                 | 🧩 [Meeting](#t14) | 🔵 [Breakout Session 5][] | ❌                  | 🧩 [Meeting](#f14) |
-| 16:00    | 🚾 break           | 🚾 break           | 🟣 [Breakout Session 6][] | 🚾 break            | 🚾 break           |
-| 16:30    | ❌                 | 🧩 [Meeting](#t16) | 🟣 [Breakout Session 6][] | 🧩 [Meeting](#r16)  | 🧩 [Meeting](#f16) |
-| 17:00    | ❌                 | 🧩 [Meeting](#t16) | 🗣️ [W3C Plenary][]        | 🧩 [Meeting](#r16)  | 🧩 [Meeting](#f16) |
-| 17:30    | ❌                 | 🧩 [Meeting](#t16) | 🗣️ [W3C Plenary][]        | 🧩 [Meeting](#r16)  | 🧩 [Meeting](#f16) |
-| 18:00    | 💤 EOD             | 💤 EOD             | 🎉 [W3C @ 30][]           | 💤 EOD              | 💤 EOD             |
+| Start    | 📅 Monday          | 📅 Tuesday         | 📅 Wednesday          | 📅 Thursday         | 📅 Friday          |
+| -------- | ------------------ | ------------------ | -------------------- | ------------------- | ------------------ |
+| Room ->  | 🚪 Catalina 7      | 🚪 Catalina 2      | 🚪 ---                | 🚪 Catalina 7       | 🚪 Catalina 7      |
+| 08:00    | 💤                 | 💤                 | 💤                    | 🧩 [Meeting](#r8)   | 💤                 |
+| 08:30    | 💤                 | 💤                 | 🔴 [Breakout 1](#s1)  | 🧩 [Meeting](#r8)   | 💤                 |
+| 09:00    | 🧩 [Meeting](#m9)  | 🧩 [Meeting](#t9)  | 🔴 [Breakout 1](#s1)  | ❌                  | 🧩 [Meeting](#f9)  |
+| 09:30    | 🧩 [Meeting](#m9)  | 🧩 [Meeting](#t9)  | 🚾 break              | ❌                  | 🧩 [Meeting](#f9)  |
+| 10:00    | 🧩 [Meeting](#m9)  | 🧩 [Meeting](#t9)  | 🟠 [Breakout 2](#s2)  | ❌                  | 🧩 [Meeting](#f9)  |
+| 10:30    | 🚾 break           | 🚾 break           | 🟠 [Breakout 2](#s2)  | 🚾 break            | 🚾 break           |
+| 11:00    | 🧩 [Meeting](#m11) | 🧩 [Meeting](#t11) | 🚾 break              | 🧩 [Meeting](#r11)  | 🧩 [Meeting](#f11) |
+| 11:30    | 🧩 [Meeting](#m11) | 🧩 [Meeting](#t11) | 🟡 [Breakout 3](#s3)  | 🧩 [Meeting](#r11)  | 🧩 [Meeting](#f11) |
+| 12:00    | 🧩 [Meeting](#m11) | 🧩 [Meeting](#t11) | 🟡 [Breakout 3](#s3)  | 🧩 [Meeting](#r11)  | 🧩 [Meeting](#f11) |
+| 12:30    | 🍕 lunch           | 🍕 lunch           | 🍕 lunch              | 🍕 lunch            | 🍕 lunch           |
+| 13:00    | 🍕 lunch           | 🍕 lunch           | 🍕 lunch              | 🍕 lunch            | 🍕 lunch           |
+| 13:30    | 🍕 lunch           | 🍕 lunch           | 🟢 [Breakout 4](#s4)  | 🍕 lunch            | 🍕 lunch           |
+| 14:00    | ❌                 | 🧩 [Meeting](#t14) | 🟢 [Breakout 4](#s4)  | ❌                  | 🧩 [Meeting](#f14) |
+| 14:30    | ❌                 | 🧩 [Meeting](#t14) | 🚾 break              | ❌                  | 🧩 [Meeting](#f14) |
+| 15:00    | ❌                 | 🧩 [Meeting](#t14) | 🔵 [Breakout 5](#s5)  | ❌                  | 🧩 [Meeting](#f14) |
+| 15:30    | ❌                 | 🧩 [Meeting](#t14) | 🔵 [Breakout 5](#s5)  | ❌                  | 🧩 [Meeting](#f14) |
+| 16:00    | 🚾 break           | 🚾 break           | 🟣 [Breakout 6](#s6)  | 🚾 break            | 🚾 break           |
+| 16:30    | ❌                 | 🧩 [Meeting](#t16) | 🟣 [Breakout 6](#s6)  | 🧩 [Meeting](#r16)  | 🧩 [Meeting](#f16) |
+| 17:00    | ❌                 | 🧩 [Meeting](#t16) | 🗣️ [W3C Plenary][]    | 🧩 [Meeting](#r16)  | 🧩 [Meeting](#f16) |
+| 17:30    | ❌                 | 🧩 [Meeting](#t16) | 🗣️ [W3C Plenary][]    | 🧩 [Meeting](#r16)  | 🧩 [Meeting](#f16) |
+| 18:00    | 💤 EOD             | 💤 EOD             | 🎉 [W3C @ 30][]       | 💤 EOD              | 💤 EOD             |
 
-[Breakouts]: https://www.w3.org/2024/09/TPAC/breakouts.html
-[Breakout Session 1]: https://www.w3.org/2024/09/TPAC/breakouts.html#slot1
-[Breakout Session 2]: https://www.w3.org/2024/09/TPAC/breakouts.html#slot2
-[Breakout Session 3]: https://www.w3.org/2024/09/TPAC/breakouts.html#slot3
-[Breakout Session 4]: https://www.w3.org/2024/09/TPAC/breakouts.html#slot4
-[Breakout Session 5]: https://www.w3.org/2024/09/TPAC/breakouts.html#slot5
-[Breakout Session 6]: https://www.w3.org/2024/09/TPAC/breakouts.html#slot6
 [W3C Plenary]: https://www.w3.org/2024/09/TPAC/ac-agenda.html
 [W3C @ 30]: https://www.w3.org/2024/09/TPAC/w3c-30.html
 
@@ -53,11 +46,10 @@ WORK IN PROGRESS
 
 Simeon (@dotproto) is still working on the agenda. If you'd like to suggest changes or discuss the current draft, please post to our Matrix channel: [#wecg:mozilla.org](https://matrix.to/#/#wecg:mozilla.org)
 
-TODO
 
-* [ ] Restructure days to reduce the number of H3 headers
 * [ ] Identify topic leads
 * [ ] Reach out to topic leads to provide more instructions
+* [X] Restructure days to reduce the number of H3 headers
 
 ### Monday
 
@@ -120,27 +112,52 @@ TODO
 
 Breakouts! See the full schedule here: https://www.w3.org/2024/09/TPAC/breakouts.html
 
-#### Session 1
+#### 08:30 - 09:30 <a id=s1>
+
+Full list of breakouts for this time lot: https://www.w3.org/2024/09/TPAC/breakouts.html#slot1
+
+* [Deprecation is Hard to Do, and We Can Do it Better](https://github.com/w3c/tpac2024-breakouts/issues/20) ([calendar](https://www.w3.org/events/meetings/713b3d1c-3cef-4d64-bd36-fb853400a6da/))
+* [User Research on Permissions](https://github.com/w3c/tpac2024-breakouts/issues/8) ([calendar](https://www.w3.org/events/meetings/a475d392-c679-4db6-95c5-2ff190a98b85/))
+* [Web Standards Beyond The Browser](https://github.com/w3c/tpac2024-breakouts/issues/69) ([calendar](https://www.w3.org/events/meetings/efb8564e-dd12-4330-9f0f-029e08516f9d/))
 
 _Add interesting looking breakouts here_
 
-#### Session 2
+#### 10:00 - 11:00 <a id=s2>
+
+Full list of breakouts for this time lot: https://www.w3.org/2024/09/TPAC/breakouts.html#slot2
+
+* [Community Group Program Enhancements](https://github.com/w3c/tpac2024-breakouts/issues/63) ([calendar](https://www.w3.org/events/meetings/6833d83a-78de-49e2-8ec3-2465a944f409/))
+* [Ladybird: A new, independent browser engine — written from scratch](https://github.com/w3c/tpac2024-breakouts/issues/56) ([calendar](https://www.w3.org/events/meetings/8e1ca708-fdbf-4264-a79b-4c953fa85248/))
+* [Page Embedded Permission Control (PEPC): Safely embedding permission entry points in web content](https://github.com/w3c/tpac2024-breakouts/issues/18) ([calendar](https://www.w3.org/events/meetings/2912dccd-bd4d-4671-b63f-c045c7a1703a/))
+* [The Future of Popups!](https://github.com/w3c/tpac2024-breakouts/issues/32) ([calendar](https://www.w3.org/events/meetings/d7345d9c-5423-42db-9b76-e0c373b5a9a1/))
 
 _Add interesting looking breakouts here_
 
-#### Session 3
+#### 11:15 - 12:15 <a id=s3>
+
+Full list of breakouts for this time lot: https://www.w3.org/2024/09/TPAC/breakouts.html#slot3
+
+* [Purposeful Permissions - Adding data use information to permission prompts](https://github.com/w3c/tpac2024-breakouts/issues/64) ([calendar](https://www.w3.org/events/meetings/5e346b27-9fdb-43cf-b323-0e9254b4b0ec/))
 
 _Add interesting looking breakouts here_
 
-#### Session 4
+#### 13:15 - 14:15 <a id=s4>
+
+Full list of breakouts for this time lot: https://www.w3.org/2024/09/TPAC/breakouts.html#slot4
+
+* [Context for credentials and other permissions](https://github.com/w3c/tpac2024-breakouts/issues/77) ([calendar](https://www.w3.org/events/meetings/99b6da9b-7e68-45f8-bd5f-cdc0df7189bd/))
 
 _Add interesting looking breakouts here_
 
-#### Session 5
+#### 14:45 - 15:45 <a id=s5>
+
+Full list of breakouts for this time lot: https://www.w3.org/2024/09/TPAC/breakouts.html#slot5
 
 _Add interesting looking breakouts here_
 
-#### Session 6
+#### 16:00 - 16:45 <a id=s6>
+
+Full list of breakouts for this time lot: https://www.w3.org/2024/09/TPAC/breakouts.html#slot6
 
 _Add interesting looking breakouts here_
 
@@ -217,4 +234,8 @@ This is our regularly scheduled WECG Meeting. We do not (currently) The agenda
 | Rob Wu                   | Mozilla           | Monday - Friday                               |
 | Simeon Vincent           | Mozilla           | Monday - Friday                               |
 | Tomislav Jovanovic       | Mozilla           | Monday - Friday                               |
+
+## Instructions
+
+### Topic leads
 
