@@ -162,9 +162,9 @@ _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot6)_
                                       </td> </tr>
 </table>
 
-#### 8:00 AM - 9:00 AM - WECG Meeting <a id=r0></a>
+#### WECG Meeting <a id=r0></a>
 
-This is our regularly scheduled WECG Meeting. We do not (currently) The agenda 
+This is our regularly scheduled WECG Meeting.
 
 #### 11:00 AM - 12:30 PM <a id=r2></a>
 
