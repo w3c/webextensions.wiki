@@ -231,7 +231,7 @@ This is our regularly scheduled WECG Meeting. The agenda discussion is [here](ht
 
 Topics that are not currently scheduled on the agenda:
 
-* Updates to chrome.ttsEngine API
+* Updates to chrome.ttsEngine API - @oliverdunk
 
 ## Attendees
 
