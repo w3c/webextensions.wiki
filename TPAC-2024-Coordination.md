@@ -15,26 +15,26 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 | Start    | 📅 Monday          | 📅 Tuesday         | 📅 Wednesday          | 📅 Thursday         | 📅 Friday          |
 | -------- | ------------------ | ------------------ | -------------------- | ------------------- | ------------------ |
 | Room ->  | 🚪 Catalina 7      | 🚪 Catalina 2      | 🚪 ---                | 🚪 Catalina 7       | 🚪 Catalina 7      |
-| 08:00    | 💤                 | 💤                 | 💤                    | 🧩 [Meeting](#r8)   | 💤                 |
-| 08:30    | 💤                 | 💤                 | 🔴 [Breakout 1](#s1)  | 🧩 [Meeting](#r8)   | 💤                 |
-| 09:00    | 🧩 [Meeting](#m9)  | 🧩 [Meeting](#t9)  | 🔴 [Breakout 1](#s1)  | ❌                  | 🧩 [Meeting](#f9)  |
-| 09:30    | 🧩 [Meeting](#m9)  | 🧩 [Meeting](#t9)  | 🚾 break              | ❌                  | 🧩 [Meeting](#f9)  |
-| 10:00    | 🧩 [Meeting](#m9)  | 🧩 [Meeting](#t9)  | 🟠 [Breakout 2](#s2)  | ❌                  | 🧩 [Meeting](#f9)  |
+| 08:00    | 💤                 | 💤                 | 💤                    | 🧩 [Meeting](#r0)   | 💤                 |
+| 08:30    | 💤                 | 💤                 | 🔴 [Breakout 1](#s1)  | 🧩 [Meeting](#r0)   | 💤                 |
+| 09:00    | 🧩 [Meeting](#m1)  | 🧩 [Meeting](#t1)  | 🔴 [Breakout 1](#s1)  | ❌                  | 🧩 [Meeting](#f1)  |
+| 09:30    | 🧩 [Meeting](#m1)  | 🧩 [Meeting](#t1)  | 🚾 break              | ❌                  | 🧩 [Meeting](#f1)  |
+| 10:00    | 🧩 [Meeting](#m1)  | 🧩 [Meeting](#t1)  | 🟠 [Breakout 2](#s2)  | ❌                  | 🧩 [Meeting](#f1)  |
 | 10:30    | 🚾 break           | 🚾 break           | 🟠 [Breakout 2](#s2)  | 🚾 break            | 🚾 break           |
-| 11:00    | 🧩 [Meeting](#m11) | 🧩 [Meeting](#t11) | 🚾 break              | 🧩 [Meeting](#r11)  | 🧩 [Meeting](#f11) |
-| 11:30    | 🧩 [Meeting](#m11) | 🧩 [Meeting](#t11) | 🟡 [Breakout 3](#s3)  | 🧩 [Meeting](#r11)  | 🧩 [Meeting](#f11) |
-| 12:00    | 🧩 [Meeting](#m11) | 🧩 [Meeting](#t11) | 🟡 [Breakout 3](#s3)  | 🧩 [Meeting](#r11)  | 🧩 [Meeting](#f11) |
+| 11:00    | 🧩 [Meeting](#m2)  | 🧩 [Meeting](#t2)  | 🚾 break              | 🧩 [Meeting](#r2)   | 🧩 [Meeting](#f2)  |
+| 11:30    | 🧩 [Meeting](#m2)  | 🧩 [Meeting](#t2)  | 🟡 [Breakout 3](#s3)  | 🧩 [Meeting](#r2)   | 🧩 [Meeting](#f2)  |
+| 12:00    | 🧩 [Meeting](#m2)  | 🧩 [Meeting](#t2)  | 🟡 [Breakout 3](#s3)  | 🧩 [Meeting](#r2)   | 🧩 [Meeting](#f2)  |
 | 12:30    | 🍕 lunch           | 🍕 lunch           | 🍕 lunch              | 🍕 lunch            | 🍕 lunch           |
 | 13:00    | 🍕 lunch           | 🍕 lunch           | 🍕 lunch              | 🍕 lunch            | 🍕 lunch           |
 | 13:30    | 🍕 lunch           | 🍕 lunch           | 🟢 [Breakout 4](#s4)  | 🍕 lunch            | 🍕 lunch           |
-| 14:00    | ❌                 | 🧩 [Meeting](#t14) | 🟢 [Breakout 4](#s4)  | ❌                  | 🧩 [Meeting](#f14) |
-| 14:30    | ❌                 | 🧩 [Meeting](#t14) | 🚾 break              | ❌                  | 🧩 [Meeting](#f14) |
-| 15:00    | ❌                 | 🧩 [Meeting](#t14) | 🔵 [Breakout 5](#s5)  | ❌                  | 🧩 [Meeting](#f14) |
-| 15:30    | ❌                 | 🧩 [Meeting](#t14) | 🔵 [Breakout 5](#s5)  | ❌                  | 🧩 [Meeting](#f14) |
+| 14:00    | ❌                 | 🧩 [Meeting](#t3)  | 🟢 [Breakout 4](#s4)  | ❌                  | 🧩 [Meeting](#f3)  |
+| 14:30    | ❌                 | 🧩 [Meeting](#t3)  | 🚾 break              | ❌                  | 🧩 [Meeting](#f3)  |
+| 15:00    | ❌                 | 🧩 [Meeting](#t3)  | 🔵 [Breakout 5](#s5)  | ❌                  | 🧩 [Meeting](#f3)  |
+| 15:30    | ❌                 | 🧩 [Meeting](#t3)  | 🔵 [Breakout 5](#s5)  | ❌                  | 🧩 [Meeting](#f3)  |
 | 16:00    | 🚾 break           | 🚾 break           | 🟣 [Breakout 6](#s6)  | 🚾 break            | 🚾 break           |
-| 16:30    | ❌                 | 🧩 [Meeting](#t16) | 🟣 [Breakout 6](#s6)  | 🧩 [Meeting](#r16)  | 🧩 [Meeting](#f16) |
-| 17:00    | ❌                 | 🧩 [Meeting](#t16) | 🗣️ [W3C Plenary][]    | 🧩 [Meeting](#r16)  | 🧩 [Meeting](#f16) |
-| 17:30    | ❌                 | 🧩 [Meeting](#t16) | 🗣️ [W3C Plenary][]    | 🧩 [Meeting](#r16)  | 🧩 [Meeting](#f16) |
+| 16:30    | ❌                 | 🧩 [Meeting](#t4)  | 🟣 [Breakout 6](#s6)  | 🧩 [Meeting](#r4)   | 🧩 [Meeting](#f4)  |
+| 17:00    | ❌                 | 🧩 [Meeting](#t4)  | 🗣️ [W3C Plenary][]    | 🧩 [Meeting](#r4)   | 🧩 [Meeting](#f4)  |
+| 17:30    | ❌                 | 🧩 [Meeting](#t4)  | 🗣️ [W3C Plenary][]    | 🧩 [Meeting](#r4)   | 🧩 [Meeting](#f4)  |
 | 18:00    | 💤 EOD             | 💤 EOD             | 🎉 [W3C @ 30][]       | 💤 EOD              | 💤 EOD             |
 
 [W3C Plenary]: https://www.w3.org/2024/09/TPAC/ac-agenda.html
@@ -62,14 +62,14 @@ Simeon (@dotproto) is still working on the agenda. If you'd like to suggest chan
   <tr> <th align=left>Other notes</th>  <td>Other groups will use the room after lunch. <br>We are in Catalina 2 on Tuesday.</td></tr>
 </table>
 
-#### 9:00 AM - 10:30 AM <a id=m9></a>
+#### 9:00 AM - 10:30 AM <a id=m1></a>
 
 * [15 min] Kickoff - Review the week’s agenda & format
 * [15 min] Topic discussion
 * [30 min] Native messaging
-* [30 min] postMessage() replacement (#77, #78)
+* [30 min] postMessage() replacement ([#77](https://github.com/w3c/webextensions/issues/77), [#78](https://github.com/w3c/webextensions/issues/78))
 
-#### 11:00 AM - 12:30 PM <a id=m11></a>
+#### 11:00 AM - 12:30 PM <a id=m2></a>
 
 * [30 min] API development, rollout, and launching
 * [30 min] API Inconsistencies 
@@ -87,24 +87,24 @@ Simeon (@dotproto) is still working on the agenda. If you'd like to suggest chan
                                     </td> </tr>
 </table>
 
-#### 9:00 AM - 10:30 AM <a id=t9></a>
+#### 9:00 AM - 10:30 AM <a id=t1></a>
 
 * [5 min] Agenda review
 * [25 min] Converting to a working group
 * [60 min] Community prioritization of medium-scoped features we've all agreed are reasonable (Oliver)
 
-#### 11:00 AM - 12:30 PM <a id=t11></a>
+#### 11:00 AM - 12:30 PM <a id=t2></a>
 
 * [90 min] Leads sync (closed session)
 
-#### 2:00 PM - 4:00 PM <a id=t14></a>
+#### 2:00 PM - 4:00 PM <a id=t3></a>
 
 * [30 min] Declarative cosmetic rules (#362)
 * [30 min] TBD
 * [30 min] TBD
 * [30 min] TBD
 
-#### 4:30 PM - 6:00 PM <a id=t16></a>
+#### 4:30 PM - 6:00 PM <a id=t4></a>
 
 * [90 min] Issue triage & backlog cleanup
 
@@ -172,16 +172,16 @@ _Add interesting looking breakouts here_
                                       </td> </tr>
 </table>
 
-#### 8:00 AM - 9:00 AM - WECG Meeting <a id=r8></a>
+#### 8:00 AM - 9:00 AM - WECG Meeting <a id=r0></a>
 
 This is our regularly scheduled WECG Meeting. We do not (currently) The agenda 
 
-#### 11:00 AM - 12:30 PM <a id=r11></a>
+#### 11:00 AM - 12:30 PM <a id=r2></a>
 
 * [5 min] Agenda review
 * [85 min] Issue triage & backlog grooming
 
-#### 4:30 PM - 6:00 PM <a id=r16></a>
+#### 4:30 PM - 6:00 PM <a id=r4></a>
 
 * [30 min] WebExtensions integration into Web Platform Test
 * [30 min] WebExtrensions permission model
@@ -201,20 +201,20 @@ This is our regularly scheduled WECG Meeting. We do not (currently) The agenda
                                       </td> </tr>
 </table>
 
-#### 9:00 AM - 10:30 AM <a id=f9></a>
+#### 9:00 AM - 10:30 AM <a id=f1></a>
 
 * [5 min] Agenda review
 * [95 min] WebExtensions integration into Web Platform Test
 
-#### 11:00 AM - 12:30 PM <a id=f11></a>
+#### 11:00 AM - 12:30 PM <a id=f2></a>
 
 * [90 min] WebExtensions Specification
 
-#### 2:00 PM - 4:00 PM <a id=f14></a>
+#### 2:00 PM - 4:00 PM <a id=f3></a>
 
 * [120 min] TBD
 
-#### 4:30 PM - 6:00 PM <a id=f16></a>
+#### 4:30 PM - 6:00 PM <a id=f4></a>
 
 * [90 min] TBD
 
