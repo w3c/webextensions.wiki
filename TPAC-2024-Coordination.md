@@ -96,7 +96,7 @@ _Speaker notes_
 
 Devlin is not available from 11:00-11:30
 
-* [30 min] ???
+* [30 min] Internationalization
 * [30 min] API development, rollout, and launching
 * [30 min] Dom.execute discussion continued
 
