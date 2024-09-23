@@ -94,9 +94,14 @@ _Speaker notes_
 
 #### 11:00 AM - 12:30 PM <a id=m2></a>
 
+Devlin is not available from 11:00-11:30
+
+* [30 min] ???
 * [30 min] API development, rollout, and launching
-* [30 min] API Inconsistencies
-* [30 min] User gestures in async event handlers
+* [30 min] Dom.execute discussion continued
+
+* ~[30 min] API Inconsistencies~
+* ~[30 min] User gestures in async event handlers~
 
 ### Tuesday
 
