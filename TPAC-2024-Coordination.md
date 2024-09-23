@@ -38,6 +38,8 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 
 ## Agenda
 
+Meeting minutes: https://docs.google.com/document/d/1Cg1hHvR7lAYUk4MPYKZPdlfpkMg6eLsB_DJxiC2jxSM/edit?usp=sharing
+
 WORK IN PROGRESS
 
 Simeon (@dotproto) is still working on the agenda. If you'd like to suggest changes or discuss the current draft, please post to our Matrix channel: [#wecg:mozilla.org](https://matrix.to/#/#wecg:mozilla.org)
