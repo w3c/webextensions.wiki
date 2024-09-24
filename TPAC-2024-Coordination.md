@@ -180,6 +180,9 @@ _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot4)_
 
 _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot5)_
 
+* Capture Prevention For Privacy Protection ([issue](https://github.com/w3c/tpac2024-breakouts/issues/91), [calendar](https://www.w3.org/events/meetings/b059a6cc-ac2a-482b-a9e2-32f72c6beb60/))
+    * (@dotproto) Might be worth considering extension use cases in this discussion.
+
 #### 16:00 - 16:45 <a id=s6>
 
 _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot6)_
