@@ -24,8 +24,8 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 | 13:30    | 🍕 lunch             | 🍕 lunch             | 🟢 [Breakout 4](#s4)  | 🍕 lunch             | 🍕 lunch             |
 | 14:00    | ❌                   | 🧩 [Meeting](#t3)    | 🟢 [Breakout 4](#s4)  | ❌                   | 🧩 [Meeting](#f3)    |
 | 14:30    | ❌                   | 🧩 [Meeting](#t3)    | 🚾 break              | ❌                   | 🧩 [Meeting](#f3)    |
-| 15:00    | ❌                   | 🧩 [Meeting](#t3)    | 🔵 [Breakout 5](#s5)  | ❌                   | 🧩 [Meeting](#f3)    |
-| 15:30    | ❌                   | 🧩 [Meeting](#t3)    | 🔵 [Breakout 5](#s5)  | ❌                   | 🧩 [Meeting](#f3)    |
+| 15:00    | ❌                   | 🧩 [Meeting](#t3)    | 🔵 [Breakout 5](#s5)  | 🛠️ [Meeting](#r3)    | 🧩 [Meeting](#f3)    |
+| 15:30    | ❌                   | 🧩 [Meeting](#t3)    | 🔵 [Breakout 5](#s5)  | 🛠️ [Meeting](#r3)    | 🧩 [Meeting](#f3)    |
 | 16:00    | 🚾 break             | 🚾 break             | 🟣 [Breakout 6](#s6)  | 🚾 break             | 🚾 break             |
 | 16:30    | ❌                   | 🧩 [Meeting](#t4)    | 🟣 [Breakout 6](#s6)  | 🧩 [Meeting](#r4)    | 🧩 [Meeting](#f4)    |
 | 17:00    | ❌                   | 🧩 [Meeting](#t4)    | 🗣️ [W3C Plenary][]    | 🧩 [Meeting](#r4)    | 🧩 [Meeting](#f4)    |
@@ -191,6 +191,7 @@ _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot6)_
   <tr> <th align=left>Time</th>       <td>
                                         8:00 AM - 9:00 AM (<a href="https://www.w3.org/events/meetings/a97adab8-e1ae-4a2b-85cf-e6b6d3d35f00/20240926T080000/">calendar</a>)<br>
                                         11:00 AM - 12:30 PM (<a href="https://www.w3.org/events/meetings/3abb0d62-fb42-4d03-847f-d57393c85607/">calendar</a>)<br>
+                                        3:00 PM - 4:00 PM (<a href="https://www.w3.org/events/meetings/3db77274-f760-4060-80e2-cc13b616c055/">calendar</a>)<br>
                                         4:30 PM - 6:00 PM (<a href="https://www.w3.org/events/meetings/6a6be196-75d1-4a1f-95a5-bb9d37ea93dd/">calendar</a>)<br>
                                         <a href="#schedule">View Schedule</a>
                                       </td> </tr>
@@ -210,7 +211,7 @@ This is our regularly scheduled WECG Meeting. The agenda discussion is [here](ht
 
 #### 3:00 PM - 4:00 PM <a id=r3></a>
 
-* [60 min] Browser Tools and Testing Sync
+* [60 min] Browser Tools and Testing Sync ([calendar](https://www.w3.org/events/meetings/3db77274-f760-4060-80e2-cc13b616c055/))
 
 #### 4:30 PM - 6:00 PM <a id=r4></a>
 
