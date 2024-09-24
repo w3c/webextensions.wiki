@@ -193,7 +193,7 @@ _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot6)_
   <tr> <th align=left>Time</th>       <td>
                                         8:00 AM - 9:00 AM (<a href="https://www.w3.org/events/meetings/a97adab8-e1ae-4a2b-85cf-e6b6d3d35f00/20240926T080000/">calendar</a>)<br>
                                         11:00 AM - 12:30 PM (<a href="https://www.w3.org/events/meetings/3abb0d62-fb42-4d03-847f-d57393c85607/">calendar</a>)<br>
-                                        3:00 PM - 4:00 PM (<a href="https://www.w3.org/events/meetings/3db77274-f760-4060-80e2-cc13b616c055/">calendar</a>)<br>
+                                        3:00 PM - 4:00 PM (<a href="https://www.w3.org/events/meetings/f2bf3d58-2389-4e40-9e2c-34ff8fc3b749">calendar</a>)<br>
                                         4:30 PM - 6:00 PM (<a href="https://www.w3.org/events/meetings/6a6be196-75d1-4a1f-95a5-bb9d37ea93dd/">calendar</a>)<br>
                                         <a href="#schedule">View Schedule</a>
                                       </td> </tr>
