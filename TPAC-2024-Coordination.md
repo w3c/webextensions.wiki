@@ -210,7 +210,7 @@ This is our regularly scheduled WECG Meeting. The agenda discussion is [here](ht
 
   This session will review the permission-related topics that have come up in the past few weeks and open discussions on ways that we can improve the permission model.
 
-* [30 min] `browser` namespace
+* [30 min] TBD
 
 ### Friday
 
