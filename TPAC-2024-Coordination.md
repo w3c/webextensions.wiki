@@ -40,13 +40,15 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 
 Meeting minutes: https://docs.google.com/document/d/1Cg1hHvR7lAYUk4MPYKZPdlfpkMg6eLsB_DJxiC2jxSM/edit?usp=sharing
 
-WORK IN PROGRESS
+If you'd like to suggest changes or discuss the current draft, please post to our Matrix channel: [#wecg:mozilla.org](https://matrix.to/#/#wecg:mozilla.org)
 
-Simeon (@dotproto) is still working on the agenda. If you'd like to suggest changes or discuss the current draft, please post to our Matrix channel: [#wecg:mozilla.org](https://matrix.to/#/#wecg:mozilla.org)
+<details><summary>Start of meeting</summary>
 
-* [ ] Identify topic leads
-* [ ] Reach out to topic leads to provide more instructions
-* [X] Restructure days to reduce the number of H3 headers
+- Intros (if new people)
+- Review agenda & changes
+- Questions?
+
+</details>
 
 ### Monday
 
