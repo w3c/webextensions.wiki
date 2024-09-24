@@ -205,7 +205,7 @@ This is our regularly scheduled WECG Meeting. The agenda discussion is [here](ht
 
 #### 4:30 PM - 6:00 PM <a id=r4></a>
 
-* [30 min] Experimental APIs
+* [30 min] TBD
 * [30 min] WebExtensions permission model
 
   This session will review the permission-related topics that have come up in the past few weeks and open discussions on ways that we can improve the permission model.
