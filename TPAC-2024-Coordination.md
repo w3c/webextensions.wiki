@@ -121,8 +121,8 @@ Devlin is not available from 11:00-11:30
 #### 9:00 AM - 10:30 AM <a id=t1></a>
 
 * [5 min] Agenda review
-* [25 min] Converting to a working group
-* [60 min] Community prioritization of medium-scoped features we've all agreed are reasonable (Oliver)
+* [30 min] Experimental APIs
+* [55 min] Community prioritization of medium-scoped features we've all agreed are reasonable (Oliver)
 
 #### 11:00 AM - 12:30 PM <a id=t2></a>
 
