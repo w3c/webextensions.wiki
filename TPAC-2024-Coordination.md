@@ -184,6 +184,9 @@ _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot5)_
 
 _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot6)_
 
+* WinterCG ([issue](https://github.com/w3c/tpac2024-breakouts/issues/76), [calendar](https://www.w3.org/events/meetings/6ec14ef1-ecaa-437a-a8d7-b190a3ebbb61/)
+    * (@dotproto) May have some overlap with novel JS engine use in WebExtensions.
+
 ### Thursday
 
 <table>
