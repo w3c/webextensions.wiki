@@ -187,7 +187,9 @@ _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot6)_
 ### Thursday
 
 <table>
-  <tr> <th align=left>Location</th>   <td>Catalina 7, Lower Level -1</td> </tr>
+  <tr> <th align=left>Location</th>   <td>Catalina 7, Lower Level -1<br>
+                                          Catalina 3 (3:00 PM only)
+                                      </td> </tr>
   <tr> <th align=left>Time</th>       <td>
                                         8:00 AM - 9:00 AM (<a href="https://www.w3.org/events/meetings/a97adab8-e1ae-4a2b-85cf-e6b6d3d35f00/20240926T080000/">calendar</a>)<br>
                                         11:00 AM - 12:30 PM (<a href="https://www.w3.org/events/meetings/3abb0d62-fb42-4d03-847f-d57393c85607/">calendar</a>)<br>
