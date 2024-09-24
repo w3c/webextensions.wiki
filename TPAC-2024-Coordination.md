@@ -201,7 +201,8 @@ This is our regularly scheduled WECG Meeting. The agenda discussion is [here](ht
 #### 11:00 AM - 12:30 PM <a id=r2></a>
 
 * [5 min] Agenda review
-* [85 min] Issue triage & backlog grooming
+* [60 min] MessageFormat 2 - presentation & discussion
+* [30 min] Issue triage & backlog grooming
 
 #### 4:30 PM - 6:00 PM <a id=r4></a>
 
