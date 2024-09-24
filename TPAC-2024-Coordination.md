@@ -208,6 +208,10 @@ This is our regularly scheduled WECG Meeting. The agenda discussion is [here](ht
 * [60 min] MessageFormat 2 - presentation & discussion
 * [30 min] Issue triage & backlog grooming
 
+#### 3:00 PM - 4:00 PM <a id=r3></a>
+
+* [60 min] Browser Tools and Testing Sync
+
 #### 4:30 PM - 6:00 PM <a id=r4></a>
 
 * [30 min] TBD
