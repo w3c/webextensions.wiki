@@ -130,10 +130,12 @@ Devlin is not available from 11:00-11:30
 
 #### 2:00 PM - 4:00 PM <a id=t3></a>
 
-* [30 min] Declarative cosmetic rules (#362)
-* [30 min] WebExtensions integration into Web Platform Test
-* [30 min] TBD
-* [30 min] TBD
+Canceled due to Anaheim power outage.
+
+* ~[30 min] Declarative cosmetic rules (#362)~
+* ~[30 min] WebExtensions integration into Web Platform Test~
+* ~[30 min] TBD~
+* ~[30 min] TBD~
 
 #### 4:30 PM - 6:00 PM <a id=t4></a>
 
