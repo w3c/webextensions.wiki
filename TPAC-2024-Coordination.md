@@ -24,8 +24,8 @@ This page will be used to help coordinate the WebExtension Community Group's (WE
 | 13:30    | 🍕 lunch             | 🍕 lunch             | 🟢 [Breakout 4](#s4)  | 🍕 lunch             | 🍕 lunch             |
 | 14:00    | ❌                   | 🧩 [Meeting](#t3)    | 🟢 [Breakout 4](#s4)  | ❌                   | 🧩 [Meeting](#f3)    |
 | 14:30    | ❌                   | 🧩 [Meeting](#t3)    | 🚾 break              | ❌                   | 🧩 [Meeting](#f3)    |
-| 15:00    | ❌                   | 🧩 [Meeting](#t3)    | 🔵 [Breakout 5](#s5)  | 🛠️ [Meeting](#r3)    | 🧩 [Meeting](#f3)    |
-| 15:30    | ❌                   | 🧩 [Meeting](#t3)    | 🔵 [Breakout 5](#s5)  | 🛠️ [Meeting](#r3)    | 🧩 [Meeting](#f3)    |
+| 15:00    | ❌                   | 🧩 [Meeting](#t3)    | 🔵 [Breakout 5](#s5)  | 🛠️ [Meeting](#r3)*   | 🧩 [Meeting](#f3)    |
+| 15:30    | ❌                   | 🧩 [Meeting](#t3)    | 🔵 [Breakout 5](#s5)  | 🛠️ [Meeting](#r3)*   | 🧩 [Meeting](#f3)    |
 | 16:00    | 🚾 break             | 🚾 break             | 🟣 [Breakout 6](#s6)  | 🚾 break             | 🚾 break             |
 | 16:30    | ❌                   | 🧩 [Meeting](#t4)    | 🟣 [Breakout 6](#s6)  | 🧩 [Meeting](#r4)    | 🧩 [Meeting](#f4)    |
 | 17:00    | ❌                   | 🧩 [Meeting](#t4)    | 🗣️ [W3C Plenary][]    | 🧩 [Meeting](#r4)    | 🧩 [Meeting](#f4)    |
