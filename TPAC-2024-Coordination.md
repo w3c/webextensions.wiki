@@ -211,7 +211,9 @@ This is our regularly scheduled WECG Meeting. The agenda discussion is [here](ht
 
 #### 3:00 PM - 4:00 PM <a id=r3></a>
 
-* [60 min] Browser Tools and Testing Sync ([calendar](https://www.w3.org/events/meetings/3db77274-f760-4060-80e2-cc13b616c055/))
+[Catalina 3][map]
+
+* [60 min] Browser Tools and Testing Sync ([calendar](https://www.w3.org/events/meetings/f2bf3d58-2389-4e40-9e2c-34ff8fc3b749/))
 
 #### 4:30 PM - 6:00 PM <a id=r4></a>
 
