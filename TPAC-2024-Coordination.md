@@ -50,6 +50,11 @@ If you'd like to suggest changes or discuss the current draft, please post to ou
 
 </details>
 
+### To Reschedule
+
+* [30 min] Declarative cosmetic rules (#362)
+* [30 min] WebExtensions integration into Web Platform Test
+
 ### Monday
 
 <table>
@@ -173,6 +178,9 @@ _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot3)_
 
 #### 13:15 - 14:15 <a id=s4>
 
+* Context for credentials and other permissions ([issue](https://github.com/w3c/tpac2024-breakouts/issues/77), [calendar](https://www.w3.org/events/meetings/99b6da9b-7e68-45f8-bd5f-cdc0df7189bd/))
+
+
 _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot4)_
 
 #### 14:45 - 15:45 <a id=s5>
@@ -224,7 +232,7 @@ This is our regularly scheduled WECG Meeting. The agenda discussion is [here](ht
 
 #### 4:30 PM - 6:00 PM <a id=r4></a>
 
-* [30 min] TBD
+* [30 min] Event management in extensions (Devlin)
 * [30 min] WebExtensions permission model
 
   This session will review the permission-related topics that have come up in the past few weeks and open discussions on ways that we can improve the permission model.
@@ -290,4 +298,3 @@ Topics that are not currently scheduled on the agenda:
 [map]: https://assets.hiltonstatic.com/images/v1694101892/dx/wp/snaahhh-hilton-anaheim/media-library/2023-Function-Space-Brochure-FINAL-ua/2023-Function-Space-Brochure-FINAL-ua.pdf#page=4
 [W3C Plenary]: https://www.w3.org/2024/09/TPAC/ac-agenda.html
 [W3C @ 30]: https://www.w3.org/2024/09/TPAC/w3c-30.html
-[schedule]: #schedule
