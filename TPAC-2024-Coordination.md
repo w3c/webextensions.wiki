@@ -181,7 +181,7 @@ _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot3)_
 #### 13:15 - 14:15 <a id=s4>
 
 * Context for credentials and other permissions ([issue](https://github.com/w3c/tpac2024-breakouts/issues/77), [calendar](https://www.w3.org/events/meetings/99b6da9b-7e68-45f8-bd5f-cdc0df7189bd/))
-
+* Why is it like this? Installed Web Apps - how they are built, function, and struggle today. ([issue](https://github.com/w3c/tpac2024-breakouts/issues/67), [calendar](https://www.w3.org/events/meetings/0f508bce-5002-49ba-a8e6-8c80037b9166/))
 
 _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot4)_
 
