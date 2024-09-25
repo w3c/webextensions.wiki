@@ -173,6 +173,8 @@ _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot2)_
 #### 11:15 - 12:15 <a id=s3>
 
 * Purposeful Permissions - Adding data use information to permission prompts ([issue](https://github.com/w3c/tpac2024-breakouts/issues/64), [calendar](https://www.w3.org/events/meetings/5e346b27-9fdb-43cf-b323-0e9254b4b0ec/))
+* Defining views ([issue](https://github.com/w3c/tpac2024-breakouts/issues/46), [calendar](https://www.w3.org/events/meetings/366284c0-35c5-416f-9b40-b76e43c49da5/))
+    * @dotproto
 
 _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot3)_
 
