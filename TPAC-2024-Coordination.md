@@ -180,8 +180,12 @@ _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot3)_
 
 #### 13:15 - 14:15 <a id=s4>
 
+* AI Model Storage ([issue](https://github.com/w3c/tpac2024-breakouts/issues/15), [calendar](https://www.w3.org/events/meetings/90030c25-9d89-4e3c-82f8-ef05200d73db/))
+    * @dotproto
 * Context for credentials and other permissions ([issue](https://github.com/w3c/tpac2024-breakouts/issues/77), [calendar](https://www.w3.org/events/meetings/99b6da9b-7e68-45f8-bd5f-cdc0df7189bd/))
 * Why is it like this? Installed Web Apps - how they are built, function, and struggle today. ([issue](https://github.com/w3c/tpac2024-breakouts/issues/67), [calendar](https://www.w3.org/events/meetings/0f508bce-5002-49ba-a8e6-8c80037b9166/))
+* What security guidance should we give web developers?
+    * @oliverdunk, @Rob--W
 
 _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot4)_
 
