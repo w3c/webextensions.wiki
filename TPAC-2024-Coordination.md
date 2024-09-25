@@ -161,6 +161,7 @@ _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot1)_
 * Ladybird: A new, independent browser engine — written from scratch ([issue](https://github.com/w3c/tpac2024-breakouts/issues/56), [calendar](https://www.w3.org/events/meetings/8e1ca708-fdbf-4264-a79b-4c953fa85248/))
 * Page Embedded Permission Control (PEPC): Safely embedding permission entry points in web content ([issue](https://github.com/w3c/tpac2024-breakouts/issues/18), [calendar](https://www.w3.org/events/meetings/2912dccd-bd4d-4671-b63f-c045c7a1703a/))
 * The Future of Popups! ([issue](https://github.com/w3c/tpac2024-breakouts/issues/32), [calendar](https://www.w3.org/events/meetings/d7345d9c-5423-42db-9b76-e0c373b5a9a1/))
+    * @dotproto, @mukul-p, @aselya
 
 _[Check other breakouts](https://www.w3.org/2024/09/TPAC/breakouts.html#slot2)_
 
