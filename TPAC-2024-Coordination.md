@@ -309,7 +309,7 @@ Topics that are not currently scheduled on the agenda:
 
 | Name                     | Affiliation       | Days                                          |
 | ------------------------ | ----------------- | --------------------------------------------- |
-| Brian Weinstein          | Apple             | Monday - Friday                               |
+| Brian Weinstein          | Apple             | Monday - Thursday                               |
 | David Johnson            | Apple             | Monday - Friday                               |
 | Elijah Sawyers           | Apple             | Monday - Friday                               |
 | Timothy Hatcher          | Apple             | Monday (remote), Tuesday - Friday (in-person) |
