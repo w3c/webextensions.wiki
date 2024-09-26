@@ -50,11 +50,6 @@ If you'd like to suggest changes or discuss the current draft, please post to ou
 
 </details>
 
-### To Reschedule
-
-* [30 min] Declarative cosmetic rules (#362)
-* [30 min] WebExtensions integration into Web Platform Test
-
 ### Monday
 
 <table>
@@ -228,7 +223,7 @@ This is our regularly scheduled WECG Meeting. The agenda discussion is [here](ht
 
 * [5 min] Agenda review
 * [60 min] MessageFormat 2 - presentation & discussion
-* [30 min] Issue triage & backlog grooming
+* [30 min] Declarative cosmetic rules (#362)
 
 #### 3:00 PM - 4:00 PM <a id=r3></a>
 
@@ -238,12 +233,41 @@ This is our regularly scheduled WECG Meeting. The agenda discussion is [here](ht
 
 #### 4:30 PM - 6:00 PM <a id=r4></a>
 
-* [30 min] Event management in extensions (Devlin)
-* [30 min] WebExtensions permission model
+[30 min] Event management in extensions (Devlin)
 
-  This session will review the permission-related topics that have come up in the past few weeks and open discussions on ways that we can improve the permission model.
+<details><summary>[30 min] WebExtensions permission model</summary>
 
-* [30 min] TBD
+This session will review the permission-related topics that have come up in the past few weeks and open discussions on ways that we can improve the permission model.
+
+<details><summary>Scope permissions by URL</summary>
+
+```json
+{
+  /* ... */
+  "permissions": [{
+    "tabs": {},
+    "cookies": {
+      "matches": ["*://api.example.com/*]
+    }
+  }]
+}
+```
+
+</details>
+
+Issues in the 600 range related to permissions:
+
+* [Issue 687](https://github.com/w3c/webextensions/issues/687): Proposal: Targeted Permissions
+* [Issue 688](https://github.com/w3c/webextensions/issues/688): `dev_permissions` / `self_permissions` key in manifest
+* [Issue 658](https://github.com/w3c/webextensions/issues/658): Proposal: API to allow incognito access 
+* [Issue 657](https://github.com/w3c/webextensions/issues/657): [MV3] Clarify browser inconsistency for temporary host permissions granted on extension click
+* [Issue 653](https://github.com/w3c/webextensions/issues/653): API for extensions to exclusion/deny list their content scripts
+* [Issue 631](https://github.com/w3c/webextensions/issues/631): "side_panel":{} declaration should automatically grant sidePanel permission 
+* [Issue 619](https://github.com/w3c/webextensions/issues/619): Proposal: Add alias for tabs permission
+
+</details>
+
+[30 min] WebExtensions integration into Web Platform Test
 
 ### Friday
 
@@ -268,7 +292,7 @@ This is our regularly scheduled WECG Meeting. The agenda discussion is [here](ht
 
 #### 2:00 PM - 4:00 PM <a id=f3></a>
 
-* [120 min] TBD
+* [120 min] Issue triage & backlog grooming
 
 #### 4:30 PM - 6:00 PM <a id=f4></a>
 
