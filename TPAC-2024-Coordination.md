@@ -296,7 +296,7 @@ Issues in the 600 range related to permissions:
 
 #### 4:30 PM - 6:00 PM <a id=f4></a>
 
-* [90 min] Hacky hack hack
+* [90 min] Hacky hacky hack
 
 ## Other topics
 
