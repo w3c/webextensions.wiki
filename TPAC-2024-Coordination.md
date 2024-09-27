@@ -321,10 +321,6 @@ Topics that are not currently scheduled on the agenda:
 | Simeon Vincent           | Mozilla           | Monday - Friday                               |
 | Tomislav Jovanovic       | Mozilla           | Monday - Friday                               |
 
-## Instructions
-
-### Topic leads
-
 [map]: https://assets.hiltonstatic.com/images/v1694101892/dx/wp/snaahhh-hilton-anaheim/media-library/2023-Function-Space-Brochure-FINAL-ua/2023-Function-Space-Brochure-FINAL-ua.pdf#page=4
 [W3C Plenary]: https://www.w3.org/2024/09/TPAC/ac-agenda.html
 [W3C @ 30]: https://www.w3.org/2024/09/TPAC/w3c-30.html
