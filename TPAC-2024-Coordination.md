@@ -292,11 +292,12 @@ Issues in the 600 range related to permissions:
 
 #### 2:00 PM - 4:00 PM <a id=f3></a>
 
-* [120 min] WebExtensions Specification
+* [120 min] Mini WPT hackathon!
 
 #### 4:30 PM - 6:00 PM <a id=f4></a>
 
-* [90 min] Hacky hacky hack
+* [60 min] Spec hacking?
+* End at 5:30?
 
 ## Other topics
 
