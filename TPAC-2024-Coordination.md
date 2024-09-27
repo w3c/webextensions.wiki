@@ -288,16 +288,15 @@ Issues in the 600 range related to permissions:
 
 #### 11:00 AM - 12:30 PM <a id=f2></a>
 
-* [90 min] WebExtensions Specification
+* [90 min] Issue triage & backlog grooming
 
 #### 2:00 PM - 4:00 PM <a id=f3></a>
 
-* [120 min] Issue triage & backlog grooming
+* [120 min] WebExtensions Specification
 
 #### 4:30 PM - 6:00 PM <a id=f4></a>
 
-* [90 min] TBD
-
+* [90 min] Hacky hack hack
 
 ## Other topics
 
