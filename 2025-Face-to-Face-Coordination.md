@@ -1,0 +1,1 @@
+This page will be used to collect information related to the Web Extensions Community Group's March 2025 in person meet up in Berlin.
