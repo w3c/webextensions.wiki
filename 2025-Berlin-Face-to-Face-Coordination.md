@@ -1,1 +1,0 @@
-This page will be used to help coordinate the WebExtensions Community Group's 2025 in person meet up being hosted by Mozilla Berlin.
