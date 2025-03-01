@@ -1,3 +1,4 @@
+This page will be used to collect information related to the Web Extensions Community Group's March 2025 in person meet up in Berlin.
 
 Start | Tuesday                           | Wednesday    | Thursday      | Friday        |
 ----- | --------------------------------- | ------------ | ------------- | ------------- |
@@ -32,10 +33,10 @@ Start | Tuesday                           | Wednesday    | Thursday      | Frida
 16:30 | 👓 Session 6                      | 💥 Session 12 | 🏁 Session 18 | 🌺 Session 24 |
 16:45 | 💤 End of day                     | 💤 End of day | 💤 End of day | 💤 End of day |
 
-## <a id=t1></a>State of the Browsers 
+## <a id=t1></a>State of the Browsers
 
 TBD
 
-## <a id=t2></a>State of the Extensions 
+## <a id=t2></a>State of the Extensions
 
 TBD
