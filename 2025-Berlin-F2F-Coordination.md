@@ -2,7 +2,14 @@ This page will be used to collect information related to the Web Extensions Comm
 
 # Logistics
 
-TODO: Address
+## Venue
+
+Mozilla Berlin
+Gebäude 3, 4. Obergeschoss
+Schlesische Straße 27
+10997 Berlin
+
+https://maps.app.goo.gl/y7HNq2YXUQmiZh127
 
 ## Health and Safety
 
@@ -20,21 +27,28 @@ TBD
 
 ## Meals and refreshments
 
-TBD
+Meals are not provided. There are a lot of restaurants in the immediate area around the office; attendees are encouraged to self organize meals with other attendees.
+
+Attendees are welcome to the bottled drinks, snacks, and tea/coffee available in the kitchen area outside the meeting rooms we'll be using.
 
 ## Recommended Hotels
 
-TBD
+There are number of hotels around East Side Gallery, which is about a 15 minute walk away from the venue. Some options that are commonly booked by visitors to this office include:
+
+* Hampton by Hilton Berlin City East Side Gallery
+* Hotel Indigo Berlin - East Side Gallery
+* Schulz Hotel Berliner Mauer
+* Hotel nhow Berlin
 
 ## Weather
 
-TBD
+Projections estimate the weather will be roughly 41-56℉ / 5-13℃ and overcast with a chance of rain.
 
 # Travel
 
 ## Airports
 
-Berlin Brandenburg Airport (IATA: BER, ICAO: EDDB) is Berlin's sole international airport. It takes about 1:30 to get from BER to hotels near the venue by train or about 0:30 to travel by car.
+Berlin Brandenburg Airport (IATA: BER, ICAO: EDDB) is Berlin's sole international airport. It takes about 1h 30m to get from BER to the East Side Gallery area (which has many hotels) by train or about 30m to travel by car.
 
 ## Parking
 
