@@ -13,6 +13,8 @@ Schlesische Straße 27
 
 https://maps.app.goo.gl/y7HNq2YXUQmiZh127
 
+Attendees will need to check in at Mozilla's front desk on the 4th floor every day.
+
 ## Health and Safety
 
 We encourage attendees to take the necessary precautions to protect themselves and other participants who will come from around the world where the impact of illness may vary greatly. To that end, we recommend all attendees take precautions such as masking when traveling and, if possible, testing for COVID prior to arriving at the meeting each day. 
