@@ -4,10 +4,12 @@ This page will be used to collect information related to the Web Extensions Comm
 
 ## Venue
 
+```
 Mozilla Berlin
 Gebäude 3, 4. Obergeschoss
 Schlesische Straße 27
 10997 Berlin
+```
 
 https://maps.app.goo.gl/y7HNq2YXUQmiZh127
 
