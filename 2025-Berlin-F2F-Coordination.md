@@ -1,5 +1,48 @@
 This page will be used to collect information related to the Web Extensions Community Group's March 2025 in person meet up in Berlin.
 
+# Logistics
+
+[[Physical location]]
+
+## Health and Safety
+
+We encourage attendees to take the necessary precautions to protect themselves and other participants who will come from around the world where the impact of illness may vary greatly. To that end, we recommend all attendees take precautions such as masking when traveling and, if possible, testing for COVID prior to arriving at the meeting each day. 
+
+- Masks and daily testing are left to individual choice.
+- If you feel unwell, please do not attend in person.
+- The [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/) requires respecting the personal boundaries of all fellow participants and forbids deliberately exposing others to contagious disease.
+
+COVID tests should be available at local pharmacies. Some attendees may have extras if needed. 
+
+## Social events and dinners
+
+TBD
+
+## Meals and refreshments
+
+TBD
+
+## Recommended Hotels
+
+TBD
+
+## Weather
+
+TBD
+
+# Travel
+
+## Airports
+
+Berlin Brandenburg Airport (IATA: BER, ICAO: EDDB) is Berlin's sole international airport. It takes about 1:30 to get from BER to hotels near the venue by train or about 0:30 to travel by car.
+
+## Parking
+
+We do not recommend renting a car. Parking at the Mozilla Berlin office is very limited.
+
+# Schedule
+
+
 Start | Tuesday                           | Wednesday    | Thursday      | Friday        |
 ----- | --------------------------------- | ------------ | ------------- | ------------- |
 09:30 | 🚪 Doors open                     | 🚪 Doors open | 🚪 Doors open | 🚪 Doors open |
