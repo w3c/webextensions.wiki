@@ -2,7 +2,7 @@ This page will be used to collect information related to the Web Extensions Comm
 
 # Logistics
 
-[[Physical location]]
+TODO: Address
 
 ## Health and Safety
 
