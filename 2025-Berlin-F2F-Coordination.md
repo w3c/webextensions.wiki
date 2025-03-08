@@ -31,7 +31,7 @@ TBD
 
 ## Meals and refreshments
 
-Meals are not provided. There are a lot of restaurants in the immediate area around the office; attendees are encouraged to self organize meals with other attendees.
+Lunch is not provided. The area around the office has a good number of restaurants; attendees are encouraged to self organize meals with other attendees.
 
 Attendees are welcome to the bottled drinks, snacks, and tea/coffee available in the kitchen area outside the meeting rooms we'll be using.
 
