@@ -94,6 +94,9 @@ Start | Tuesday                           | Wednesday    | Thursday      | Frida
 16:30 | 👓 Session 6                      | 💥 Session 12 | 🏁 Session 18 | 🌺 Session 24 |
 16:45 | 💤 End of day                     | 💤 End of day | 💤 End of day | 💤 End of day |
 
+
+# Tuesday, March 25
+
 ## <a id=t1></a>State of the Browsers
 
 TBD
@@ -101,3 +104,9 @@ TBD
 ## <a id=t2></a>State of the Extensions
 
 TBD
+
+# Wednesday, March 26
+
+# Thursday, March 27
+
+# Friday, March 28
