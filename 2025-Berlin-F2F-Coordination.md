@@ -48,20 +48,19 @@ There are number of hotels around East Side Gallery, which is about a 15 minute 
 
 Projections estimate the weather will be roughly 41-56℉ / 5-13℃ and overcast with a chance of rain.
 
-# Travel
+## Travel
 
-## Airports
+### Airports
 
 Berlin Brandenburg Airport (IATA: BER, ICAO: EDDB) is Berlin's sole international airport. It takes about 1h 30m to get from BER to the East Side Gallery area (which has many hotels) by train or about 30m to travel by car.
 
-## Parking
+### Parking
 
 We do not recommend renting a car. Parking at the Mozilla Berlin office is very limited.
 
 # Schedule
 
-
-Start | Tuesday                           | Wednesday    | Thursday      | Friday        |
+Time  | Tuesday                           | Wednesday    | Thursday      | Friday        |
 ----- | --------------------------------- | ------------ | ------------- | ------------- |
 09:30 | 🚪 Doors open                     | 🚪 Doors open | 🚪 Doors open | 🚪 Doors open |
 09:45 | 💤                                | 💤            | 💤            | 💤            |
