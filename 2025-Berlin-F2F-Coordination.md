@@ -1,6 +1,10 @@
 This page will be used to collect information related to the Web Extensions Community Group's March 2025 in person meet up in Berlin.
 
+<details><summary>
+
 # Logistics
+
+</summary>
 
 ## Venue
 
@@ -57,6 +61,8 @@ Berlin Brandenburg Airport (IATA: BER, ICAO: EDDB) is Berlin's sole internationa
 ### Parking
 
 We do not recommend driving to this event as parking at the venue is very limited.
+
+</details>
 
 # Schedule
 
