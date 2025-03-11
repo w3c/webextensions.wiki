@@ -94,7 +94,9 @@ Start | Tuesday                           | Wednesday    | Thursday      | Frida
 16:30 | 👓 Session 6                      | 💥 Session 12 | 🏁 Session 18 | 🌺 Session 24 |
 16:45 | 💤 End of day                     | 💤 End of day | 💤 End of day | 💤 End of day |
 
-# Agenda topics
+# Agenda topics 
+
+_This section is a temporary staging area to help organize the event._
 
 The following list contains items that have been identified as potential topics, but have not yet been integrated into [the schedule](#user-content-schedule).
 
