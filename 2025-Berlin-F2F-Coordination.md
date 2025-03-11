@@ -94,6 +94,31 @@ Start | Tuesday                           | Wednesday    | Thursday      | Frida
 16:30 | 👓 Session 6                      | 💥 Session 12 | 🏁 Session 18 | 🌺 Session 24 |
 16:45 | 💤 End of day                     | 💤 End of day | 💤 End of day | 💤 End of day |
 
+# Agenda topics
+
+The following list contains items that have been identified as potential topics, but have not yet been integrated into [the schedule](#user-content-schedule).
+
+* [2 sessions] Advance conversations around creating a working group. 
+  * If we create a WG, how do we handle the CG? Let’s establish a plan. Who chairs? How do they work together? Can we use CG as an incubator for WG? When does something get “tossed over the wall”? 
+  * What formal processes we need to follow
+* Long term direction discussions - event target, future API design goals, declarative vs. imperative (can we establish principals?), etc.
+* DNR: what are we missing? 
+* Cosmetic rules (maybe?)
+* [2 sessions] Testing sync — getting tests written, and running on WPT.fyi, interop 2026?
+* How do we finally write a spec?
+  * Can we write tests if we don’t know what the spec is?
+  * If we’re writing a test, we should spec it. 
+  * Can we take a WHATWG-like approach to this effort? Document what we do, use that to identify and address inconsistencies.
+* Platform documentation - can we align on MDN as a browser neutral authoritative source?
+  * How do we approach browser-specific API docs?
+  * How do we cover cross-browser topics in prose?
+  * Extension to collect BCD data (Rob has one, IIRC)
+* Leads-only discussion
+* [2 sessions] Bug triage sessions
+* Proposal PR resolution
+* Kickoff
+  * State of the Browsers – overview from each team on what they worked on/landed over the past 6 months. We all know what we’re working on, but we don’t necessarily know what each other are working on. Help inform discussion. 15 min of presentation each, 15 min of Q&A
+  * State of the Extensions – 5-10 min update on pain points, etc
 
 # Tuesday, March 25
 
