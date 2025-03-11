@@ -56,7 +56,7 @@ Berlin Brandenburg Airport (IATA: BER, ICAO: EDDB) is Berlin's sole internationa
 
 ### Parking
 
-We do not recommend renting a car. Parking at the Mozilla Berlin office is very limited.
+We do not recommend driving to this event as parking at the venue is very limited.
 
 # Schedule
 
