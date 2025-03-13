@@ -70,34 +70,34 @@ Time  | Tuesday                           | Wednesday    | Thursday      | Frida
 ----- | --------------------------------- | ------------ | ------------- | ------------- |
 09:30 | 🚪 Doors Open                     | 🚪 Doors Open | 🚪 Doors Open | 🚪 Doors Open |
 09:45 | 💤                                | 💤            | 💤            | 💤            |
-10:00 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Session 1)](#w1) | ✋ Session 13 | 💎 Session 19 |
-10:15 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Session 1)](#w1) | ✋ Session 13 | 💎 Session 19 |
-10:30 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Session 1)](#w1) | ✋ Session 13 | 💎 Session 19 |
-10:45 | 💖 [State of the Extensions](#t2) | 🪲 [Bug Triage (Session 1)](#w1) | ✨ Session 14 | 🎱 Session 20 |
-11:00 | 🚾 break                          | 🚾 break                         | 🚾 break      | 🚾 break      |
-11:15 | 🎴 Session 2                      | 👥 [Leads-only Discussion](#w2)  | ✨ Session 14 | 🎱 Session 20 |
-11:30 | 🎴 Session 2                      | 👥 [Leads-only Discussion](#w2)  | ✨ Session 14 | 🎱 Session 20 |
-11:45 | 🎴 Session 2                      | 👥 [Leads-only Discussion](#w2)  | ✨ Session 14 | 🎱 Session 20 |
-12:00 | 🍕 Lunch                          | 🍕 Lunch                         | 🍕 Lunch      | 🍕 Lunch      |
-12:15 | 🍕 Lunch                          | 🍕 Lunch                         | 🍕 Lunch      | 🍕 Lunch      |
-12:30 | 🍕 Lunch                          | 🍕 Lunch                         | 🍕 Lunch      | 🍕 Lunch      |
-12:45 | 🍕 Lunch                          | 🍕 Lunch                         | 🍕 Lunch      | 🍕 Lunch      |
-13:00 | 🍕 Lunch                          | 🍕 Lunch                         | 🍕 Lunch      | 🍕 Lunch      |
-13:15 | 🍕 Lunch                          | 🍕 Lunch                         | 🍕 Lunch      | 🍕 Lunch      |
-13:30 | 🤝 [WG Discussion (Part 1)](#t3)  | ☔️ Session 9                     | 🐶 Session 15  | 🍠 Session 21 |
-13:45 | 🤝 [WG Discussion (Part 1)](#t3)  | ☔️ Session 9                     | 🐶 Session 15  | 🍠 Session 21 |
-14:00 | 🤝 [WG Discussion (Part 1)](#t3)  | ☔️ Session 9                     | 🐶 Session 15  | 🍠 Session 21 |
-14:15 | ❓ [dNR: What’s Missing?](#t4)    | 👸 Session 10                    | 📝 Session 16 | 🌊 Session 22 |
-14:30 | ❓ [dNR: What’s Missing?](#t4)    | 👸 Session 10                    | 📝 Session 16 | 🌊 Session 22 |
-14:45 | ❓ [dNR: What’s Missing?](#t4)    | 👸 Session 10                    | 📝 Session 16 | 🌊 Session 22 |
-15:00 | 🚾 Break                          | 🚾 Break                         | 🚾 Break      | 🚾 Break      |
-15:15 | 💅 [dNR: Cosmetic Rules?](#t5)    | 🎵 Session 11                    | 💓 Session 17 | 📛 Session 23 |
-15:30 | 💅 [dNR: Cosmetic Rules?](#t5)    | 🎵 Session 11                    | 💓 Session 17 | 📛 Session 23 |
-15:45 | 💅 [dNR: Cosmetic Rules?](#t5)    | 🎵 Session 11                    | 💓 Session 17 | 📛 Session 23 |
-16:00 | 👓 Session 6                      | 💥 Session 12                    | 📣 Regular WECG Meeting | 🌺 Session 24 |
-16:15 | 👓 Session 6                      | 💥 Session 12                    | 📣 Regular WECG Meeting | 🌺 Session 24 |
-16:30 | 👓 Session 6                      | 💥 Session 12                    | 📣 Regular WECG Meeting | 🌺 Session 24 |
-16:45 | 💤 End of Day                     | 💤 End of Day                    | 💤 End of Day | 💤 End of Day |
+10:00 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Session 1)](#w1)   | ✋ Session 13 | 💎 Session 19 |
+10:15 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Session 1)](#w1)   | ✋ Session 13 | 💎 Session 19 |
+10:30 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Session 1)](#w1)   | ✋ Session 13 | 💎 Session 19 |
+10:45 | 💖 [State of the Extensions](#t2) | 🪲 [Bug Triage (Session 1)](#w1)   | ✨ Session 14 | 🎱 Session 20 |
+11:00 | 🚾 Break                          | 🚾 Break                           | 🚾 Break      | 🚾 Break      |
+11:15 | 🎴 Session 2                      | 👥 [Leads-only Discussion](#w2)    | ✨ Session 14 | 🎱 Session 20 |
+11:30 | 🎴 Session 2                      | 👥 [Leads-only Discussion](#w2)    | ✨ Session 14 | 🎱 Session 20 |
+11:45 | 🎴 Session 2                      | 👥 [Leads-only Discussion](#w2)    | ✨ Session 14 | 🎱 Session 20 |
+12:00 | 🍕 Lunch                          | 🍕 Lunch                           | 🍕 Lunch      | 🍕 Lunch      |
+12:15 | 🍕 Lunch                          | 🍕 Lunch                           | 🍕 Lunch      | 🍕 Lunch      |
+12:30 | 🍕 Lunch                          | 🍕 Lunch                           | 🍕 Lunch      | 🍕 Lunch      |
+12:45 | 🍕 Lunch                          | 🍕 Lunch                           | 🍕 Lunch      | 🍕 Lunch      |
+13:00 | 🍕 Lunch                          | 🍕 Lunch                           | 🍕 Lunch      | 🍕 Lunch      |
+13:15 | 🍕 Lunch                          | 🍕 Lunch                           | 🍕 Lunch      | 🍕 Lunch      |
+13:30 | 🤝 [WG Discussion (Part 1)](#t3)  | 🗂️ [Platform Documentation](#w3)   | 🐶 Session 15  | 🍠 Session 21 |
+13:45 | 🤝 [WG Discussion (Part 1)](#t3)  | 🗂️ [Platform Documentation](#w3)   | 🐶 Session 15  | 🍠 Session 21 |
+14:00 | 🤝 [WG Discussion (Part 1)](#t3)  | ⚙️ [Content Script Params](#w4)    | 🐶 Session 15  | 🍠 Session 21 |
+14:15 | ❓ [dNR: What’s Missing?](#t4)    | ⚙️ [Content Script Params](#w4)    | 📝 Session 16 | 🌊 Session 22 |
+14:30 | ❓ [dNR: What’s Missing?](#t4)    | 👸 Session 10                      | 📝 Session 16 | 🌊 Session 22 |
+14:45 | ❓ [dNR: What’s Missing?](#t4)    | 👸 Session 10                      | 📝 Session 16 | 🌊 Session 22 |
+15:00 | 🚾 Break                          | 🚾 Break                           | 🚾 Break      | 🚾 Break      |
+15:15 | 💅 [dNR: Cosmetic Rules?](#t5)    | 🎵 Session 11                      | 💓 Session 17 | 📛 Session 23 |
+15:30 | 💅 [dNR: Cosmetic Rules?](#t5)    | 🎵 Session 11                      | 💓 Session 17 | 📛 Session 23 |
+15:45 | 💅 [dNR: Cosmetic Rules?](#t5)    | 🎵 Session 11                      | 💓 Session 17 | 📛 Session 23 |
+16:00 | 👓 Session 6                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 Regular WECG Meeting | 🌺 Session 24 |
+16:15 | 👓 Session 6                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 Regular WECG Meeting | 🌺 Session 24 |
+16:30 | 👓 Session 6                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 Regular WECG Meeting | 🌺 Session 24 |
+16:45 | 💤 End of Day                     | 💤 End of Day                      | 💤 End of Day | 💤 End of Day |
 
 # Tuesday, March 25
 
@@ -128,6 +128,22 @@ TBD
 TBD
 
 ## <a id=w2></a> Leads-only Discussion
+
+TBD
+
+## <a id=w3></a> Platform Documentation
+
+TBD
+
+## <a id=w4></a> Content Script Params
+
+TBD
+
+## <a id=w4></a> Content Script Params
+
+TBD
+
+## <a id=w6></a> Testing Sync (Session 1)
 
 TBD
 
