@@ -102,7 +102,12 @@ Time  | [Tuesday][day1] ([🗓️][cal1]) | [Wednesday][day2] ([🗓️][cal2]) 
 
 [Public meeting notes doc][Public notes]
 
+<details open><summary>
+
 # Tuesday, March 25
+
+</summary>
+
 [Schedule](#schedule) | [W3C Calendar event][cal1] | [Public notes][]
 
 ## <a id=t1></a>State of the Browsers
@@ -125,7 +130,12 @@ TBD
 
 TBD
 
+</details>
+<details open><summary>
+
 # Wednesday, March 26
+
+</summary>
 
 [Schedule](#schedule) | [W3C Calendar event][cal2] | [Public notes][]
 
@@ -153,7 +163,12 @@ TBD
 
 TBD
 
+</details>
+<details open><summary>
+
 # Thursday, March 27
+
+</summary>
 
 [Schedule](#schedule) | [W3C Calendar event][cal3] | [Public notes][]
 
@@ -161,9 +176,18 @@ TBD
 
 TBD
 
+</details>
+<details open><summary>
+
 # Friday, March 28
 
+</summary>
+
 [Schedule](#schedule) | [W3C Calendar event][cal4] | [Public notes][]
+
+<!-- CONTENT -->
+
+</details>
 
 
 <!-- Footer links -->
