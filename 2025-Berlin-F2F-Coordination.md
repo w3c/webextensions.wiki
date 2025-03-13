@@ -56,7 +56,7 @@ Projections estimate the weather will be roughly 41-56℉ / 5-13℃ and overcast
 
 ### Airports
 
-Berlin Brandenburg Airport (IATA: BER, ICAO: EDDB) is Berlin's sole international airport. It takes about 1h 30m to get from BER to the East Side Gallery area (which has many hotels) by train or about 30m to travel by car.
+Berlin Brandenburg Airport (IATA: BER, ICAO: EDDB) is Berlin's sole international airport. It takes about 30-45min to get from BER to the East Side Gallery area (which has many hotels) by train or about 30min to travel by car.
 
 ### Parking
 
