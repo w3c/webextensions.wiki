@@ -98,7 +98,7 @@ Time  | Tuesday                           | Wednesday    | Thursday      | Frida
 16:15 | 🍘 Session 5                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 [Regular WECG Meeting](#r6) | 🌺 Session 24 |
 16:30 | 👓 Session 6                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 [Regular WECG Meeting](#r6) | 🌺 Session 24 |
 16:45 | 👓 Session 6                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 [Regular WECG Meeting](#r6) | 🌺 Session 24 |
-16:45 | 💤 End of Day                     | 💤 End of Day                      | 💤 End of Day | 💤 End of Day |
+17:00 | 💤 End of Day                     | 💤 End of Day                      | 💤 End of Day | 💤 End of Day |
 
 # Tuesday, March 25
 
