@@ -66,7 +66,7 @@ We do not recommend driving to this event as parking at the venue is very limite
 
 # Schedule
 
-Time  | Tuesday                           | Wednesday    | Thursday      | Friday        |
+Time  | [Tuesday][day1] ([🗓️][cal1]) | [Wednesday][day2] ([🗓️][cal2]) | [Thursday][day3] ([🗓️][cal3]) | [Friday][day4] ([🗓️][cal4]) |
 ----- | --------------------------------- | ------------ | ------------- | ------------- |
 09:30 | 🚪 Doors Open                     | 🚪 Doors Open | 🚪 Doors Open | 🚪 Doors Open |
 09:45 | 💤                                | 💤            | 💤            | 💤            |
@@ -101,6 +101,7 @@ Time  | Tuesday                           | Wednesday    | Thursday      | Frida
 17:00 | 💤 End of Day                     | 💤 End of Day                      | 💤 End of Day | 💤 End of Day |
 
 # Tuesday, March 25
+[Schedule](#schedule) | [W3C Calendar event][cal1]
 
 ## <a id=t1></a>State of the Browsers
 
@@ -123,6 +124,8 @@ TBD
 TBD
 
 # Wednesday, March 26
+
+[Schedule](#schedule) | [W3C Calendar event][cal2]
 
 ## <a id=w1></a> Bug Triage (Session 1)
 
@@ -150,8 +153,25 @@ TBD
 
 # Thursday, March 27
 
+[Schedule](#schedule) | [W3C Calendar event][cal3]
+
 ## <a id=r6></a> Regular WECG Meeting
 
 TBD
 
 # Friday, March 28
+
+[Schedule](#schedule) | [W3C Calendar event][cal4]
+
+
+<!-- Footer links -->
+
+[day1]: #tuesday-march-25
+[day2]: #wednesday-march-26
+[day3]: #thursday-march-27
+[day4]: #friday-march-28
+
+[cal1]: https://www.w3.org/events/meetings/13b7d358-ecd5-494f-ae7c-56cfdbe077d1/20250325T093000/
+[cal2]: https://www.w3.org/events/meetings/13b7d358-ecd5-494f-ae7c-56cfdbe077d1/20250326T093000/
+[cal3]: https://www.w3.org/events/meetings/13b7d358-ecd5-494f-ae7c-56cfdbe077d1/20250327T093000/
+[cal4]: https://www.w3.org/events/meetings/13b7d358-ecd5-494f-ae7c-56cfdbe077d1/20250328T093000/
