@@ -100,8 +100,10 @@ Time  | [Tuesday][day1] ([🗓️][cal1]) | [Wednesday][day2] ([🗓️][cal2]) 
 16:45 | 👓 Session 6                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 [Regular WECG Meeting](#r6) | 🌺 Session 24 |
 17:00 | 💤 End of Day                     | 💤 End of Day                      | 💤 End of Day | 💤 End of Day |
 
+[Public meeting notes doc][Public notes]
+
 # Tuesday, March 25
-[Schedule](#schedule) | [W3C Calendar event][cal1]
+[Schedule](#schedule) | [W3C Calendar event][cal1] | [Public notes][]
 
 ## <a id=t1></a>State of the Browsers
 
@@ -125,7 +127,7 @@ TBD
 
 # Wednesday, March 26
 
-[Schedule](#schedule) | [W3C Calendar event][cal2]
+[Schedule](#schedule) | [W3C Calendar event][cal2] | [Public notes][]
 
 ## <a id=w1></a> Bug Triage (Session 1)
 
@@ -153,7 +155,7 @@ TBD
 
 # Thursday, March 27
 
-[Schedule](#schedule) | [W3C Calendar event][cal3]
+[Schedule](#schedule) | [W3C Calendar event][cal3] | [Public notes][]
 
 ## <a id=r6></a> Regular WECG Meeting
 
@@ -161,7 +163,7 @@ TBD
 
 # Friday, March 28
 
-[Schedule](#schedule) | [W3C Calendar event][cal4]
+[Schedule](#schedule) | [W3C Calendar event][cal4] | [Public notes][]
 
 
 <!-- Footer links -->
@@ -175,3 +177,5 @@ TBD
 [cal2]: https://www.w3.org/events/meetings/13b7d358-ecd5-494f-ae7c-56cfdbe077d1/20250326T093000/
 [cal3]: https://www.w3.org/events/meetings/13b7d358-ecd5-494f-ae7c-56cfdbe077d1/20250327T093000/
 [cal4]: https://www.w3.org/events/meetings/13b7d358-ecd5-494f-ae7c-56cfdbe077d1/20250328T093000/
+
+[Public notes]: https://docs.google.com/document/d/1vNpYgFydLZmboBMX2G8YV0T-m7YwI17evtytT48TQ6E/
