@@ -84,16 +84,16 @@ Time  | Tuesday                           | Wednesday    | Thursday      | Frida
 12:45 | 🍕 Lunch                          | 🍕 Lunch      | 🍕 Lunch      | 🍕 Lunch      |
 13:00 | 🍕 Lunch                          | 🍕 Lunch      | 🍕 Lunch      | 🍕 Lunch      |
 13:15 | 🍕 Lunch                          | 🍕 Lunch      | 🍕 Lunch      | 🍕 Lunch      |
-13:30 | 🤝 [Advance WG Discussion (Part 1)](#t3) | ☔️ Session 9  | 🐶 Session 15  | 🍠 Session 21 |
-13:45 | 🤝 [Advance WG Discussion (Part 1)](#t3) | ☔️ Session 9  | 🐶 Session 15  | 🍠 Session 21 |
-14:00 | 🤝 [Advance WG Discussion (Part 1)](#t3) | ☔️ Session 9  | 🐶 Session 15  | 🍠 Session 21 |
+13:30 | 🤝 [WG Discussion (Part 1)](#t3) | ☔️ Session 9  | 🐶 Session 15  | 🍠 Session 21 |
+13:45 | 🤝 [WG Discussion (Part 1)](#t3) | ☔️ Session 9  | 🐶 Session 15  | 🍠 Session 21 |
+14:00 | 🤝 [WG Discussion (Part 1)](#t3) | ☔️ Session 9  | 🐶 Session 15  | 🍠 Session 21 |
 14:15 | ❓ [dNR: What’s Missing?](#t4)           | 👸 Session 10 | 📝 Session 16 | 🌊 Session 22 |
 14:30 | ❓ [dNR: What’s Missing?](#t4)           | 👸 Session 10 | 📝 Session 16 | 🌊 Session 22 |
 14:45 | ❓ [dNR: What’s Missing?](#t4)           | 👸 Session 10 | 📝 Session 16 | 🌊 Session 22 |
 15:00 | 🚾 break                          | 🚾 break      | 🚾 break      | 🚾 break      |
-15:15 | 💅 [Cosmetic Rules?](#t5)                | 🎵 Session 11 | 💓 Session 17 | 📛 Session 23 |
-15:30 | 💅 [Cosmetic Rules?](#t5)                | 🎵 Session 11 | 💓 Session 17 | 📛 Session 23 |
-15:45 | 💅 [Cosmetic Rules?](#t5)                | 🎵 Session 11 | 💓 Session 17 | 📛 Session 23 |
+15:15 | 💅 [dNR: Cosmetic Rules?](#t5)                | 🎵 Session 11 | 💓 Session 17 | 📛 Session 23 |
+15:30 | 💅 [dNR: Cosmetic Rules?](#t5)                | 🎵 Session 11 | 💓 Session 17 | 📛 Session 23 |
+15:45 | 💅 [dNR: Cosmetic Rules?](#t5)                | 🎵 Session 11 | 💓 Session 17 | 📛 Session 23 |
 16:00 | 🕘 (Empty)                        | 💥 Session 12 | 📣 Regular WECG Meeting | 🌺 Session 24 |
 16:15 | 🕘 (Empty)                        | 💥 Session 12 | 📣 Regular WECG Meeting | 🌺 Session 24 |
 16:30 | 🕘 (Empty)                        | 💥 Session 12 | 📣 Regular WECG Meeting | 🌺 Session 24 |
@@ -109,7 +109,7 @@ TBD
 
 TBD
 
-## <a id=t3></a>Advance WG Discussion (Part 1)
+## <a id=t3></a>WG Discussion (Part 1)
 
 TBD
 
@@ -117,7 +117,7 @@ TBD
 
 TBD
 
-## <a id=t5></a>Cosmetic Rules?
+## <a id=t5></a>dNR: Cosmetic Rules?
 
 TBD
 
