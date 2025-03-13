@@ -94,9 +94,9 @@ Time  | Tuesday                           | Wednesday    | Thursday      | Frida
 15:15 | 💅 [dNR: Cosmetic Rules?](#t5)    | 🎵 Session 11                      | 💓 Session 17 | 📛 Session 23 |
 15:30 | 💅 [dNR: Cosmetic Rules?](#t5)    | 🎵 Session 11                      | 💓 Session 17 | 📛 Session 23 |
 15:45 | 🍘 Session 5                      | 🔬 [Testing Sync (Session 1)](#w6) | 💓 Session 17 | 📛 Session 23 |
-16:00 | 🍘 Session 5                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 Regular WECG Meeting | 🌺 Session 24 |
-16:15 | 👓 Session 6                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 Regular WECG Meeting | 🌺 Session 24 |
-16:30 | 👓 Session 6                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 Regular WECG Meeting | 🌺 Session 24 |
+16:00 | 🍘 Session 5                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 [Regular WECG Meeting](#r6) | 🌺 Session 24 |
+16:15 | 👓 Session 6                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 [Regular WECG Meeting](#r6) | 🌺 Session 24 |
+16:30 | 👓 Session 6                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 [Regular WECG Meeting](#r6) | 🌺 Session 24 |
 16:45 | 💤 End of Day                     | 💤 End of Day                      | 💤 End of Day | 💤 End of Day |
 
 # Tuesday, March 25
@@ -148,5 +148,9 @@ TBD
 TBD
 
 # Thursday, March 27
+
+## <a id=r6></a> Regular WECG Meeting
+
+TBD
 
 # Friday, March 28
