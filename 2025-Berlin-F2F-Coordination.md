@@ -1,6 +1,6 @@
 This page will be used to collect information related to the Web Extensions Community Group's March 2025 in person meet up in Berlin.
 
-<details open><summary>
+<details><summary>
 
 # Logistics
 
@@ -102,7 +102,7 @@ Time  | [Tuesday][day1] ([🗓️][cal1]) | [Wednesday][day2] ([🗓️][cal2]) 
 
 [Public meeting notes doc][Public notes]
 
-<details open><summary>
+<details><summary>
 
 # Tuesday, March 25
 
@@ -131,7 +131,7 @@ TBD
 TBD
 
 </details>
-<details open><summary>
+<details><summary>
 
 # Wednesday, March 26
 
@@ -164,7 +164,7 @@ TBD
 TBD
 
 </details>
-<details open><summary>
+<details><summary>
 
 # Thursday, March 27
 
@@ -177,7 +177,7 @@ TBD
 TBD
 
 </details>
-<details open><summary>
+<details><summary>
 
 # Friday, March 28
 
