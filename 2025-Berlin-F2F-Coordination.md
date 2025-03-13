@@ -87,7 +87,7 @@ Time  | Tuesday                           | Wednesday    | Thursday      | Frida
 13:30 | 🤝 [WG Discussion (Part 1)](#t3)  | 🗂️ [Platform Documentation](#w3)   | 🐶 Session 15  | 🍠 Session 21 |
 13:45 | 🤝 [WG Discussion (Part 1)](#t3)  | 🗂️ [Platform Documentation](#w3)   | 🐶 Session 15  | 🍠 Session 21 |
 14:00 | 🤝 [WG Discussion (Part 1)](#t3)  | ⚙️ [Content Script Params](#w4)    | 🐶 Session 15  | 🍠 Session 21 |
-14:15 | ❓ [dNR: What’s Missing?](#t4)    | ⚙️ [Content Script Params](#w4)    | 📝 Session 16 | 🌊 Session 22 |
+14:15 | 🤝 [WG Discussion (Part 1)](#t3)  | ⚙️ [Content Script Params](#w4)    | 📝 Session 16 | 🌊 Session 22 |
 14:30 | ❓ [dNR: What’s Missing?](#t4)    | 👸 Session 10                      | 📝 Session 16 | 🌊 Session 22 |
 14:45 | ❓ [dNR: What’s Missing?](#t4)    | 👸 Session 10                      | 📝 Session 16 | 🌊 Session 22 |
 15:00 | 🚾 Break                          | 🚾 Break                           | 🚾 Break      | 🚾 Break      |
