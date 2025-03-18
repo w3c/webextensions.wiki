@@ -95,10 +95,11 @@ Time  | [Tuesday][day1] ([🗓️][cal1]) | [Wednesday][day2] ([🗓️][cal2]) 
 15:30 | 💅 [dNR: Cosmetic Rules?](#t5)    | 🎵 Session 11                      | 💓 Session 17 | 📛 Session 23 |
 15:45 | 🍘 Session 5                      | 🎵 Session 11                      | 💓 Session 17 | 📛 Session 23 |
 16:00 | 🍘 Session 5                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 [Regular WECG Meeting](#r6) | 🌺 Session 24 |
-16:15 | 🍘 Session 5                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 [Regular WECG Meeting](#r6) | 🌺 Session 24 |
+16:15 | 👓 Session 6                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 [Regular WECG Meeting](#r6) | 🌺 Session 24 |
 16:30 | 👓 Session 6                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 [Regular WECG Meeting](#r6) | 🌺 Session 24 |
-16:45 | 👓 Session 6                      | 🔬 [Testing Sync (Session 1)](#w6) | 📣 [Regular WECG Meeting](#r6) | 🌺 Session 24 |
-17:00 | 💤 End of Day                     | 💤 End of Day                      | 💤 End of Day | 💤 End of Day |
+16:45 | 💤 End of Day                     | 💤 End of Day                      | 💤 End of Day | 💤 End of Day | 
+
+_NOTE: The office closes at 17:00, so are ending a little early to give attendees time to pack up and leave by that then._
 
 [Public meeting notes doc][Public notes]
 
