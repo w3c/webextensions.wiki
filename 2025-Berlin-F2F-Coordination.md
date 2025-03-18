@@ -101,7 +101,7 @@ Time  | [Tuesday][day1] ([🗓️][cal1]) | [Wednesday][day2] ([🗓️][cal2]) 
 
 _NOTE: The office closes at 17:00, so are ending a little early to give attendees time to pack up and leave by that then._
 
-[Public meeting notes doc][Public notes]
+[Agenda discussion](https://github.com/w3c/webextensions/issues/778) | [Public meeting notes doc][Public notes]
 
 <details><summary>
 
