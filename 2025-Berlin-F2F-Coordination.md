@@ -147,10 +147,10 @@ TBD
 ## <a id=w1></a> 🪲 Bug Triage (Part 1)
 TBD
 
-## <a id=w2"></a> 👥 Leads-only Discussion
+## <a id=w2></a> 👥 Leads-only Discussion
 TBD
 
-## <a id=w3"></a> 🗂️ Platform Documentation
+## <a id=w3></a> 🗂️ Platform Documentation
 TBD
 
 ## <a id=w4></a> 📜 Finally Write a Spec?
