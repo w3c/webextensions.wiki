@@ -75,9 +75,9 @@ Time  | [Tuesday][day1] ([🗓️][cal1])      | [Wednesday][day2] ([🗓️][ca
 10:30 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | 🤝 [WG Discussion](#r1)            | 💎 Session 19                     |
 10:45 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | 🤝 [WG Discussion](#r1)            | 💎 Session 19                     |
 11:00 | 💖 [State of the Extensions](#t2) |  🚾 Break                          | 🚾 Break                           | 🚾 Break                          |
-11:15 | 💖 [State of the Extensions](#t2) | 👥 [Leads-only Discussion](#w2)    | ✨ Session 14                      | 🎱 Session 20                     |
-11:30 | 🚾 Break                          | 👥 [Leads-only Discussion](#w2)    | ✨ Session 14                      | 🎱 Session 20                     |
-11:45 | ✅ [Proposal PR Resolution](#t3)  | 👥 [Leads-only Discussion](#w2)    | ✨ Session 14                      | 🎱 Session 20                     |
+11:15 | 💖 [State of the Extensions](#t2) | 👥 [Leads-only Discussion](#w2)    | ✨ [dNR: What’s Missing?](#r2)     | 🎱 Session 20                     |
+11:30 | 🚾 Break                          | 👥 [Leads-only Discussion](#w2)    | ✨ [dNR: What’s Missing?](#r2)     | 🎱 Session 20                     |
+11:45 | ✅ [Proposal PR Resolution](#t3)  | 👥 [Leads-only Discussion](#w2)    | ✨ [dNR: What’s Missing?](#r2)     | 🎱 Session 20                     |
 12:00 | ✅ [Proposal PR Resolution](#t3)  | 🍕 Lunch                           | 🍕 Lunch                           | 🍕 Lunch                          |
 12:15 | ✅ [Proposal PR Resolution](#t3)  | 🍕 Lunch                           | 🍕 Lunch                           | 🍕 Lunch                          |
 12:30 | 🍕 Lunch                          | 🍕 Lunch                           | 🍕 Lunch                           | 🍕 Lunch                          |
