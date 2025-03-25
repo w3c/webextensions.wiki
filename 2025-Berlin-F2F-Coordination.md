@@ -91,8 +91,8 @@ Time  | [Tuesday][day1] ([🗓️][cal1])      | [Wednesday][day2] ([🗓️][ca
 14:30 | ⚙️ [Content Script Params](#t6)   | 🧠 [Extensions & AI](#w5)          | 📝 Session 17                      | 🌊 Session 22                     |
 14:45 | 📊 [Data Collection Consent](#t5) | 🧠 [Extensions & AI](#w5)          | 📝 Session 17                      | 🌊 Session 22                     |
 15:00 | 📊 [Data Collection Consent](#t5) | 🚾 Break                           | 🚾 Break                           | 🚾 Break                          |
-15:15 | 🚾 Break                          | ⚙️ [Browser Automation](#w6)       | 🧪 [Testing Sync (Part 2)](#r5)    | 🚀 [Long Term Direction](#f5)     |
-15:30 | ❓ [dNR: What’s Missing?](#t7)     | ⚙️ [Browser Automation](#w6)       | 🧪 [Testing Sync (Part 2)](#r5)    | 🚀 [Long Term Direction](#f5)     |
+15:15 | 📊 [Data Collection Consent](#t5) | ⚙️ [Browser Automation](#w6)       | 🧪 [Testing Sync (Part 2)](#r5)    | 🚀 [Long Term Direction](#f5)     |
+15:30 | 🚾 Break                          | ⚙️ [Browser Automation](#w6)       | 🧪 [Testing Sync (Part 2)](#r5)    | 🚀 [Long Term Direction](#f5)     |
 15:45 | ❓ [dNR: What’s Missing?](#t7)    | ⚙️ [Browser Automation](#w6)       | 🧪 [Testing Sync (Part 2)](#r5)    | 🚀 [Long Term Direction](#f5)     |
 16:00 | ❓ [dNR: What’s Missing?](#t7)    | 🔬 [Testing Sync (Part 1)](#w7)    | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#t6)     |
 16:15 | 💅 [dNR: Cosmetic Rules?](#t8)    | 🔬 [Testing Sync (Part 1)](#w7)    | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#t6)     |
