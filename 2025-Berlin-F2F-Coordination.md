@@ -70,10 +70,10 @@ Time  | [Tuesday][day1] ([🗓️][cal1])      | [Wednesday][day2] ([🗓️][ca
 ----- | --------------------------------- | ---------------------------------- | ---------------------------------- | ---------------------------------- |
 09:30 | 🚪 Doors Open                     | 🚪 Doors Open                      | 🚪 Doors Open                      | 🚪 Doors Open                     |
 09:45 | 💤                                | 💤                                 | 💤                                 | 💤                                |
-10:00 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | ✋ Session 13                      | 💎 Session 19                     |
-10:15 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | ✋ Session 13                      | 💎 Session 19                     |
-10:30 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | ✋ Session 13                      | 💎 Session 19                     |
-10:45 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | ✋ Session 13                      | 💎 Session 19                     |
+10:00 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | 🤝 [WG Discussion](#r1)            | 💎 Session 19                     |
+10:15 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | 🤝 [WG Discussion](#r1)            | 💎 Session 19                     |
+10:30 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | 🤝 [WG Discussion](#r1)            | 💎 Session 19                     |
+10:45 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | 🤝 [WG Discussion](#r1)            | 💎 Session 19                     |
 11:00 | 💖 [State of the Extensions](#t2) |  🚾 Break                          | 🚾 Break                           | 🚾 Break                          |
 11:15 | 💖 [State of the Extensions](#t2) | 👥 [Leads-only Discussion](#w2)    | ✨ Session 14                      | 🎱 Session 20                     |
 11:30 | 🚾 Break                          | 👥 [Leads-only Discussion](#w2)    | ✨ Session 14                      | 🎱 Session 20                     |
@@ -118,9 +118,6 @@ TBD
 TBD
 
 ## <a id=t3></a> ✅ Proposal PR Resolution
-TBD
-
-## <a id=t4></a> 🤝 WG Discussion
 TBD
 
 ## <a id=t5></a> 📊 Data Collection Consent
@@ -173,6 +170,9 @@ TBD
 </summary>
 
 [Schedule](#schedule) | [W3C Calendar event][cal3] | [Public notes][]
+
+## <a id=r1></a> 🤝 WG Discussion
+TBD
 
 ## <a id=r5></a> 🧪 Testing Sync (Part 2)
 TBD
