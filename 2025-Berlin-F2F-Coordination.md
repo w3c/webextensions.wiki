@@ -124,7 +124,7 @@ Working session to review and resolve open proposal PRs. We’ll aim for clear r
 How can extensions responsibly collect user data? Explore Firefox proposal for obtaining user consent around data collection.
 
 ## <a id=t6></a> ⚙️ Content Script Params
-Discussion led by @oliverdunk and @Rob–W. Revisiting the older chrome.scripting.globalParams proposal and exploring options to pass structured parameters to content scripts securely and ergonomically.
+Discussion led by @oliverdunk and @Rob–W. Revisiting the older `scripting.globalParams` proposal and exploring options to pass structured parameters to content scripts securely and ergonomically.
 
 ## <a id=t7></a> ❓ dNR: What's Missing?
 Identify gaps or limitations in the `declarativeNetRequest` API, with real-world use cases from developers.
