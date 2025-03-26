@@ -183,7 +183,15 @@ Related issues
 
 ## <a id=r3></a> ❓ dNR: What's Missing?
 
+https://github.com/w3c/webextensions/issues/439#issuecomment-2164304737
+Objective: determine browser support / sponsor
 
+From @maximtop, other dnr topics here:
+- ❗Topic: [DNR] Support redirect-only rule in DNR #493
+- ❗Topic: [DNR] Conditional disabling of DNR rules #783
+
+From @derjanb
+- #694
 
 ## <a id=r5></a> 🧪 Testing Sync (Part 2)
 TBD
