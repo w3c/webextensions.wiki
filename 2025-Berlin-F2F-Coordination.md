@@ -75,9 +75,9 @@ Time  | [Tuesday][day1] ([🗓️][cal1])      | [Wednesday][day2] ([🗓️][ca
 10:30 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | 🤝 [WG Discussion](#r1)            | 🐛 [Bug Triage (Part 2)](#f2)     |
 10:45 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | 🤝 [WG Discussion](#r1)            | 🐛 [Bug Triage (Part 2)](#f2)     |
 11:00 | 💖 [State of the Extensions](#t2) | 🚾 Break                           | 🚾 Break                           | 🚾 Break                          |
-11:15 | 💖 [State of the Extensions](#t2) | 👥 [Leads-only Discussion](#w2)    | ⬆️ [Upgrade permissions](#r2)      | 🐛 [Bug Triage (Part 2)](#f2)     |
-11:30 | 🚾 Break                          | 👥 [Leads-only Discussion](#w2)    | ⬆️ [Upgrade permissions](#r2)      | 🐛 [Bug Triage (Part 2)](#f2)     |
-11:45 | ✅ [Proposal PR Resolution](#t3)  | 👥 [Leads-only Discussion](#w2)    | ⬆️ [Upgrade permissions](#r2)      | 🐛 [Bug Triage (Part 2)](#f2)     |
+11:15 | 💖 [State of the Extensions](#t2) | 👥 [Leads-only Discussion](#w2)    | ⬆️ [Upgrade Permissions](#r2)      | 🐛 [Bug Triage (Part 2)](#f2)     |
+11:30 | 🚾 Break                          | 👥 [Leads-only Discussion](#w2)    | ⬆️ [Upgrade Permissions](#r2)      | 🐛 [Bug Triage (Part 2)](#f2)     |
+11:45 | ✅ [Proposal PR Resolution](#t3)  | 👥 [Leads-only Discussion](#w2)    | ⬆️ [Upgrade Permissions](#r2)      | 🐛 [Bug Triage (Part 2)](#f2)     |
 12:00 | ✅ [Proposal PR Resolution](#t3)  | 🍕 Lunch                           | 🍕 Lunch                           | 🍕 Lunch                          |
 12:15 | ✅ [Proposal PR Resolution](#t3)  | 🍕 Lunch                           | 🍕 Lunch                           | 🍕 Lunch                          |
 12:30 | 🍕 Lunch                          | 🍕 Lunch                           | 🍕 Lunch                           | 🍕 Lunch                          |
@@ -176,7 +176,7 @@ How do we get WPT testing across the finish line. Writing tests, getting them ru
 ## <a id=r1></a> 🤝 WG Discussion
 Advance the conversation around creating a formal Working Group. What process do we need to follow? Who would chair? How would the Community Group and Working Group coexist—could the CG act as an incubator? Let’s establish a plan for governance, scope, and collaboration going forward.
 
-## <a id=r2></a> ⬆️ Upgrade permissions
+## <a id=r2></a> ⬆️ Upgrade Permissions
 Explore proposals to improve the extension permission model, especially for onboarding and updates.
  * [PR #788](https://github.com/w3c/webextensions/pull/788) introduces `hybrid_permissions`, allowing extensions to request both required and optional permissions at install time — simplifying the first-run experience while preserving optional permission behavior for existing users.
 * [Issue #711](https://github.com/w3c/webextensions/issues/711) proposes a way to change permissions for new users only, without forcing a re-prompt or disabling the extension for existing users.
