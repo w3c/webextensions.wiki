@@ -159,7 +159,7 @@ Discussion on experimental AI-related extension APIs that Chrome and Firefox hav
 ## <a id=w6></a> ⚙️ Browser Automation
 In a recent conversation with Brian Shultz, he suggested that we consider discussing browser automation and agentic client use cases. In short, tools like [Browser Use](https://browser-use.com/) have taken off recently. From that tool's announcement Show HN post:
 
-> [Browser Use] allows you to build agents that interact with web elements using natural language prompts. We created a layer that simplifies website interaction for LLMs by extracting xPaths and interactive elements like buttons and input fields (and other fancy things). This enables you to design custom web automation and scraping functions without manual inspection through DevTools.
+> Browser Use allows you to build agents that interact with web elements using natural language prompts. We created a layer that simplifies website interaction for LLMs by extracting xPaths and interactive elements like buttons and input fields (and other fancy things). This enables you to design custom web automation and scraping functions without manual inspection through DevTools.
 
 ## <a id=w7></a> 🔬 Testing Sync (Part 1)
 How do we get WPT testing across the finish line. Writing tests, getting them running on WPT.fyi, and aligning toward 2026 interop.
