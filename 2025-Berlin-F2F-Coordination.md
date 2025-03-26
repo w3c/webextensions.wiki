@@ -91,12 +91,12 @@ Time  | [Tuesday][day1] ([🗓️][cal1])      | [Wednesday][day2] ([🗓️][ca
 14:30 | ⚙️ [Content Script Params](#t6)   | 🧠 [Extensions & AI](#w5)          | 📝 Session 16                      | 🌊 Session 21                     |
 14:45 | 📊 [Data Collection Consent](#t5) | 🧠 [Extensions & AI](#w5)          | 📝 Session 16                      | 🌊 Session 21                     |
 15:00 | 📊 [Data Collection Consent](#t5) | 🚾 Break                           | 🚾 Break                           | 🚾 Break                          |
-15:15 | 📊 [Data Collection Consent](#t5) | ⚙️ [Browser Automation](#w6)       | 🧪 [Testing Sync (Part 2)](#r5)    | 🚀 [Long Term Direction](#f5)     |
-15:30 | 🚾 Break                          | ⚙️ [Browser Automation](#w6)       | 🧪 [Testing Sync (Part 2)](#r5)    | 🚀 [Long Term Direction](#f5)     |
-15:45 | ❓ [dNR: What's Missing?](#t7)    | ⚙️ [Browser Automation](#w6)       | 🧪 [Testing Sync (Part 2)](#r5)    | 🚀 [Long Term Direction](#f5)     |
-16:00 | ❓ [dNR: What's Missing?](#t7)    | 🔬 [Testing Sync (Part 1)](#w7)    | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#t6)     |
-16:15 | 💅 [dNR: Cosmetic Rules?](#t8)    | 🔬 [Testing Sync (Part 1)](#w7)    | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#t6)     |
-16:30 | 💅 [dNR: Cosmetic Rules?](#t8)    | 🔬 [Testing Sync (Part 1)](#w7)    | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#t6)     |
+15:15 | 📊 [Data Collection Consent](#t5) | ⚙️ [Browser Automation](#w6)       | 🐠 Session 17                      | 🚀 [Long Term Direction](#f5)     |
+15:30 | 🚾 Break                          | ⚙️ [Browser Automation](#w6)       | 🐠 Session 17                      | 🚀 [Long Term Direction](#f5)     |
+15:45 | ❓ [dNR: What's Missing?](#t7)    | ⚙️ [Browser Automation](#w6)       | 🐠 Session 17                      | 🚀 [Long Term Direction](#f5)     |
+16:00 | ❓ [dNR: What's Missing?](#t7)    | 🔬 [Testing Sync](#w7)             | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#t6)     |
+16:15 | 💅 [dNR: Cosmetic Rules?](#t8)    | 🔬 [Testing Sync](#w7)             | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#t6)     |
+16:30 | 💅 [dNR: Cosmetic Rules?](#t8)    | 🔬 [Testing Sync](#w7)             | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#t6)     |
 16:45 | 💤 End of Day                     | 💤 End of Day                      | 💤 End of Day                      | 💤 End of Day                     |
 
 _NOTE: The office closes at 17:00, so are ending a little early to give attendees time to pack up and leave by that then._
@@ -161,7 +161,7 @@ In a recent conversation with Brian Shultz, he suggested that we consider discus
 
 > Browser Use allows you to build agents that interact with web elements using natural language prompts. We created a layer that simplifies website interaction for LLMs by extracting xPaths and interactive elements like buttons and input fields (and other fancy things). This enables you to design custom web automation and scraping functions without manual inspection through DevTools.
 
-## <a id=w7></a> 🔬 Testing Sync (Part 1)
+## <a id=w7></a> 🔬 Testing Sync
 How do we get WPT testing across the finish line. Writing tests, getting them running on WPT.fyi, and aligning toward 2026 interop.
 
 </details>
@@ -189,9 +189,6 @@ Focus points:
  * [#493](https://github.com/w3c/webextensions/issues/493): Support for redirect-only rules.
  * [#783](https://github.com/w3c/webextensions/issues/783): Conditional enabling/disabling of DNR rules.
  * [#694](https://github.com/w3c/webextensions/issues/694): Unlike webRequestBlocking, DNR rules are not applied to redirected requests — should this behavior be reconsidered?
-
-## <a id=r5></a> 🧪 Testing Sync (Part 2)
-Continuation of Part 1. Focus on concrete plans for writing new WPT extension tests, aligning test behavior across browsers, and setting Interop 2026 targets. Are we blocked by missing specs? How do we ensure testable behaviors are clearly documented?
 
 ## <a id=r6></a> 📣 Regular WECG Meeting
 This will serve as our standard bi-weekly WebExtensions Community Group meeting — just held in person while we’re all together in Berlin. We’ll follow the usual format.
