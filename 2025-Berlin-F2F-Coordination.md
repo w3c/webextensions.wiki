@@ -194,7 +194,7 @@ Focus points:
 Continuation of Part 1. Focus on concrete plans for writing new WPT extension tests, aligning test behavior across browsers, and setting Interop 2026 targets. Are we blocked by missing specs? How do we ensure testable behaviors are clearly documented?
 
 ## <a id=r6></a> 📣 Regular WECG Meeting
-This will serve as our standard bi-weekly WebExtensions Community Group meeting—just held in person while we’re all together in Berlin. We’ll follow the usual format.
+This will serve as our standard bi-weekly WebExtensions Community Group meeting — just held in person while we’re all together in Berlin. We’ll follow the usual format.
 
 </details>
 <details><summary>
