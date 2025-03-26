@@ -185,7 +185,7 @@ Explore proposals to improve the extension permission model, especially for onbo
 Discussion on limitations and missing features in `declarativeNetRequest`, with a goal of identifying browser support and potential sponsors for improvements.
 
 Focus points:
- * [#439](https://github.com/w3c/webextensions/issues/439#issuecomment-2164304737): Broader API gaps and unresolved issues—what should we prioritize?
+ * [#439](https://github.com/w3c/webextensions/issues/439#issuecomment-2164304737): Broader API gaps and unresolved issues — what should we prioritize?
  * [#493](https://github.com/w3c/webextensions/issues/493): Support for redirect-only rules.
  * [#783](https://github.com/w3c/webextensions/issues/783): Conditional enabling/disabling of DNR rules.
  * [#694](https://github.com/w3c/webextensions/issues/694): Unlike webRequestBlocking, DNR rules are not applied to redirected requests — should this behavior be reconsidered?
