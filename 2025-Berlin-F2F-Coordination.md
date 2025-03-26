@@ -70,26 +70,26 @@ Time  | [Tuesday][day1] ([🗓️][cal1])      | [Wednesday][day2] ([🗓️][ca
 ----- | --------------------------------- | --------------------------------- | ---------------------------------- | ---------------------------------- |
 09:30 | 🚪 Doors Open                     | 🚪 Doors Open                      | 🚪 Doors Open                      | 🚪 Doors Open                     |
 09:45 | 💤                                | 💤                                 | 💤                                 | 💤                                |
-10:00 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | 🤝 [WG Discussion](#r1)            | 💎 Session 19                     |
-10:15 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | 🤝 [WG Discussion](#r1)            | 💎 Session 19                     |
-10:30 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | 🤝 [WG Discussion](#r1)            | 💎 Session 19                     |
-10:45 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | 🤝 [WG Discussion](#r1)            | 💎 Session 19                     |
+10:00 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | 🤝 [WG Discussion](#r1)            | 🐛 [Bug Triage (Part 2)](#f2)     |
+10:15 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | 🤝 [WG Discussion](#r1)            | 🐛 [Bug Triage (Part 2)](#f2)     |
+10:30 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | 🤝 [WG Discussion](#r1)            | 🐛 [Bug Triage (Part 2)](#f2)     |
+10:45 | 💕 [State of the Browsers](#t1)   | 🪲 [Bug Triage (Part 1)](#w1)      | 🤝 [WG Discussion](#r1)            | 🐛 [Bug Triage (Part 2)](#f2)     |
 11:00 | 💖 [State of the Extensions](#t2) | 🚾 Break                           | 🚾 Break                           | 🚾 Break                          |
-11:15 | 💖 [State of the Extensions](#t2) | 👥 [Leads-only Discussion](#w2)    | ⬆️ [Upgrade permissions](#r2)      | 🎱 Session 20                     |
-11:30 | 🚾 Break                          | 👥 [Leads-only Discussion](#w2)    | ⬆️ [Upgrade permissions](#r2)      | 🎱 Session 20                     |
-11:45 | ✅ [Proposal PR Resolution](#t3)  | 👥 [Leads-only Discussion](#w2)    | ⬆️ [Upgrade permissions](#r2)      | 🎱 Session 20                     |
+11:15 | 💖 [State of the Extensions](#t2) | 👥 [Leads-only Discussion](#w2)    | ⬆️ [Upgrade permissions](#r2)      | 🐛 [Bug Triage (Part 2)](#f2)     |
+11:30 | 🚾 Break                          | 👥 [Leads-only Discussion](#w2)    | ⬆️ [Upgrade permissions](#r2)      | 🐛 [Bug Triage (Part 2)](#f2)     |
+11:45 | ✅ [Proposal PR Resolution](#t3)  | 👥 [Leads-only Discussion](#w2)    | ⬆️ [Upgrade permissions](#r2)      | 🐛 [Bug Triage (Part 2)](#f2)     |
 12:00 | ✅ [Proposal PR Resolution](#t3)  | 🍕 Lunch                           | 🍕 Lunch                           | 🍕 Lunch                          |
 12:15 | ✅ [Proposal PR Resolution](#t3)  | 🍕 Lunch                           | 🍕 Lunch                           | 🍕 Lunch                          |
 12:30 | 🍕 Lunch                          | 🍕 Lunch                           | 🍕 Lunch                           | 🍕 Lunch                          |
 12:45 | 🍕 Lunch                          | 🍕 Lunch                           | 🍕 Lunch                           | 🍕 Lunch                          |
 13:00 | 🍕 Lunch                          | 🍕 Lunch                           | 🍕 Lunch                           | 🍕 Lunch                          |
 13:15 | 🍕 Lunch                          | 🍕 Lunch                           | 🍕 Lunch                           | 🍕 Lunch                          |
-13:30 | 🍕 Lunch                          | 🗂️ [Platform Documentation](#w3)   | ❓ [dNR: What's Missing?](#r3)     | 🐛 [Bug Triage (Part 2)](#f2)     |
-13:45 | 🍕 Lunch                          | 🗂️ [Platform Documentation](#w3)   | ❓ [dNR: What's Missing?](#r3)     | 🐛 [Bug Triage (Part 2)](#f2)     |
-14:00 | ⚙️ [Content Script Params](#t6)   | 📜 [Finally Write a Spec?](#w4)    | ❓ [dNR: What's Missing?](#r3)     | 🐛 [Bug Triage (Part 2)](#f2)     |
-14:15 | ⚙️ [Content Script Params](#t6)   | 📜 [Finally Write a Spec?](#w4)    | 📝 Session 16                      | 🐛 [Bug Triage (Part 2)](#f2)     |
-14:30 | ⚙️ [Content Script Params](#t6)   | 🧠 [Extensions & AI](#w5)          | 📝 Session 16                      | 🌊 Session 22                     |
-14:45 | 📊 [Data Collection Consent](#t5) | 🧠 [Extensions & AI](#w5)          | 📝 Session 16                      | 🌊 Session 22                     |
+13:30 | 🍕 Lunch                          | 🗂️ [Platform Documentation](#w3)   | ❓ [dNR: What's Missing?](#r3)     | 🎱 Session 20                     |
+13:45 | 🍕 Lunch                          | 🗂️ [Platform Documentation](#w3)   | ❓ [dNR: What's Missing?](#r3)     | 🎱 Session 20                     |
+14:00 | ⚙️ [Content Script Params](#t6)   | 📜 [Finally Write a Spec?](#w4)    | ❓ [dNR: What's Missing?](#r3)     | 🎱 Session 20                     |
+14:15 | ⚙️ [Content Script Params](#t6)   | 📜 [Finally Write a Spec?](#w4)    | ❓ [dNR: What's Missing?](#r3)     | 🌊 Session 21                     |
+14:30 | ⚙️ [Content Script Params](#t6)   | 🧠 [Extensions & AI](#w5)          | 📝 Session 16                      | 🌊 Session 21                     |
+14:45 | 📊 [Data Collection Consent](#t5) | 🧠 [Extensions & AI](#w5)          | 📝 Session 16                      | 🌊 Session 21                     |
 15:00 | 📊 [Data Collection Consent](#t5) | 🚾 Break                           | 🚾 Break                           | 🚾 Break                          |
 15:15 | 📊 [Data Collection Consent](#t5) | ⚙️ [Browser Automation](#w6)       | 🧪 [Testing Sync (Part 2)](#r5)    | 🚀 [Long Term Direction](#f5)     |
 15:30 | 🚾 Break                          | ⚙️ [Browser Automation](#w6)       | 🧪 [Testing Sync (Part 2)](#r5)    | 🚀 [Long Term Direction](#f5)     |
