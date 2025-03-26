@@ -112,25 +112,25 @@ _NOTE: The office closes at 17:00, so are ending a little early to give attendee
 [Schedule](#schedule) | [W3C Calendar event][cal1] | [Public notes][]
 
 ## <a id=t1></a> 💕 State of the Browsers
-TBD
+Quick updates from each browser vendor on current priorities, recent changes, and future plans for extension APIs.
 
 ## <a id=t2></a> 💖 State of the Extensions
-TBD
+Quick updates and feedback from attending extension developers.
 
 ## <a id=t3></a> ✅ Proposal PR Resolution
-TBD
+Working session to review and resolve open proposal PRs. We’ll aim for clear resolutions or follow-up paths for each.
 
 ## <a id=t5></a> 📊 Data Collection Consent
-TBD
+How can extensions responsibly collect user data? Explore Firefox proposal for obtaining user consent around data collection.
 
 ## <a id=t6></a> ⚙️ Content Script Params
-TBD
+Discussion led by @oliverdunk and @Rob–W. Revisiting the older chrome.scripting.globalParams proposal and exploring options to pass structured parameters to content scripts securely and ergonomically.
 
 ## <a id=t7></a> ❓ dNR: What's Missing?
-TBD
+Identify gaps or limitations in the `declarativeNetRequest` API, with real-world use cases from developers.
 
 ## <a id=t8></a> 💅 dNR: Cosmetic Rules?
-TBD
+Review Apple’s proposal to support CSS-based cosmetic filtering via dNR. Discuss feasibility, browser interest, and potential API design.
 
 </details>
 <details><summary>
@@ -142,25 +142,27 @@ TBD
 [Schedule](#schedule) | [W3C Calendar event][cal2] | [Public notes][]
 
 ## <a id=w1></a> 🪲 Bug Triage (Part 1)
-TBD
+First of two working sessions to review outstanding issues and bugs across browser implementations. We’ll triage open items, identify cross-browser issues, and tee up key topics needing more discussion.
 
 ## <a id=w2></a> 👥 Leads-only Discussion
-TBD
+Private discussion for browser vendor leads to align on long-term priorities, potential working group formation, and high-level coordination across organizations.
 
 ## <a id=w3></a> 🗂️ Platform Documentation
-TBD
+Can we align on MDN as the browser-neutral, authoritative documentation source? Let’s talk about browser-specific API docs, how we cover cross-browser topics, and leveraging extensions (e.g., Rob’s) to improve BCD data.
 
 ## <a id=w4></a> 📜 Finally Write a Spec?
-TBD
+Should we take a WHATWG-style approach — write down what browsers do, use that to identify inconsistencies, and iteratively evolve it into a formal spec? What would it take to get there?
 
 ## <a id=w5></a> 🧠 Extensions & AI
-TBD
+Discussion on experimental AI-related extension APIs that Chrome and Firefox have been trialing. 
 
 ## <a id=w6></a> ⚙️ Browser Automation
-TBD
+In a recent conversation with Brian Shultz, he suggested that we consider discussing browser automation and agentic client use cases. In short, tools like [Browser Use](https://browser-use.com/) have taken off recently. From that tool's announcement Show HN post:
+
+> [Browser Use] allows you to build agents that interact with web elements using natural language prompts. We created a layer that simplifies website interaction for LLMs by extracting xPaths and interactive elements like buttons and input fields (and other fancy things). This enables you to design custom web automation and scraping functions without manual inspection through DevTools.
 
 ## <a id=w7></a> 🔬 Testing Sync (Part 1)
-TBD
+How do we get WPT testing across the finish line. Writing tests, getting them running on WPT.fyi, and aligning toward 2026 interop.
 
 </details>
 <details><summary>
@@ -172,32 +174,27 @@ TBD
 [Schedule](#schedule) | [W3C Calendar event][cal3] | [Public notes][]
 
 ## <a id=r1></a> 🤝 WG Discussion
-TBD
+Advance the conversation around creating a formal Working Group. What process do we need to follow? Who would chair? How would the Community Group and Working Group coexist—could the CG act as an incubator? Let’s establish a plan for governance, scope, and collaboration going forward.
 
 ## <a id=r2></a> ⬆️ Upgrade permissions
-
-Related issues
-
-- https://github.com/w3c/webextensions/pull/788
-- https://github.com/w3c/webextensions/issues/711
+Explore proposals to improve the extension permission model, especially for onboarding and updates.
+ * [PR #788](https://github.com/w3c/webextensions/pull/788) introduces `hybrid_permissions`, allowing extensions to request both required and optional permissions at install time — simplifying the first-run experience while preserving optional permission behavior for existing users.
+* [Issue #711](https://github.com/w3c/webextensions/issues/711) proposes a way to change permissions for new users only, without forcing a re-prompt or disabling the extension for existing users.
 
 ## <a id=r3></a> ❓ dNR: What's Missing?
+Discussion on limitations and missing features in `declarativeNetRequest`, with a goal of identifying browser support and potential sponsors for improvements.
 
-https://github.com/w3c/webextensions/issues/439#issuecomment-2164304737
-Objective: determine browser support / sponsor
-
-From @maximtop, other dnr topics here:
-- ❗Topic: [DNR] Support redirect-only rule in DNR #493
-- ❗Topic: [DNR] Conditional disabling of DNR rules #783
-
-From @derjanb
-- #694
+Focus points:
+ * [#439](https://github.com/w3c/webextensions/issues/439#issuecomment-2164304737): Broader API gaps and unresolved issues—what should we prioritize?
+ * [#493](https://github.com/w3c/webextensions/issues/493): Support for redirect-only rules.
+ * [#783](https://github.com/w3c/webextensions/issues/783): Conditional enabling/disabling of DNR rules.
+ * [#694](https://github.com/w3c/webextensions/issues/694): Unlike webRequestBlocking, DNR rules are not applied to redirected requests — should this behavior be reconsidered?
 
 ## <a id=r5></a> 🧪 Testing Sync (Part 2)
-TBD
+Continuation of Part 1. Focus on concrete plans for writing new WPT extension tests, aligning test behavior across browsers, and setting Interop 2026 targets. Are we blocked by missing specs? How do we ensure testable behaviors are clearly documented?
 
 ## <a id=r6></a> 📣 Regular WECG Meeting
-TBD
+This will serve as our standard bi-weekly WebExtensions Community Group meeting—just held in person while we’re all together in Berlin. We’ll follow the usual format.
 
 </details>
 <details><summary>
@@ -209,13 +206,13 @@ TBD
 [Schedule](#schedule) | [W3C Calendar event][cal4] | [Public notes][]
 
 ## <a id=f2></a> 🐛 Bug Triage (Part 2)
-TBD
+Continuation of Part 1. We’ll pick up where we left off in the issue list and continue triaging open bugs.
 
 ## <a id=f5></a> 🚀 Long Term Direction
-TBD
+Strategic discussion on where the platform is headed. Topics include event targets, API design principles, declarative vs. imperative trade-offs, and how to align on a forward-looking vision for extensions architecture.
 
 ## <a id=t6></a> 🎁 Wrap-up Discussions
-TBD
+Final session to review action items, check for consensus on key decisions, and reflect on outcomes from the week. We’ll also discuss post-meeting follow-ups, including minutes, and timeline for the next steps.
 
 </details>
 
