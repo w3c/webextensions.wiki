@@ -200,7 +200,7 @@ Discuss support for top-frame matching/exclusion and lifecycle event proposals.
  * Top-frame matching ([#763](https://github.com/w3c/webextensions/issues/763)): Proposal for `topFrameMatches` / `excludeTopFrameMatches` to give extensions better control on the top-level document content script injection.
 
 ## <a id=r6></a> 📣 Regular WECG Meeting
-This will serve as our standard bi-weekly WebExtensions Community Group meeting — just held in person while we’re all together in Berlin. We’ll follow the usual format.
+This will serve as our [regular bi-weekly WebExtensions Community Group meeting](https://www.w3.org/events/meetings/0090c842-271b-4194-b93e-9d401d07af5e/20250327T080000/) — just held in person while we’re all together in Berlin. We’ll follow the usual format.
 
 </details>
 <details><summary>
