@@ -165,7 +165,7 @@ In a recent conversation with Brian Shultz, he suggested that we consider discus
 How do we get WPT testing across the finish line. Writing tests, getting them running on WPT.fyi, and aligning toward 2026 interop.
 
 </details>
-<details><summary>
+<details open><summary>
 
 # Thursday, March 27
 
