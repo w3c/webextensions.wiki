@@ -88,12 +88,12 @@ Time  | [Tuesday][day1] ([🗓️][cal1])      | [Wednesday][day2] ([🗓️][ca
 13:45 | 🍕 Lunch                          | 🗂️ [Platform Documentation](#w3)   | ❓ [dNR: What's Missing?](#r3)     | 🎱 Session 20                     |
 14:00 | ⚙️ [Content Script Params](#t6)   | 📜 [Finally Write a Spec?](#w4)    | ❓ [dNR: What's Missing?](#r3)     | 🎱 Session 20                     |
 14:15 | ⚙️ [Content Script Params](#t6)   | 📜 [Finally Write a Spec?](#w4)    | ❓ [dNR: What's Missing?](#r3)     | 🌊 Session 21                     |
-14:30 | ⚙️ [Content Script Params](#t6)   | 🧠 [Extensions & AI](#w5)          | 📝 Session 16                      | 🌊 Session 21                     |
-14:45 | 📊 [Data Collection Consent](#t5) | 🧠 [Extensions & AI](#w5)          | 📝 Session 16                      | 🌊 Session 21                     |
+14:30 | ⚙️ [Content Script Params](#t6)   | 🧠 [Extensions & AI](#w5)          | 🎛️ [Action & Sidebar UI](#r4)      | 🌊 Session 21                     |
+14:45 | 📊 [Data Collection Consent](#t5) | 🧠 [Extensions & AI](#w5)          | 🎛️ [Action & Sidebar UI](#r4)      | 🌊 Session 21                     |
 15:00 | 📊 [Data Collection Consent](#t5) | 🚾 Break                           | 🚾 Break                           | 🚾 Break                          |
-15:15 | 📊 [Data Collection Consent](#t5) | ⚙️ [Browser Automation](#w6)       | 🐠 Session 17                      | 🚀 [Long Term Direction](#f5)     |
-15:30 | 🚾 Break                          | ⚙️ [Browser Automation](#w6)       | 🐠 Session 17                      | 🚀 [Long Term Direction](#f5)     |
-15:45 | ❓ [dNR: What's Missing?](#t7)    | ⚙️ [Browser Automation](#w6)       | 🐠 Session 17                      | 🚀 [Long Term Direction](#f5)     |
+15:15 | 📊 [Data Collection Consent](#t5) | ⚙️ [Browser Automation](#w6)       | 🔍 [Lifecycle & Matching](#r5)     | 🚀 [Long Term Direction](#f5)     |
+15:30 | 🚾 Break                          | ⚙️ [Browser Automation](#w6)       | 🔍 [Lifecycle & Matching](#r5)     | 🚀 [Long Term Direction](#f5)     |
+15:45 | ❓ [dNR: What's Missing?](#t7)    | ⚙️ [Browser Automation](#w6)       | 🔍 [Lifecycle & Matching](#r5)     | 🚀 [Long Term Direction](#f5)     |
 16:00 | ❓ [dNR: What's Missing?](#t7)    | 🔬 [Testing Sync](#w7)             | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#t6)     |
 16:15 | 💅 [dNR: Cosmetic Rules?](#t8)    | 🔬 [Testing Sync](#w7)             | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#t6)     |
 16:30 | 💅 [dNR: Cosmetic Rules?](#t8)    | 🔬 [Testing Sync](#w7)             | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#t6)     |
@@ -184,11 +184,20 @@ Explore proposals to improve the extension permission model, especially for onbo
 ## <a id=r3></a> ❓ dNR: What's Missing?
 Discussion on limitations and missing features in `declarativeNetRequest`, with a goal of identifying browser support and potential sponsors for improvements.
 
-Focus points:
  * [#439](https://github.com/w3c/webextensions/issues/439#issuecomment-2164304737): Broader API gaps and unresolved issues — what should we prioritize?
  * [#493](https://github.com/w3c/webextensions/issues/493): Support for redirect-only rules.
  * [#783](https://github.com/w3c/webextensions/issues/783): Conditional enabling/disabling of DNR rules.
  * [#694](https://github.com/w3c/webextensions/issues/694): Unlike webRequestBlocking, DNR rules are not applied to redirected requests — should this behavior be reconsidered?
+
+## <a id=r4></a> 🎛️ Action & Sidebar UI
+Discuss browser support for pinned/unpinned defaults and interest in a cross-browser sidebar API.
+ * `default_area` and action button pinning preferences ([#198](https://github.com/w3c/webextensions/issues/198))
+ * Unified sidebar proposal ([#128](https://github.com/w3c/webextensions/issues/128))
+
+## <a id=r5></a> 🔍 Lifecycle & Matching
+Discuss support for top-frame matching/exclusion and lifecycle event proposals.
+ * Lifecycle events ([#138](https://github.com/w3c/webextensions/issues/138), [#353](https://github.com/w3c/webextensions/issues/353), [#789](https://github.com/w3c/webextensions/issues/789)): Proposals like `runtime.onInvalidated` to detect when an extension is unloaded.
+ * Top-frame matching ([#763](https://github.com/w3c/webextensions/issues/763)): Proposal for `topFrameMatches` / `excludeTopFrameMatches` to give extensions better control on the top-level document content script injection.
 
 ## <a id=r6></a> 📣 Regular WECG Meeting
 This will serve as our standard bi-weekly WebExtensions Community Group meeting — just held in person while we’re all together in Berlin. We’ll follow the usual format.
