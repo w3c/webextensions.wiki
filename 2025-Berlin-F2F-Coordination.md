@@ -87,9 +87,9 @@ Time  | [Tuesday][day1] ([🗓️][cal1])      | [Wednesday][day2] ([🗓️][ca
 13:30 | 🍕 Lunch                          | 🗂️ [Platform Documentation](#w3)   | ❓ [dNR: What's Missing?](#r3)     | 🙋 [Open discussion](#f4)         |
 13:45 | 🍕 Lunch                          | 🗂️ [Platform Documentation](#w3)   | ❓ [dNR: What's Missing?](#r3)     | 🙋 [Open discussion](#f4)         |
 14:00 | ⚙️ [Content Script Params](#t6)   | 📜 [Finally Write a Spec?](#w4)    | ❓ [dNR: What's Missing?](#r3)     | 🙋 [Open discussion](#f4)         |
-14:15 | ⚙️ [Content Script Params](#t6)   | 📜 [Finally Write a Spec?](#w4)    | ❓ [dNR: What's Missing?](#r3)     | 🎱 Session 20                     |
-14:30 | ⚙️ [Content Script Params](#t6)   | 🧠 [Extensions & AI](#w5)          | 🎛️ [Action & Sidebar UI](#r4)      | 🎱 Session 20                     |
-14:45 | 📊 [Data Collection Consent](#t5) | 🧠 [Extensions & AI](#w5)          | 🎛️ [Action & Sidebar UI](#r4)      | 🎱 Session 20                     |
+14:15 | ⚙️ [Content Script Params](#t6)   | 📜 [Finally Write a Spec?](#w4)    | ❓ [dNR: What's Missing?](#r3)     | 🐞 [Bug Triage (Part 3)](#f3)     |
+14:30 | ⚙️ [Content Script Params](#t6)   | 🧠 [Extensions & AI](#w5)          | 🎛️ [Action & Sidebar UI](#r4)      | 🐞 [Bug Triage (Part 3)](#f3)     |
+14:45 | 📊 [Data Collection Consent](#t5) | 🧠 [Extensions & AI](#w5)          | 🎛️ [Action & Sidebar UI](#r4)      | 🐞 [Bug Triage (Part 3)](#f3)     |
 15:00 | 📊 [Data Collection Consent](#t5) | 🚾 Break                           | 🚾 Break                           | 🚾 Break                          |
 15:15 | 📊 [Data Collection Consent](#t5) | ⚙️ [Browser Automation](#w6)       | 🔍 [Lifecycle & Matching](#r5)     | 🚀 [Long Term Direction](#f5)     |
 15:30 | 🚾 Break                          | ⚙️ [Browser Automation](#w6)       | 🔍 [Lifecycle & Matching](#r5)     | 🚀 [Long Term Direction](#f5)     |
@@ -217,6 +217,9 @@ Continuation of Part 1. We’ll pick up where we left off in the issue list and 
 ## <a id=f3></a> 🙋 Open discussion
 
 A continuation of the open discussion we had in the Q&A section after the "State of the X" sessions ([1](#t1), [2](#t2)) on Tuesday. This session is a good opportunity to bring up items that might be too small to create an issue for or that would otherwise require several 1:1 conversations to resolve.
+
+## <a id=f2></a> 🐞 Bug Triage (Part 3)
+Continuation of Part 2. We’ll pick up where we left off in the issue list and continue triaging open bugs.
 
 ## <a id=f5></a> 🚀 Long Term Direction
 Strategic discussion on where the platform is headed. Topics include event targets, API design principles, declarative vs. imperative trade-offs, and how to align on a forward-looking vision for extensions architecture.
