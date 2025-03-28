@@ -214,10 +214,14 @@ This will serve as our [regular bi-weekly WebExtensions Community Group meeting]
 ## <a id=f2></a> 🐛 Bug Triage (Part 2)
 Continuation of Part 1. We’ll pick up where we left off in the issue list and continue triaging open bugs.
 
+## <a id=f4></a> 🙋 Open discussion
+
+A continuation of the open discussion we had in the Q&A section after the "State of the X" sessions ([1](#t1), [2](#t2)) on Tuesday. This session is a good opportunity to bring up items that might be too small to create an issue for or that would otherwise require several 1:1 conversations to resolve.
+
 ## <a id=f5></a> 🚀 Long Term Direction
 Strategic discussion on where the platform is headed. Topics include event targets, API design principles, declarative vs. imperative trade-offs, and how to align on a forward-looking vision for extensions architecture.
 
-## <a id=t6></a> 🎁 Wrap-up Discussions
+## <a id=f6></a> 🎁 Wrap-up Discussions
 Final session to review action items, check for consensus on key decisions, and reflect on outcomes from the week. We’ll also discuss post-meeting follow-ups, including minutes, and timeline for the next steps.
 
 </details>
