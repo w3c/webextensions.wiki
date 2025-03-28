@@ -239,6 +239,6 @@ Final session to review action items, check for consensus on key decisions, and 
 [cal1]: https://www.w3.org/events/meetings/13b7d358-ecd5-494f-ae7c-56cfdbe077d1/20250325T093000/
 [cal2]: https://www.w3.org/events/meetings/13b7d358-ecd5-494f-ae7c-56cfdbe077d1/20250326T093000/
 [cal3]: https://www.w3.org/events/meetings/b3af0f61-7fd1-4ac4-bbe6-e5602b206faf/20250327T093000/
-[cal4]: https://www.w3.org/events/meetings/b3af0f61-7fd1-4ac4-bbe6-e5602b206faf/20250327T093000/
+[cal4]: https://www.w3.org/events/meetings/b3af0f61-7fd1-4ac4-bbe6-e5602b206faf/20250328T093000/
 
 [Public notes]: https://docs.google.com/document/d/1vNpYgFydLZmboBMX2G8YV0T-m7YwI17evtytT48TQ6E/
