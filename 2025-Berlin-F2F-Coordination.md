@@ -154,7 +154,7 @@ Can we align on MDN as the browser-neutral, authoritative documentation source? 
 Should we take a WHATWG-style approach — write down what browsers do, use that to identify inconsistencies, and iteratively evolve it into a formal spec? What would it take to get there?
 
 ## <a id=w5></a> 🧠 Extensions & AI
-Discussion on experimental AI-related extension APIs that Chrome and Firefox have been trialing. 
+Discussion on experimental AI-related extension APIs that Chrome and Firefox have been trialing.
 
 ## <a id=w6></a> ⚙️ Browser Automation
 In a recent conversation with Brian Shultz, he suggested that we consider discussing browser automation and agentic client use cases. In short, tools like [Browser Use](https://browser-use.com/) have taken off recently. From that tool's announcement Show HN post:
@@ -165,7 +165,7 @@ In a recent conversation with Brian Shultz, he suggested that we consider discus
 How do we get WPT testing across the finish line. Writing tests, getting them running on WPT.fyi, and aligning toward 2026 interop.
 
 </details>
-<details open><summary>
+<details><summary>
 
 # Thursday, March 27
 
@@ -203,7 +203,7 @@ Discuss support for top-frame matching/exclusion and lifecycle event proposals.
 This will serve as our [regular bi-weekly WebExtensions Community Group meeting](https://www.w3.org/events/meetings/0090c842-271b-4194-b93e-9d401d07af5e/20250327T080000/) — just held in person while we’re all together in Berlin. We’ll follow the usual format.
 
 </details>
-<details><summary>
+<details open><summary>
 
 # Friday, March 28
 
