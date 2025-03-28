@@ -87,16 +87,16 @@ Time  | [Tuesday][day1] ([🗓️][cal1])      | [Wednesday][day2] ([🗓️][ca
 13:30 | 🍕 Lunch                          | 🗂️ [Platform Documentation](#w3)   | ❓ [dNR: What's Missing?](#r3)     | 🎱 Session 20                     |
 13:45 | 🍕 Lunch                          | 🗂️ [Platform Documentation](#w3)   | ❓ [dNR: What's Missing?](#r3)     | 🎱 Session 20                     |
 14:00 | ⚙️ [Content Script Params](#t6)   | 📜 [Finally Write a Spec?](#w4)    | ❓ [dNR: What's Missing?](#r3)     | 🎱 Session 20                     |
-14:15 | ⚙️ [Content Script Params](#t6)   | 📜 [Finally Write a Spec?](#w4)    | ❓ [dNR: What's Missing?](#r3)     | 🌊 Session 21                     |
-14:30 | ⚙️ [Content Script Params](#t6)   | 🧠 [Extensions & AI](#w5)          | 🎛️ [Action & Sidebar UI](#r4)      | 🌊 Session 21                     |
-14:45 | 📊 [Data Collection Consent](#t5) | 🧠 [Extensions & AI](#w5)          | 🎛️ [Action & Sidebar UI](#r4)      | 🌊 Session 21                     |
+14:15 | ⚙️ [Content Script Params](#t6)   | 📜 [Finally Write a Spec?](#w4)    | ❓ [dNR: What's Missing?](#r3)     | 🙋 [Open discussion](#f4)         |
+14:30 | ⚙️ [Content Script Params](#t6)   | 🧠 [Extensions & AI](#w5)          | 🎛️ [Action & Sidebar UI](#r4)      | 🙋 [Open discussion](#f4)         |
+14:45 | 📊 [Data Collection Consent](#t5) | 🧠 [Extensions & AI](#w5)          | 🎛️ [Action & Sidebar UI](#r4)      | 🙋 [Open discussion](#f4)         |
 15:00 | 📊 [Data Collection Consent](#t5) | 🚾 Break                           | 🚾 Break                           | 🚾 Break                          |
 15:15 | 📊 [Data Collection Consent](#t5) | ⚙️ [Browser Automation](#w6)       | 🔍 [Lifecycle & Matching](#r5)     | 🚀 [Long Term Direction](#f5)     |
 15:30 | 🚾 Break                          | ⚙️ [Browser Automation](#w6)       | 🔍 [Lifecycle & Matching](#r5)     | 🚀 [Long Term Direction](#f5)     |
 15:45 | ❓ [dNR: What's Missing?](#t7)    | ⚙️ [Browser Automation](#w6)       | 🔍 [Lifecycle & Matching](#r5)     | 🚀 [Long Term Direction](#f5)     |
-16:00 | ❓ [dNR: What's Missing?](#t7)    | 🔬 [Testing Sync](#w7)             | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#t6)     |
-16:15 | 💅 [dNR: Cosmetic Rules?](#t8)    | 🔬 [Testing Sync](#w7)             | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#t6)     |
-16:30 | 💅 [dNR: Cosmetic Rules?](#t8)    | 🔬 [Testing Sync](#w7)             | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#t6)     |
+16:00 | ❓ [dNR: What's Missing?](#t7)    | 🔬 [Testing Sync](#w7)             | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#f6)     |
+16:15 | 💅 [dNR: Cosmetic Rules?](#t8)    | 🔬 [Testing Sync](#w7)             | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#f6)     |
+16:30 | 💅 [dNR: Cosmetic Rules?](#t8)    | 🔬 [Testing Sync](#w7)             | 📣 [Regular WECG Meeting](#r6)     | 🎁 [Wrap-up Discussions](#f6)     |
 16:45 | 💤 End of Day                     | 💤 End of Day                      | 💤 End of Day                      | 💤 End of Day                     |
 
 _NOTE: The office closes at 17:00, so are ending a little early to give attendees time to pack up and leave by that then._
