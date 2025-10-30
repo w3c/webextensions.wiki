@@ -11,7 +11,7 @@ Planning discussions are taking place in [issue 843](https://github.com/w3c/webe
 
 ## Schedule
 
-| Start | 📅 Monday (Nov 10) | 📅 Tuesday (Nov 11) | 📅 Wednesday (Nov 12) | 📅 Thursday (Nov 13) | 📅 Friday (Nov 14) |
+| Start | 📅 Mon (Nov 10) | 📅 Tues (Nov 11) | 📅 Wed (Nov 12) | 📅 Thur (Nov 13) | 📅 Fri (Nov 14) |
 |:------|:-------------------|:-------------------|:---------------------|:---------------------|:----------------|
 | Room  | 🚪 R12 | – | – | 🚪 R12 | – |
 | 08:30 | – | – | – | – | – |
