@@ -66,7 +66,7 @@ To suggest topics or discuss the draft agenda, please post in our Matrix channel
 
 ### Monday – November 10 2025 <a id="monday"></a>
 
-📍 **Room:** Kobe International Conference Center, R12  
+📍 **Room:** R12 (Kobe International Conference Center)  
 🕒 **Time:** 11:00 – 16:45  
 ☕ **Breaks:** 10:30 – 11:00 and 15:00 – 15:30  
 🍱 **Lunch:** 12:30 – 13:45 (Portopia Hotel, South Wing, Ohwada 2/3 1F)
@@ -88,7 +88,7 @@ _(TBD)_
 
 ### Thursday – November 13 2025 <a id="thursday"></a>
 
-📍 **Room:** Kobe International Conference Center, R12  
+📍 **Room:** R12 (Kobe International Conference Center)  
 🕒 **Time:** 09:00 – 15:00  
 ☕ **Breaks:** 10:30 – 11:00 and 15:00 – 15:30  
 🍱 **Lunch:** 12:30 – 13:45 (Portopia Hotel, South Wing, Ohwada 2/3 1F)
