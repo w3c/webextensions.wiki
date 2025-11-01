@@ -23,30 +23,30 @@ This page will be used to help coordinate the WebExtensions Community Group's (W
 | 10:15 | – | – | – | 🧩 [Session 2](#th2) | – |
 | 10:30 | ☕ Break | – | – | ☕ Break | ☕ Break |
 | 10:45 | ☕ Break | – | – | ☕ Break | ☕ Break |
-| 11:00 | 🧩 [Session 1](#m1) | ☕ Break | – | 🧩 [Session 3](#th3) | – |
-| 11:15 | 🧩 [Session 1](#m1) | ☕ Break | – | 🧩 [Session 3](#th3) | – |
-| 11:30 | 🧩 [Session 2](#m2) | – | – | 🧩 [Session 4](#th4) | – |
-| 11:45 | 🧩 [Session 2](#m2) | – | – | 🧩 [Session 4](#th4) | – |
-| 12:00 | 🧩 [Session 2](#m2) | – | – | 🧩 [Session 4](#th4) | – |
-| 12:15 | 🧩 [Session 2](#m2) | – | 🍱 Lunch | 🧩 [Session 4](#th4) | – |
+| 11:00 | 🇯🇵 [Welcome](#m1) | ☕ Break | – | 🧩 [Session 3](#th3) | – |
+| 11:15 | 🇯🇵 [Welcome](#m1) | ☕ Break | – | 🧩 [Session 3](#th3) | – |
+| 11:30 | 📜 [WG Charter](#m2) | – | – | 🧩 [Session 4](#th4) | – |
+| 11:45 | 📜 [WG Charter](#m2) | – | – | 🧩 [Session 4](#th4) | – |
+| 12:00 | 📜 [WG Charter](#m2) | – | – | 🧩 [Session 4](#th4) | – |
+| 12:15 | 📜 [WG Charter](#m2) | – | 🍱 Lunch | 🧩 [Session 4](#th4) | – |
 | 12:30 | 🍱 Lunch | – | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
 | 12:45 | 🍱 Lunch | – | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
 | 13:00 | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
 | 13:15 | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
 | 13:30 | 🍱 Lunch | 🍱 Lunch | – | 🍱 Lunch | 🍱 Lunch |
-| 13:45 | 🧩 [Session 3](#m3) | 🍱 Lunch | – | 🧩 [Session 5](#th5) | 🍱 Lunch |
-| 14:00 | 🧩 [Session 3](#m3) | 🍱 Lunch | – | 🧩 [Session 5](#th5) | – |
+| 13:45 | 🧪 [WPT Status](#m3) | 🍱 Lunch | – | 🧩 [Session 5](#th5) | 🍱 Lunch |
+| 14:00 | 🧪 [WPT Status](#m3) | 🍱 Lunch | – | 🧩 [Session 5](#th5) | – |
 | 14:15 | 🧩 [Session 4](#m4) | – | – | 🧩 [Session 6](#th6) | – |
 | 14:30 | 🧩 [Session 4](#m4) | – | – | 🧩 [Session 6](#th6) | – |
 | 14:45 | 🧩 [Session 4](#m4) | – | – | 🧩 [Session 6](#th6) | – |
 | 15:00 | ☕ Break | – | – | ☕ Break | – |
 | 15:15 | ☕ Break | – | – | ☕ Break | – |
-| 15:30 | 🧩 [Session 5](#m5) | – | – | – | – |
-| 15:45 | 🧩 [Session 5](#m5) | – | ☕ Break | – | – |
-| 16:00 | 🧩 [Session 6](#m6) | ☕ Break | ☕ Break | – | ☕ Break |
-| 16:15 | 🧩 [Session 6](#m6) | ☕ Break | – | – | ☕ Break |
-| 16:30 | 🧩 [Session 6](#m6) | – | – | – | – |
-| 16:45 | 🧩 [Session 6](#m6) | – | – | – | – |
+| 15:30 | 🌐 [Extension Origin](#m5) | – | – | – | – |
+| 15:45 | 🌐 [Extension Origin](#m5) | – | ☕ Break | – | – |
+| 16:00 | 🪲 [Bug Triage](#m6) | ☕ Break | ☕ Break | – | ☕ Break |
+| 16:15 | 🪲 [Bug Triage](#m6) | ☕ Break | – | – | ☕ Break |
+| 16:30 | 🪲 [Bug Triage](#m6) | – | – | – | – |
+| 16:45 | 🪲 [Bug Triage](#m6) | – | – | – | – |
 
 ---
 
@@ -66,27 +66,28 @@ To suggest topics or discuss the draft agenda, please post in our Matrix channel
 ☕ **Breaks:** 10:30 – 11:00 and 15:00 – 15:30  
 🍱 **Lunch:** 12:30 – 13:45 (Portopia Hotel, South Wing, Ohwada 2/3 1F)
 
-#### 🧩 Session 1 – 11:00 to 11:30 <a id="m1"></a>
-_(TBD)_
+#### 🇯🇵 Welcome – 11:00 to 11:30 <a id="m1"></a>
+Introductions, goals, and overview of the week’s objectives.
 
-#### 🧩 Session 2 – 11:30 to 12:30 <a id="m2"></a>
-_(TBD)_
+#### 📜 Working Group Charter – 11:30 to 12:30 <a id="m2"></a>
+Review W3C TAG and other Working Group feedback on the draft WEWG charter, align on next steps to finalize and advance it toward approval.
 
 #### 🍱 Lunch – 12:30 to 13:45
 
-#### 🧩 Session 3 – 13:45 to 14:15 <a id="m3"></a>
-_(TBD)_
+#### 🧪 WPT Testing Status – 13:45 to 14:15 <a id="m3"></a>
+Review the current state of Web Platform Tests for extensions. Discuss next steps for expanding test coverage and whether AI tools could help convert existing tests into WPT format.
 
 #### 🧩 Session 4 – 14:15 to 15:00 <a id="m4"></a>
 _(TBD)_
 
 #### ☕ Break – 15:00 to 15:30
 
-#### 🧩 Session 5 – 15:30 to 16:00 <a id="m5"></a>
-_(TBD)_
+#### 🌐 Extension Origin – 15:30 to 16:00 <a id="m5"></a>
+Discuss how to define a stable and predictable origin for extensions in cases where one is required. 
+See [issue 238](https://github.com/w3c/webextensions/issues/238#issuecomment-3470364772) for background.
 
-#### 🧩 Session 6 – 16:00 to 16:45 <a id="m6"></a>
-_(TBD)_
+#### 🪲 Bug Triage – 16:00 to 16:45 <a id="m6"></a>
+Review open GitHub issues and pull requests.
 
 ---
 
