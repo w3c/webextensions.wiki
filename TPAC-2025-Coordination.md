@@ -36,9 +36,9 @@ This page will be used to help coordinate the WebExtensions Community Group's (W
 | 13:30 | 🍱 Lunch | 🍱 Lunch | – | 🍱 Lunch | 🍱 Lunch |
 | 13:45 | 🧪 [WPT Status](#m3) | 🍱 Lunch | – | 🧩 [Session 5](#th5) | 🍱 Lunch |
 | 14:00 | 🧪 [WPT Status](#m3) | 🍱 Lunch | – | 🧩 [Session 5](#th5) | – |
-| 14:15 | 🧩 [Session 4](#m4) | – | – | 🧩 [Session 6](#th6) | – |
-| 14:30 | 🧩 [Session 4](#m4) | – | – | 🧩 [Session 6](#th6) | – |
-| 14:45 | 🧩 [Session 4](#m4) | – | – | 🧩 [Session 6](#th6) | – |
+| 14:15 | 💬 [User Attention](#m4) | – | – | 🧩 [Session 6](#th6) | – |
+| 14:30 | 💬 [User Attention](#m4) | – | – | 🧩 [Session 6](#th6) | – |
+| 14:45 | 💬 [User Attention](#m4) | – | – | 🧩 [Session 6](#th6) | – |
 | 15:00 | ☕ Break | – | – | ☕ Break | – |
 | 15:15 | ☕ Break | – | – | ☕ Break | – |
 | 15:30 | 🌐 [Extension Origin](#m5) | – | – | – | – |
@@ -77,8 +77,9 @@ Review W3C TAG and other Working Group feedback on the draft WEWG charter, align
 #### 🧪 WPT Testing Status – 13:45 to 14:15 <a id="m3"></a>
 Review the current state of Web Platform Tests for extensions. Discuss next steps for expanding test coverage and whether AI tools could help convert existing tests into WPT format.
 
-#### 🧩 Session 4 – 14:15 to 15:00 <a id="m4"></a>
-_(TBD)_
+#### 💬 User Attention – 14:15 to 15:00 <a id="m4"></a>
+Discuss ways for extensions to communicate important information to users in a discoverable and non-intrusive manner.  
+See [issue 892](https://github.com/w3c/webextensions/issues/892) for background.
 
 #### ☕ Break – 15:00 to 15:30
 
