@@ -11,47 +11,42 @@ This page will be used to help coordinate the WebExtensions Community Group's (W
 ## Schedule
 
 | Start | 📅 Mon (Nov 10) | 📅 Tues (Nov 11) | 📅 Wed (Nov 12) | 📅 Thur (Nov 13) | 📅 Fri (Nov 14) |
-|:------|:-------------------|:-------------------|:---------------------|:---------------------|:----------------|
+|:------|:----------------|:----------------|:----------------|:----------------|:----------------|
 | Room  | 🚪 R12 | – | – | 🚪 R12 | – |
 | 08:30 | – | – | – | – | – |
 | 08:45 | – | – | – | – | – |
 | 09:00 | – | – | – | 🧩 [Session 1](#th1) | – |
 | 09:15 | – | – | – | 🧩 [Session 1](#th1) | – |
-| 09:30 | – | – | ☕ Break | 🧩 [Session 1](#th1) | – |
-| 09:45 | – | – | ☕ Break | 🧩 [Session 1](#th1) | – |
-| 10:00 | – | – | – | 🧩 [Session 1](#th1) | – |
-| 10:15 | – | – | – | 🧩 [Session 1](#th1) | – |
+| 09:30 | – | – | ☕ Break | 🧩 [Session 2](#th2) | – |
+| 09:45 | – | – | ☕ Break | 🧩 [Session 2](#th2) | – |
+| 10:00 | – | – | – | 🧩 [Session 2](#th2) | – |
+| 10:15 | – | – | – | 🧩 [Session 2](#th2) | – |
 | 10:30 | ☕ Break | – | – | ☕ Break | ☕ Break |
 | 10:45 | ☕ Break | – | – | ☕ Break | ☕ Break |
-| 11:00 | 🧩 [Session 1](#m1) | ☕ Break | – | 🧩 [Session 2](#th2) | – |
-| 11:15 | 🧩 [Session 1](#m1) | ☕ Break | – | 🧩 [Session 2](#th2) | – |
-| 11:30 | 🧩 [Session 1](#m1) | – | – | 🧩 [Session 2](#th2) | – |
-| 11:45 | 🧩 [Session 1](#m1) | – | – | 🧩 [Session 2](#th2) | – |
-| 12:00 | 🧩 [Session 1](#m1) | – | – | 🧩 [Session 2](#th2) | – |
-| 12:15 | 🧩 [Session 1](#m1) | – | 🍱 Lunch | 🧩 [Session 2](#th2) | – |
+| 11:00 | 🧩 [Session 1](#m1) | ☕ Break | – | 🧩 [Session 3](#th3) | – |
+| 11:15 | 🧩 [Session 1](#m1) | ☕ Break | – | 🧩 [Session 3](#th3) | – |
+| 11:30 | 🧩 [Session 2](#m2) | – | – | 🧩 [Session 4](#th4) | – |
+| 11:45 | 🧩 [Session 2](#m2) | – | – | 🧩 [Session 4](#th4) | – |
+| 12:00 | 🧩 [Session 2](#m2) | – | – | 🧩 [Session 4](#th4) | – |
+| 12:15 | 🧩 [Session 2](#m2) | – | 🍱 Lunch | 🧩 [Session 4](#th4) | – |
 | 12:30 | 🍱 Lunch | – | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
 | 12:45 | 🍱 Lunch | – | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
 | 13:00 | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
 | 13:15 | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
 | 13:30 | 🍱 Lunch | 🍱 Lunch | – | 🍱 Lunch | 🍱 Lunch |
-| 13:45 | 🧩 [Session 2](#m2) | 🍱 Lunch | – | 🧩 [Session 3](#th3) | 🍱 Lunch |
-| 14:00 | 🧩 [Session 2](#m2) | 🍱 Lunch | – | 🧩 [Session 3](#th3) | – |
-| 14:15 | 🧩 [Session 2](#m2) | – | – | 🧩 [Session 3](#th3) | – |
-| 14:30 | 🧩 [Session 2](#m2) | – | – | 🧩 [Session 3](#th3) | – |
-| 14:45 | 🧩 [Session 2](#m2) | – | – | 🧩 [Session 3](#th3) | – |
+| 13:45 | 🧩 [Session 3](#m3) | 🍱 Lunch | – | 🧩 [Session 5](#th5) | 🍱 Lunch |
+| 14:00 | 🧩 [Session 3](#m3) | 🍱 Lunch | – | 🧩 [Session 5](#th5) | – |
+| 14:15 | 🧩 [Session 4](#m4) | – | – | 🧩 [Session 6](#th6) | – |
+| 14:30 | 🧩 [Session 4](#m4) | – | – | 🧩 [Session 6](#th6) | – |
+| 14:45 | 🧩 [Session 4](#m4) | – | – | 🧩 [Session 6](#th6) | – |
 | 15:00 | ☕ Break | – | – | ☕ Break | – |
 | 15:15 | ☕ Break | – | – | ☕ Break | – |
-| 15:30 | 🧩 [Session 3](#m3) | – | – | – | – |
-| 15:45 | 🧩 [Session 3](#m3) | – | ☕ Break | – | – |
-| 16:00 | 🧩 [Session 3](#m3) | ☕ Break | ☕ Break | – | ☕ Break |
-| 16:15 | 🧩 [Session 3](#m3) | ☕ Break | – | – | ☕ Break |
-| 16:30 | 🧩 [Session 3](#m3) | – | – | – | – |
-| 16:45 | – | – | – | – | – |
-| 17:00 | – | – | – | – | – |
-| 17:15 | – | – | – | – | – |
-| 17:30 | – | – | – | – | – |
-| 17:45 | – | – | – | – | – |
-| 18:00 | – | – | – | – | – |
+| 15:30 | 🧩 [Session 5](#m5) | – | – | – | – |
+| 15:45 | 🧩 [Session 5](#m5) | – | ☕ Break | – | – |
+| 16:00 | 🧩 [Session 6](#m6) | ☕ Break | ☕ Break | – | ☕ Break |
+| 16:15 | 🧩 [Session 6](#m6) | ☕ Break | – | – | ☕ Break |
+| 16:30 | 🧩 [Session 6](#m6) | – | – | – | – |
+| 16:45 | 🧩 [Session 6](#m6) | – | – | – | – |
 
 ---
 
@@ -71,17 +66,26 @@ To suggest topics or discuss the draft agenda, please post in our Matrix channel
 ☕ **Breaks:** 10:30 – 11:00 and 15:00 – 15:30  
 🍱 **Lunch:** 12:30 – 13:45 (Portopia Hotel, South Wing, Ohwada 2/3 1F)
 
-#### 🧩 Session 1 – 11:00 to 12:30 <a id="m1"></a>
+#### 🧩 Session 1 – 11:00 to 11:30 <a id="m1"></a>
+_(TBD)_
+
+#### 🧩 Session 2 – 11:30 to 12:30 <a id="m2"></a>
 _(TBD)_
 
 #### 🍱 Lunch – 12:30 to 13:45
 
-#### 🧩 Session 2 – 13:45 to 15:00 <a id="m2"></a>
+#### 🧩 Session 3 – 13:45 to 14:15 <a id="m3"></a>
+_(TBD)_
+
+#### 🧩 Session 4 – 14:15 to 15:00 <a id="m4"></a>
 _(TBD)_
 
 #### ☕ Break – 15:00 to 15:30
 
-#### 🧩 Session 3 – 15:30 to 16:45 <a id="m3"></a>
+#### 🧩 Session 5 – 15:30 to 16:00 <a id="m5"></a>
+_(TBD)_
+
+#### 🧩 Session 6 – 16:00 to 16:45 <a id="m6"></a>
 _(TBD)_
 
 ---
@@ -93,17 +97,26 @@ _(TBD)_
 ☕ **Breaks:** 10:30 – 11:00 and 15:00 – 15:30  
 🍱 **Lunch:** 12:30 – 13:45 (Portopia Hotel, South Wing, Ohwada 2/3 1F)
 
-#### 🧩 Session 1 – 09:00 to 10:30 <a id="th1"></a>
+#### 🧩 Session 1 – 09:00 to 09:30 <a id="th1"></a>
+_(TBD)_
+
+#### 🧩 Session 2 – 09:30 to 10:30 <a id="th2"></a>
 _(TBD)_
 
 #### ☕ Break – 10:30 to 11:00
 
-#### 🧩 Session 2 – 11:00 to 12:30 <a id="th2"></a>
+#### 🧩 Session 3 – 11:00 to 11:45 <a id="th3"></a>
+_(TBD)_
+
+#### 🧩 Session 4 – 11:45 to 12:30 <a id="th4"></a>
 _(TBD)_
 
 #### 🍱 Lunch – 12:30 to 13:45
 
-#### 🧩 Session 3 – 13:45 to 15:00 <a id="th3"></a>
+#### 🧩 Session 5 – 13:45 to 14:15 <a id="th5"></a>
+_(TBD)_
+
+#### 🧩 Session 6 – 14:15 to 15:00 <a id="th6"></a>
 _(TBD)_
 
 ---
@@ -114,3 +127,7 @@ _(TBD)_
 |:-----|:-------------|:------------|
 | Kiara Rose | Apple | All Week |
 | Timothy Hatcher | Apple | Virtual |
+
+---
+
+[TPAC 2025 Main Site]: https://www.w3.org/2025/11/TPAC/
