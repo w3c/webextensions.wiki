@@ -79,7 +79,7 @@ Review W3C TAG and other Working Group feedback on the draft WEWG charter, align
 Review the current state of Web Platform Tests for extensions. Discuss next steps for expanding test coverage and whether AI tools could help convert existing tests into WPT format.
 
 #### 💬 User Attention – 14:15 to 15:00 <a id="m4"></a>
-Discuss ways for extensions to communicate important information to users in a discoverable and non-intrusive manner.  
+Discuss ways for extensions to communicate important information to users in a declarative, discoverable, and permission-free manner.  
 See [issue 892](https://github.com/w3c/webextensions/issues/892) for background.
 
 #### ☕ Break – 15:00 to 15:30
