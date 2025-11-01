@@ -1,4 +1,5 @@
-This page will be used to help coordinate the WebExtensions Community Group's (WECG) activities during **TPAC 2025 in Kobe, Japan**.  Planning discussions are taking place in [issue 843](https://github.com/w3c/webextensions/issues/843).
+This page will be used to help coordinate the WebExtensions Community Group's (WECG) activities during **TPAC 2025 in Kobe, Japan**.   
+Planning discussions are taking place in [issue 843](https://github.com/w3c/webextensions/issues/843).
 
 ## Official TPAC Links
 
