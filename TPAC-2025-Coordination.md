@@ -84,7 +84,7 @@ See [issue 892](https://github.com/w3c/webextensions/issues/892) for background.
 #### ☕ Break – 15:00 to 15:30
 
 #### 🌐 Extension Origin – 15:30 to 16:00 <a id="m5"></a>
-Discuss how to define a stable and predictable origin for extensions in cases where one is required. 
+Discuss how to define a stable and predictable origin for extensions in cases where one is required.  
 See [issue 238](https://github.com/w3c/webextensions/issues/238#issuecomment-3470364772) for background.
 
 #### 🪲 Bug Triage – 16:00 to 16:45 <a id="m6"></a>
