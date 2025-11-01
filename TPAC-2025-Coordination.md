@@ -1,4 +1,4 @@
-This page will be used to help coordinate the WebExtensions Community Group's (WECG) activities during **TPAC 2025 in Kobe, Japan**. Planning discussions are taking place in [issue 843](https://github.com/w3c/webextensions/issues/843).
+This page will be used to help coordinate the WebExtensions Community Group's (WECG) activities during **TPAC 2025 in Kobe, Japan**.  Planning discussions are taking place in [issue 843](https://github.com/w3c/webextensions/issues/843).
 
 ## Official TPAC Links
 
@@ -10,7 +10,7 @@ This page will be used to help coordinate the WebExtensions Community Group's (W
 
 ## Schedule
 
-| Start | 📅 Mon (Nov 10) | 📅 Tues (Nov 11) | 📅 Wed (Nov 12) | 📅 Thur (Nov 13) | 📅 Fri (Nov 14) |
+| Start | 📅 [Mon (Nov 10)](#monday) | 📅 Tues (Nov 11) | 📅 Wed (Nov 12) | 📅 [Thur (Nov 13)](#thursday) | 📅 Fri (Nov 14) |
 |:------|:----------------|:----------------|:----------------|:----------------|:----------------|
 | Room  | 🚪 R12 | – | – | 🚪 R12 | – |
 | 08:30 | – | – | – | – | – |
