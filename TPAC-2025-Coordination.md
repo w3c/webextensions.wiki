@@ -131,6 +131,7 @@ _(TBD)_
 | Kiara Rose | Apple | All Week |
 | Timothy Hatcher | Apple | Virtual |
 | sideshowbarker | W3C | All week |
+| Oliver Dunk | Google | All week |
 
 ---
 
