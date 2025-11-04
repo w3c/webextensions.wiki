@@ -132,6 +132,7 @@ _(TBD)_
 | Timothy Hatcher | Apple | Virtual |
 | sideshowbarker | W3C | All week |
 | Oliver Dunk | Google | All week |
+| Rob Wu | Mozilla | All week |
 
 ---
 
