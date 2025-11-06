@@ -37,9 +37,9 @@ Planning discussions are taking place in [issue 843](https://github.com/w3c/webe
 | 13:30 | 🍱 Lunch | 🍱 Lunch | – | 🍱 Lunch | 🍱 Lunch |
 | 13:45 | 🧪 [WPT Status](#m3) | 🍱 Lunch | – | 🧩 [Session 5](#th5) | 🍱 Lunch |
 | 14:00 | 🧪 [WPT Status](#m3) | 🍱 Lunch | – | 🧩 [Session 5](#th5) | – |
-| 14:15 | 💬 [User Attention](#m4) | – | – | 🧩 [Session 6](#th6) | – |
-| 14:30 | 💬 [User Attention](#m4) | – | – | 🧩 [Session 6](#th6) | – |
-| 14:45 | 💬 [User Attention](#m4) | – | – | 🧩 [Session 6](#th6) | – |
+| 14:15 | 💬 [User Attention](#m4) | – | – | 🖼️ [Sidebar API](#th6) | – |
+| 14:30 | 💬 [User Attention](#m4) | – | – | 🖼️ [Sidebar API](#th6) | – |
+| 14:45 | 💬 [User Attention](#m4) | – | – | 🖼️ [Sidebar API](#th6) | – |
 | 15:00 | ☕ Break | – | – | ☕ Break | – |
 | 15:15 | ☕ Break | – | – | ☕ Break | – |
 | 15:30 | 🌐 [Extension Origin](#m5) | – | – | – | – |
@@ -120,8 +120,9 @@ _(TBD)_
 #### 🧩 Session 5 – 13:45 to 14:15 <a id="th5"></a>
 _(TBD)_
 
-#### 🧩 Session 6 – 14:15 to 15:00 <a id="th6"></a>
-_(TBD)_
+#### 🖼️ Sidebar API – 14:15 to 15:00 <a id="th6"></a>
+Discuss ongoing work toward a unified sidebar/sidePanel API for extensions, including lifecycle events, tab-specific behavior, and cross-browser consistency.  
+See [issues 128](https://github.com/w3c/webextensions/issues/128), [515](https://github.com/w3c/webextensions/issues/515), [517](https://github.com/w3c/webextensions/issues/517), [521](https://github.com/w3c/webextensions/issues/521), [588](https://github.com/w3c/webextensions/issues/588), [616](https://github.com/w3c/webextensions/issues/616), and [833](https://github.com/w3c/webextensions/issues/833) for background.
 
 ---
 
