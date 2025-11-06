@@ -27,9 +27,9 @@ Planning discussions are taking place in [issue 843](https://github.com/w3c/webe
 | 11:00 | 🇯🇵 [Welcome](#m1) | ☕ Break | – | 👆 [User Gestures](#th3) | – |
 | 11:15 | 🇯🇵 [Welcome](#m1) | ☕ Break | – | 👆 [User Gestures](#th3) | – |
 | 11:30 | 📜 [WG Charter](#m2) | – | – | 🐞 [Bug Triage](#th4) | – |
-| 11:45 | 📜 [WG Charter](#m2) | – | – | 🐞 [Session 4](#th4) | – |
-| 12:00 | 📜 [WG Charter](#m2) | – | – | 🐞 [Session 4](#th4) | – |
-| 12:15 | 📜 [WG Charter](#m2) | – | 🍱 Lunch | 🐞 [Session 4](#th4) | – |
+| 11:45 | 📜 [WG Charter](#m2) | – | – | 🐞 [Bug Triage](#th4) | – |
+| 12:00 | 📜 [WG Charter](#m2) | – | – | 🐞 [Bug Triage](#th4) | – |
+| 12:15 | 📜 [WG Charter](#m2) | – | 🍱 Lunch | 🐞 [Bug Triage](#th4) | – |
 | 12:30 | 🍱 Lunch | – | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
 | 12:45 | 🍱 Lunch | – | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
 | 13:00 | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
