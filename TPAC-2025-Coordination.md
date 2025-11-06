@@ -26,10 +26,10 @@ Planning discussions are taking place in [issue 843](https://github.com/w3c/webe
 | 10:45 | ☕ Break | – | – | ☕ Break | ☕ Break |
 | 11:00 | 🇯🇵 [Welcome](#m1) | ☕ Break | – | 👆 [User Gestures](#th3) | – |
 | 11:15 | 🇯🇵 [Welcome](#m1) | ☕ Break | – | 👆 [User Gestures](#th3) | – |
-| 11:30 | 📜 [WG Charter](#m2) | – | – | 🧩 [Session 4](#th4) | – |
-| 11:45 | 📜 [WG Charter](#m2) | – | – | 🧩 [Session 4](#th4) | – |
-| 12:00 | 📜 [WG Charter](#m2) | – | – | 🧩 [Session 4](#th4) | – |
-| 12:15 | 📜 [WG Charter](#m2) | – | 🍱 Lunch | 🧩 [Session 4](#th4) | – |
+| 11:30 | 📜 [WG Charter](#m2) | – | – | 🐞 [Bug Triage](#th4) | – |
+| 11:45 | 📜 [WG Charter](#m2) | – | – | 🐞 [Session 4](#th4) | – |
+| 12:00 | 📜 [WG Charter](#m2) | – | – | 🐞 [Session 4](#th4) | – |
+| 12:15 | 📜 [WG Charter](#m2) | – | 🍱 Lunch | 🐞 [Session 4](#th4) | – |
 | 12:30 | 🍱 Lunch | – | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
 | 12:45 | 🍱 Lunch | – | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
 | 13:00 | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
@@ -112,8 +112,8 @@ _(TBD)_
 Discuss user gesture handling in extensions, including propagation between background and content scripts.  
 Topics include proposals such as [issue 898](https://github.com/w3c/webextensions/issues/898) and [issue 684](https://github.com/w3c/webextensions/issues/684) related to scripting and user activation.
 
-#### 🧩 Session 4 – 11:45 to 12:30 <a id="th4"></a>
-_(TBD)_
+#### 🐞 Bug Triage – 11:45 to 12:30 <a id="th4"></a>
+Continue reviewing open issues across repositories to identify blockers, triage proposals, and note cross-browser inconsistencies.
 
 #### 🍱 Lunch – 12:30 to 13:45
 
