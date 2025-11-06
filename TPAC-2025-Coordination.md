@@ -113,7 +113,7 @@ Discuss user gesture handling in extensions, including propagation between backg
 Topics include proposals such as [issue 898](https://github.com/w3c/webextensions/issues/898) and [issue 684](https://github.com/w3c/webextensions/issues/684) related to scripting and user activation.
 
 #### 🐞 Bug Triage – 11:45 to 12:30 <a id="th4"></a>
-Continue reviewing open issues across repositories to identify blockers, triage proposals, and note cross-browser inconsistencies.
+Continue reviewing open GitHub issues and pull requests.
 
 #### 🍱 Lunch – 12:30 to 13:45
 
