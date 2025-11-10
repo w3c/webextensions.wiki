@@ -20,8 +20,8 @@ Planning discussions are taking place in [issue 843](https://github.com/w3c/webe
 | Room  | 🚪 R12 | – | – | 🚪 R12 | – |
 | 08:30 | – | – | – | – | – |
 | 08:45 | – | – | – | – | – |
-| 09:00 | – | – | – | 🧩 [Session 1](#th1) | – |
-| 09:15 | – | – | – | 🧩 [Session 1](#th1) | – |
+| 09:00 | – | – | – | 🧩 [Secure Storage](#th1) | – |
+| 09:15 | – | – | – | 🧩 [Secure Storage](#th1) | – |
 | 09:30 | – | – | ☕ Break | 🧩 [Session 2](#th2) | – |
 | 09:45 | – | – | ☕ Break | 🧩 [Session 2](#th2) | – |
 | 10:00 | – | – | – | 🧩 [Session 2](#th2) | – |
@@ -104,8 +104,10 @@ Review open GitHub issues and pull requests.
 ☕ **Breaks:** 10:30 – 11:00 and 15:00 – 15:30  
 🍱 **Lunch:** 12:30 – 13:45 (Portopia Hotel, South Wing, Ohwada 2/3 1F)
 
-#### 🧩 Session 1 – 09:00 to 09:30 <a id="th1"></a>
-_(TBD)_
+#### 🧩 Secure Storage – 09:00 to 09:30 <a id="th1"></a>
+
+
+
 
 #### 🧩 Session 2 – 09:30 to 10:30 <a id="th2"></a>
 _(TBD)_
@@ -140,7 +142,12 @@ See [issues 128](https://github.com/w3c/webextensions/issues/128), [515](https:/
 | Oliver Dunk | Google | All week |
 | Devlin Cronin | Google | All week |
 | Rob Wu | Mozilla | All week |
+| Simeon Vincent | Mozilla | All week |
 
 ---
+
+## Topic notes
+
+Clickjacking. Password managers want a way to draw on top of everything. 
 
 [TPAC 2025 Main Site]: https://www.w3.org/2025/11/TPAC/
