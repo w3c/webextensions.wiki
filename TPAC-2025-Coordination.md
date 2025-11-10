@@ -134,6 +134,7 @@ See [issues 128](https://github.com/w3c/webextensions/issues/128), [515](https:/
 | Timothy Hatcher | Apple | Virtual |
 | sideshowbarker | W3C | All week |
 | Oliver Dunk | Google | All week |
+| Devlin Cronin | Google | All week |
 | Rob Wu | Mozilla | All week |
 
 ---
