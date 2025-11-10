@@ -22,10 +22,10 @@ Planning discussions are taking place in [issue 843](https://github.com/w3c/webe
 | 08:45 | – | – | – | – | – |
 | 09:00 | – | – | – | 🧩 [Secure Storage](#th1) | – |
 | 09:15 | – | – | – | 🧩 [Secure Storage](#th1) | – |
-| 09:30 | – | – | ☕ Break | 🧩 [Session 2](#th2) | – |
-| 09:45 | – | – | ☕ Break | 🧩 [Session 2](#th2) | – |
-| 10:00 | – | – | – | 🧩 [Session 2](#th2) | – |
-| 10:15 | – | – | – | 🧩 [Session 2](#th2) | – |
+| 09:30 | – | – | ☕ Break | 🧩 [Secure Overlay](#th2) | – |
+| 09:45 | – | – | ☕ Break | 🧩 [Secure Overlay](#th2) | – |
+| 10:00 | – | – | – | 🧩 [Secure Overlay](#th2) | – |
+| 10:15 | – | – | – | 🧩 [Secure Overlay](#th2) | – |
 | 10:30 | ☕ Break | – | – | ☕ Break | ☕ Break |
 | 10:45 | ☕ Break | – | – | ☕ Break | ☕ Break |
 | 11:00 | 🇯🇵 [Welcome](#m1) | ☕ Break | – | 👆 [User Gestures](#th3) | – |
@@ -110,7 +110,7 @@ Review open GitHub issues and pull requests.
 
 
 #### 🧩 Secure Overlay – 09:30 to 10:30 <a id="th2"></a>
-Discuss reliably drawing on top of a page ([issue 235](https://github.com/w3c/webextensions/issues/235)). Allows extension to draw over a page without interference by the page.
+Discuss reliably drawing on top of a page ([issue 235](https://github.com/w3c/webextensions/issues/235)). Allows extension to draw over a page without interference/clickjacking by the page.
 
 #### ☕ Break – 10:30 to 11:00
 
