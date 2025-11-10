@@ -6,6 +6,9 @@ Planning discussions are taking place in [issue 843](https://github.com/w3c/webe
 * [Main TPAC 2025 site](https://www.w3.org/2025/11/TPAC/)
 * [Registration](https://www.w3.org/register/tpac2025)
 * [Breakout sessions](https://www.w3.org/2025/11/TPAC/breakouts.html)
+
+## Other links
+
 * [Notes document](https://docs.google.com/document/d/1KVyD0f04EeuuEYS81ujRJSeCn4CmPtOR9-FMF2jXtNk/edit?tab=t.0)
 
 ---
