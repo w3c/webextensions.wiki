@@ -109,8 +109,8 @@ Review open GitHub issues and pull requests.
 
 
 
-#### 🧩 Session 2 – 09:30 to 10:30 <a id="th2"></a>
-_(TBD)_
+#### 🧩 Secure Overlay – 09:30 to 10:30 <a id="th2"></a>
+Discuss reliably drawing on top of a page ([issue 235](https://github.com/w3c/webextensions/issues/235)). Allows extension to draw over a page without interference by the page.
 
 #### ☕ Break – 10:30 to 11:00
 
