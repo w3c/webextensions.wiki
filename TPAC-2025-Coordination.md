@@ -51,7 +51,7 @@ Planning discussions are taking place in [issue 843](https://github.com/w3c/webe
 | 16:00 | 🪲 [Bug Triage](#m6) | ☕ Break | ☕ Break | – | ☕ Break |
 | 16:15 | 🪲 [Bug Triage](#m6) | ☕ Break | – | – | ☕ Break |
 | 16:30 | 🪲 [Bug Triage](#m6) | – | – | – | – |
-| 16:45 | 🪲 [Bug Triage](#m6) | – | – | – | – |
+| 16:45 | — | – | – | – | – |
 
 ---
 
