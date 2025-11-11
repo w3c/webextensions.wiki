@@ -17,41 +17,41 @@ Planning discussions are taking place in [issue 843](https://github.com/w3c/webe
 
 | Start | 📅 [Mon (Nov 10)](#monday) | 📅 Tues (Nov 11) | 📅 Wed (Nov 12) | 📅 [Thur (Nov 13)](#thursday) | 📅 Fri (Nov 14) |
 |:------|:----------------|:----------------|:----------------|:----------------|:----------------|
-| Room  | 🚪 R12 | – | – | 🚪 R12 | – |
-| 08:30 | – | – | – | – | – |
-| 08:45 | – | – | – | – | – |
-| 09:00 | – | – | – | 📦 [Secure Storage](#th1) | – |
-| 09:15 | – | – | – | 📦 [Secure Storage](#th1) | – |
-| 09:30 | – | – | ☕ Break | 🪟 [Secure Overlay](#th2) | – |
-| 09:45 | – | – | ☕ Break | 🪟 [Secure Overlay](#th2) | – |
-| 10:00 | – | – | – | 🪟 [Secure Overlay](#th2) | – |
-| 10:15 | – | – | – | 🪟 [Secure Overlay](#th2) | – |
-| 10:30 | ☕ Break | – | – | ☕ Break | ☕ Break |
-| 10:45 | ☕ Break | – | – | ☕ Break | ☕ Break |
-| 11:00 | 🇯🇵 [Welcome](#m1) | ☕ Break | – | 👆 [User Gestures](#th3) | – |
-| 11:15 | 🇯🇵 [Welcome](#m1) | ☕ Break | – | 👆 [User Gestures](#th3) | – |
-| 11:30 | 📜 [WG Charter](#m2) | – | – | 🐞 [Bug Triage](#th4) | – |
-| 11:45 | 📜 [WG Charter](#m2) | – | – | 🐞 [Bug Triage](#th4) | – |
-| 12:00 | 📜 [WG Charter](#m2) | – | – | 🐞 [Bug Triage](#th4) | – |
-| 12:15 | 📜 [WG Charter](#m2) | – | 🍱 Lunch | 🐞 [Bug Triage](#th4) | – |
-| 12:30 | 🍱 Lunch | – | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
-| 12:45 | 🍱 Lunch | – | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
+| Room  | 🚪 R12 | — | — | 🚪 R12 | — |
+| 08:30 | — | — | — | — | — |
+| 08:45 | — | — | — | — | — |
+| 09:00 | — | — | — | 📦 [Secure Storage](#th1) | — |
+| 09:15 | — | — | — | 📦 [Secure Storage](#th1) | — |
+| 09:30 | — | — | ☕ Break | 🪟 [Secure Overlay](#th2) | — |
+| 09:45 | — | — | ☕ Break | 🪟 [Secure Overlay](#th2) | — |
+| 10:00 | — | — | — | 🪟 [Secure Overlay](#th2) | — |
+| 10:15 | — | — | — | 🪟 [Secure Overlay](#th2) | — |
+| 10:30 | ☕ Break | — | — | ☕ Break | ☕ Break |
+| 10:45 | ☕ Break | — | — | ☕ Break | ☕ Break |
+| 11:00 | 🇯🇵 [Welcome](#m1) | ☕ Break | — | 👆 [User Gestures](#th3) | — |
+| 11:15 | 🇯🇵 [Welcome](#m1) | ☕ Break | — | 👆 [User Gestures](#th3) | — |
+| 11:30 | 📜 [WG Charter](#m2) | — | — | 🐞 [Bug Triage](#th4) | — |
+| 11:45 | 📜 [WG Charter](#m2) | — | — | 🐞 [Bug Triage](#th4) | — |
+| 12:00 | 📜 [WG Charter](#m2) | — | — | 🐞 [Bug Triage](#th4) | — |
+| 12:15 | 📜 [WG Charter](#m2) | — | 🍱 Lunch | 🐞 [Bug Triage](#th4) | — |
+| 12:30 | 🍱 Lunch | — | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
+| 12:45 | 🍱 Lunch | — | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
 | 13:00 | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
 | 13:15 | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch | 🍱 Lunch |
-| 13:30 | 🍱 Lunch | 🍱 Lunch | – | 🍱 Lunch | 🍱 Lunch |
-| 13:45 | 🧪 [WPT Status](#m3) | 🍱 Lunch | – | 🧩 [Session 5](#th5) | 🍱 Lunch |
-| 14:00 | 🧪 [WPT Status](#m3) | 🍱 Lunch | – | 🧩 [Session 5](#th5) | – |
-| 14:15 | 💬 [User Attention](#m4) | – | – | 🖼️ [Sidebar API](#th6) | – |
-| 14:30 | 💬 [User Attention](#m4) | – | – | 🖼️ [Sidebar API](#th6) | – |
-| 14:45 | 💬 [User Attention](#m4) | – | – | 🖼️ [Sidebar API](#th6) | – |
-| 15:00 | ☕ Break | – | – | ☕ Break | – |
-| 15:15 | ☕ Break | – | – | ☕ Break | – |
-| 15:30 | 🌐 [Extension Origin](#m5) | – | – | – | – |
-| 15:45 | 🌐 [Extension Origin](#m5) | – | ☕ Break | – | – |
-| 16:00 | 🪲 [Bug Triage](#m6) | ☕ Break | ☕ Break | – | ☕ Break |
-| 16:15 | 🪲 [Bug Triage](#m6) | ☕ Break | – | – | ☕ Break |
-| 16:30 | 🪲 [Bug Triage](#m6) | – | – | – | – |
-| 16:45 | — | – | – | – | – |
+| 13:30 | 🍱 Lunch | 🍱 Lunch | — | 🍱 Lunch | 🍱 Lunch |
+| 13:45 | 🧪 [WPT Status](#m3) | 🍱 Lunch | — | 🧩 [Session 5](#th5) | 🍱 Lunch |
+| 14:00 | 🧪 [WPT Status](#m3) | 🍱 Lunch | — | 🧩 [Session 5](#th5) | — |
+| 14:15 | 💬 [User Attention](#m4) | — | — | 🖼️ [Sidebar API](#th6) | — |
+| 14:30 | 💬 [User Attention](#m4) | — | — | 🖼️ [Sidebar API](#th6) | — |
+| 14:45 | 💬 [User Attention](#m4) | — | — | 🖼️ [Sidebar API](#th6) | — |
+| 15:00 | ☕ Break | — | — | ☕ Break | — |
+| 15:15 | ☕ Break | — | — | ☕ Break | — |
+| 15:30 | 🌐 [Extension Origin](#m5) | — | — | — | — |
+| 15:45 | 🌐 [Extension Origin](#m5) | — | ☕ Break | — | — |
+| 16:00 | 🪲 [Bug Triage](#m6) | ☕ Break | ☕ Break | — | ☕ Break |
+| 16:15 | 🪲 [Bug Triage](#m6) | ☕ Break | — | — | ☕ Break |
+| 16:30 | 🪲 [Bug Triage](#m6) | — | — | — | — |
+| 16:45 | — | — | — | — | — |
 
 ---
 
