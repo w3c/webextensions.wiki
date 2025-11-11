@@ -20,12 +20,12 @@ Planning discussions are taking place in [issue 843](https://github.com/w3c/webe
 | Room  | 🚪 R12 | – | – | 🚪 R12 | – |
 | 08:30 | – | – | – | – | – |
 | 08:45 | – | – | – | – | – |
-| 09:00 | – | – | – | 🧩 [Secure Storage](#th1) | – |
-| 09:15 | – | – | – | 🧩 [Secure Storage](#th1) | – |
-| 09:30 | – | – | ☕ Break | 🧩 [Secure Overlay](#th2) | – |
-| 09:45 | – | – | ☕ Break | 🧩 [Secure Overlay](#th2) | – |
-| 10:00 | – | – | – | 🧩 [Secure Overlay](#th2) | – |
-| 10:15 | – | – | – | 🧩 [Secure Overlay](#th2) | – |
+| 09:00 | – | – | – | 📦 [Secure Storage](#th1) | – |
+| 09:15 | – | – | – | 📦 [Secure Storage](#th1) | – |
+| 09:30 | – | – | ☕ Break | 🪟 [Secure Overlay](#th2) | – |
+| 09:45 | – | – | ☕ Break | 🪟 [Secure Overlay](#th2) | – |
+| 10:00 | – | – | – | 🪟 [Secure Overlay](#th2) | – |
+| 10:15 | – | – | – | 🪟 [Secure Overlay](#th2) | – |
 | 10:30 | ☕ Break | – | – | ☕ Break | ☕ Break |
 | 10:45 | ☕ Break | – | – | ☕ Break | ☕ Break |
 | 11:00 | 🇯🇵 [Welcome](#m1) | ☕ Break | – | 👆 [User Gestures](#th3) | – |
@@ -104,12 +104,9 @@ Review open GitHub issues and pull requests.
 ☕ **Breaks:** 10:30 – 11:00 and 15:00 – 15:30  
 🍱 **Lunch:** 12:30 – 13:45 (Portopia Hotel, South Wing, Ohwada 2/3 1F)
 
-#### 🧩 Secure Storage – 09:00 to 09:30 <a id="th1"></a>
+#### 📦 Secure Storage – 09:00 to 09:30 <a id="th1"></a>
 
-
-
-
-#### 🧩 Secure Overlay – 09:30 to 10:30 <a id="th2"></a>
+#### 🪟 Secure Overlay – 09:30 to 10:30 <a id="th2"></a>
 Discuss reliably drawing on top of a page ([issue 235](https://github.com/w3c/webextensions/issues/235)). Allows extension to draw over a page without interference/clickjacking by the page.
 
 #### ☕ Break – 10:30 to 11:00
