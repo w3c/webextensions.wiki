@@ -120,8 +120,8 @@ Continue reviewing open GitHub issues and pull requests.
 
 #### 🍱 Lunch – 12:30 to 13:45
 
-#### 🧩 Session 5 – 13:45 to 14:15 <a id="th5"></a>
-_(TBD)_
+#### 🐞 Bug Triage – 13:45 to 14:15 <a id="th4"></a>
+Continue reviewing open GitHub issues and pull requests.
 
 #### 🖼️ Sidebar API – 14:15 to 15:00 <a id="th6"></a>
 Discuss ongoing work toward a unified sidebar/sidePanel API for extensions, including lifecycle events, tab-specific behavior, and cross-browser consistency.  
