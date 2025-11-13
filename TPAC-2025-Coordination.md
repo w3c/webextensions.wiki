@@ -140,6 +140,7 @@ See [issues 128](https://github.com/w3c/webextensions/issues/128), [515](https:/
 | Devlin Cronin | Google | All week |
 | Rob Wu | Mozilla | All week |
 | Simeon Vincent | Mozilla | All week |
+| Mukul Purohit | Microsoft | Virtual |
 
 ---
 
