@@ -9,7 +9,7 @@ Planning discussions are taking place in [issue 843](https://github.com/w3c/webe
 
 ## Other links
 
-* [Notes document](https://docs.google.com/document/d/1KVyD0f04EeuuEYS81ujRJSeCn4CmPtOR9-FMF2jXtNk/edit?tab=t.0)
+* [Notes document](https://docs.google.com/document/d/1KVyD0f04EeuuEYS81ujRJSeCn4CmPtOR9-FMF2jXtNk/edit?tab=t.0) (published at https://github.com/w3c/webextensions/pull/923)
 
 ---
 
@@ -22,10 +22,10 @@ Planning discussions are taking place in [issue 843](https://github.com/w3c/webe
 | 08:45 | — | — | — | — | — |
 | 09:00 | — | — | — | 📦 [Secure Storage](#th1) | — |
 | 09:15 | — | — | — | 📦 [Secure Storage](#th1) | — |
-| 09:30 | — | — | ☕ Break | 🪟 [Secure Overlay](#th2) | — |
-| 09:45 | — | — | ☕ Break | 🪟 [Secure Overlay](#th2) | — |
-| 10:00 | — | — | — | 🪟 [Secure Overlay](#th2) | — |
-| 10:15 | — | — | — | 🪟 [Secure Overlay](#th2) | — |
+| 09:30 | — | — | ☕ Break | 🪟 [Click-jacking protections](#th2) | — |
+| 09:45 | — | — | ☕ Break | 🪟 [Click-jacking protections](#th2) | — |
+| 10:00 | — | — | — | 🪟 [Click-jacking protections](#th2) | — |
+| 10:15 | — | — | — | 🪟 [Click-jacking protections](#th2) | — |
 | 10:30 | ☕ Break | — | — | ☕ Break | ☕ Break |
 | 10:45 | ☕ Break | — | — | ☕ Break | ☕ Break |
 | 11:00 | 🇯🇵 [Welcome](#m1) | ☕ Break | — | 👆 [User Gestures](#th3) | — |
@@ -57,7 +57,7 @@ Planning discussions are taking place in [issue 843](https://github.com/w3c/webe
 
 ## Agenda
 
-Meeting minutes: _(TBD)_
+Meeting minutes: Published at https://github.com/w3c/webextensions/pull/923
 
 To suggest topics or discuss the draft agenda, please post in our Matrix channel:  
 [#wecg:mozilla.org](https://matrix.to/#/#wecg:mozilla.org)
@@ -106,7 +106,7 @@ Review open GitHub issues and pull requests.
 
 #### 📦 Secure Storage – 09:00 to 09:30 <a id="th1"></a>
 
-#### 🪟 Secure Overlay – 09:30 to 10:30 <a id="th2"></a>
+#### 🪟 Click-jacking protections – 09:30 to 10:30 <a id="th2"></a>
 Discuss reliably drawing on top of a page ([issue 235](https://github.com/w3c/webextensions/issues/235)). Allows extension to draw over a page without interference/clickjacking by the page.
 
 #### ☕ Break – 10:30 to 11:00
