@@ -58,14 +58,14 @@ To suggest topics or discuss the draft agenda, please post in our Matrix channel
 
 ---
 
-### Monday – mark>MMMM D YYYY</mark> <a id="monday"></a>
+### Monday – <mark>MMMM D YYYY</mark> <a id="monday"></a>
 
 📍 **Room:** <mark>TBD</mark>
 🕒 **Time:** <mark>TBD</mark>
 ☕ **Breaks:** <mark>TBD</mark>
 🍱 **Lunch:** <mark>TBD</mark>
 
-#### <mark>TOPID</mark> <a id="m1"></a>
+#### <mark>Topic</mark> <a id="m1"></a>
 <mark>Description</mark>
 
 ---
@@ -77,7 +77,7 @@ To suggest topics or discuss the draft agenda, please post in our Matrix channel
 ☕ **Breaks:** <mark>TBD</mark>
 🍱 **Lunch:** <mark>TBD</mark>
 
-#### <mark>TOPID</mark> <a id="tu1"></a>
+#### <mark>Topic</mark> <a id="tu1"></a>
 <mark>Description</mark>
 
 ---
@@ -89,8 +89,9 @@ To suggest topics or discuss the draft agenda, please post in our Matrix channel
 ☕ **Breaks:** <mark>TBD</mark>
 🍱 **Lunch:** <mark>TBD</mark>
 
-#### <mark>TOPID</mark> <a id="w1"></a>
+#### <mark>Topic</mark> <a id="w1"></a>
 <mark>Description</mark>
+
 ---
 
 ### Thursday – <mark>MMMM D YYYY</mark> <a id="thursday"></a>
@@ -100,8 +101,9 @@ To suggest topics or discuss the draft agenda, please post in our Matrix channel
 ☕ **Breaks:** <mark>TBD</mark>
 🍱 **Lunch:** <mark>TBD</mark>
 
-#### <mark>TOPID</mark> <a id="th1"></a>
+#### <mark>Topic</mark> <a id="th1"></a>
 <mark>Description</mark>
+
 ---
 
 ### Friday – <mark>MMMM D YYYY</mark> <a id="friday"></a>
@@ -111,7 +113,7 @@ To suggest topics or discuss the draft agenda, please post in our Matrix channel
 ☕ **Breaks:** <mark>TBD</mark>
 🍱 **Lunch:** <mark>TBD</mark>
 
-#### <mark>TOPID</mark> <a id="f1"></a>
+#### <mark>Topic</mark> <a id="f1"></a>
 <mark>Description</mark>
 
 ---
@@ -120,4 +122,4 @@ To suggest topics or discuss the draft agenda, please post in our Matrix channel
 
 | Name | Affiliation | Attendance |
 |:-----|:-------------|:------------|
-| <mark>NAME</mark> | <mark>Affiliation</mark> | <mark>Days/All week/Virtual</mark> |
+| <mark>Name</mark> | <mark>Affiliation</mark> | <mark>Days/All week/Virtual</mark> |
