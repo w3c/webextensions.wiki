@@ -1,17 +1,19 @@
 This page will be used to help coordinate the WebExtensions Community Group's (WECG) activities during the **2025 London Face to Fade** meeting. 
+
 Planning discussions are taking place in [<mark>issue ###</mark>](https://github.com/w3c/webextensions/issues/#).
 
 ## Links
 
+- [Sign up form](https://docs.google.com/forms/d/e/1FAIpQLSedMSYmPll5cLMewS-Fn-HI2yD27OxNVzdVClYWDGF5lYcMNQ/viewform)
 - [<mark>Minutes (TBD)</mark>](#)
 
 ---
 
 ## Schedule
 
-| Start | 📅 [Mon (MMM D)](#monday) | 📅 [Tues (MMM D)](#tuesday) | 📅 [Wed (MMM D)](#wednesday) | 📅 [Thur (MMM D)](#thursday) | 📅 [Fri (MMM D)](#friday) |
+| Start | 📅 [Mon (Apr 6)](#monday) | 📅 [Tues (Apr 7)](#tuesday) | 📅 [Wed (Apr 8)](#wednesday) | 📅 [Thur (Apr 9)](#thursday) | 📅 [Fri (Apr 10)](#friday) |
 |:------|:--|:--|:--|:--|:--|
-| Room  | — | — | — | — | — |
+| Room  | 🛬 Travel | — | — | — | 🛫 Travel |
 | 08:30 | — | — | — | — | — |
 | 08:45 | — | — | — | — | — |
 | 09:00 | — | — | — | — | — |
