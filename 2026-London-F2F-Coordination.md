@@ -68,9 +68,9 @@ Travel day.
 
 ### Tuesday – April 7, 2026 <a id="tuesday"></a>
 
-📍 **Room:** <mark>TBD</mark>
-🕒 **Time:** <mark>TBD</mark>
-☕ **Breaks:** <mark>TBD</mark>
+📍 **Room:** <mark>TBD</mark>  
+🕒 **Time:** <mark>TBD</mark>  
+☕ **Breaks:** <mark>TBD</mark>  
 🍱 **Lunch:** <mark>TBD</mark>
 
 #### <mark>TOPIC</mark> <a id="tu1"></a>
@@ -80,9 +80,9 @@ Travel day.
 
 ### Wednesday – April 8, 2026 <a id="wednesday"></a>
 
-📍 **Room:** <mark>TBD</mark>
-🕒 **Time:** <mark>TBD</mark>
-☕ **Breaks:** <mark>TBD</mark>
+📍 **Room:** <mark>TBD</mark>  
+🕒 **Time:** <mark>TBD</mark>  
+☕ **Breaks:** <mark>TBD</mark>  
 🍱 **Lunch:** <mark>TBD</mark>
 
 #### <mark>TOPIC</mark> <a id="w1"></a>
@@ -92,9 +92,9 @@ Travel day.
 
 ### Thursday – April 9, 2026 <a id="thursday"></a>
 
-📍 **Room:** <mark>TBD</mark>
-🕒 **Time:** <mark>TBD</mark>
-☕ **Breaks:** <mark>TBD</mark>
+📍 **Room:** <mark>TBD</mark>  
+🕒 **Time:** <mark>TBD</mark>  
+☕ **Breaks:** <mark>TBD</mark>  
 🍱 **Lunch:** <mark>TBD</mark>
 
 #### <mark>TOPIC</mark> <a id="th1"></a>
