@@ -60,9 +60,9 @@ To suggest topics or discuss the draft agenda, please post in our Matrix channel
 
 ### Monday – <mark>MMMM D YYYY</mark> <a id="monday"></a>
 
-📍 **Room:** <mark>TBD</mark>
-🕒 **Time:** <mark>TBD</mark>
-☕ **Breaks:** <mark>TBD</mark>
+📍 **Room:** <mark>TBD</mark>  
+🕒 **Time:** <mark>TBD</mark>  
+☕ **Breaks:** <mark>TBD</mark>  
 🍱 **Lunch:** <mark>TBD</mark>
 
 #### <mark>Topic</mark> <a id="m1"></a>
@@ -72,9 +72,9 @@ To suggest topics or discuss the draft agenda, please post in our Matrix channel
 
 ### Tuesday – <mark>MMMM D YYYY</mark> <a id="tuesday"></a>
 
-📍 **Room:** <mark>TBD</mark>
-🕒 **Time:** <mark>TBD</mark>
-☕ **Breaks:** <mark>TBD</mark>
+📍 **Room:** <mark>TBD</mark>  
+🕒 **Time:** <mark>TBD</mark>  
+☕ **Breaks:** <mark>TBD</mark>  
 🍱 **Lunch:** <mark>TBD</mark>
 
 #### <mark>Topic</mark> <a id="tu1"></a>
@@ -84,9 +84,9 @@ To suggest topics or discuss the draft agenda, please post in our Matrix channel
 
 ### Wednesday – <mark>MMMM D YYYY</mark> <a id="wednesday"></a>
 
-📍 **Room:** <mark>TBD</mark>
-🕒 **Time:** <mark>TBD</mark>
-☕ **Breaks:** <mark>TBD</mark>
+📍 **Room:** <mark>TBD</mark>  
+🕒 **Time:** <mark>TBD</mark>  
+☕ **Breaks:** <mark>TBD</mark>  
 🍱 **Lunch:** <mark>TBD</mark>
 
 #### <mark>Topic</mark> <a id="w1"></a>
@@ -96,9 +96,9 @@ To suggest topics or discuss the draft agenda, please post in our Matrix channel
 
 ### Thursday – <mark>MMMM D YYYY</mark> <a id="thursday"></a>
 
-📍 **Room:** <mark>TBD</mark>
-🕒 **Time:** <mark>TBD</mark>
-☕ **Breaks:** <mark>TBD</mark>
+📍 **Room:** <mark>TBD</mark>  
+🕒 **Time:** <mark>TBD</mark>  
+☕ **Breaks:** <mark>TBD</mark>  
 🍱 **Lunch:** <mark>TBD</mark>
 
 #### <mark>Topic</mark> <a id="th1"></a>
@@ -108,9 +108,9 @@ To suggest topics or discuss the draft agenda, please post in our Matrix channel
 
 ### Friday – <mark>MMMM D YYYY</mark> <a id="friday"></a>
 
-📍 **Room:** <mark>TBD</mark>
-🕒 **Time:** <mark>TBD</mark>
-☕ **Breaks:** <mark>TBD</mark>
+📍 **Room:** <mark>TBD</mark>  
+🕒 **Time:** <mark>TBD</mark>  
+☕ **Breaks:** <mark>TBD</mark>  
 🍱 **Lunch:** <mark>TBD</mark>
 
 #### <mark>Topic</mark> <a id="f1"></a>
