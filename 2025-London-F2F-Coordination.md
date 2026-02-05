@@ -73,7 +73,7 @@ Travel day.
 ☕ **Breaks:** <mark>TBD</mark>
 🍱 **Lunch:** <mark>TBD</mark>
 
-#### <mark>TOPID</mark> <a id="tu1"></a>
+#### <mark>TOPIC</mark> <a id="tu1"></a>
 <mark>Description</mark>
 
 ---
@@ -85,7 +85,7 @@ Travel day.
 ☕ **Breaks:** <mark>TBD</mark>
 🍱 **Lunch:** <mark>TBD</mark>
 
-#### <mark>TOPID</mark> <a id="w1"></a>
+#### <mark>TOPIC</mark> <a id="w1"></a>
 <mark>Description</mark>
 
 ---
@@ -97,7 +97,7 @@ Travel day.
 ☕ **Breaks:** <mark>TBD</mark>
 🍱 **Lunch:** <mark>TBD</mark>
 
-#### <mark>TOPID</mark> <a id="th1"></a>
+#### <mark>TOPIC</mark> <a id="th1"></a>
 <mark>Description</mark>
 
 ---
