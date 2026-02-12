@@ -2,6 +2,16 @@ This page will be used to help coordinate the WebExtensions Community Group's (W
 
 Planning discussions are taking place in [<mark>issue ###</mark>](https://github.com/w3c/webextensions/issues/#).
 
+## Locaiton
+
+```
+6 Pancras Sq
+London
+N1C 4AG
+```
+
+--
+
 ## Links
 
 - [Sign up form](https://docs.google.com/forms/d/e/1FAIpQLSedMSYmPll5cLMewS-Fn-HI2yD27OxNVzdVClYWDGF5lYcMNQ/viewform)
