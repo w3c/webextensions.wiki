@@ -1,6 +1,6 @@
 This page will be used to help coordinate the WebExtensions Community Group's (WECG) activities during the **2026 London Face to Fade** meeting. 
 
-Planning discussions are taking place in [<mark>issue ###</mark>](https://github.com/w3c/webextensions/issues/#).
+Planning discussions are taking place in [issue 951](https://github.com/w3c/webextensions/issues/951).
 
 ## Location
 
