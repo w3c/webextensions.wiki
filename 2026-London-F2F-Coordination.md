@@ -17,6 +17,7 @@ These are not endorsed by the group, but are close to the office or have worked 
 - [Standard London](https://www.standardhotels.com/london/properties/london) (5 min walk)
 - [Great Northern](https://gnhlondon.com/) (3 min walk)
 - [Premier Inn London St Pancras hotel](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-st-pancras.html) (10 min walk)
+- [Radisson Blu Hotel, London Euston Square](https://www.radissonhotels.com/en-us/hotels/radisson-blu-london-euston-square) (15 min using underground, 25 min walk)
 
 ---
 
