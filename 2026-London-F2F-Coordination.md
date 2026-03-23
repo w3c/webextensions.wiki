@@ -131,4 +131,6 @@ Travel day.
 
 | Name | Affiliation | Attendance |
 |:-----|:-------------|:------------|
+| <mark>Oliver Dunk</mark> | <mark>Google</mark> | <mark>All week</mark> |
+| <mark>Patrick Kettner</mark> | <mark>Google</mark> | <mark>All week</mark> |
 | <mark>NAME</mark> | <mark>Affiliation</mark> | <mark>Days/All week/Virtual</mark> |
