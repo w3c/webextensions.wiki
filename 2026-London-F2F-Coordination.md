@@ -1,4 +1,4 @@
-This page will be used to help coordinate the WebExtensions Community Group's (WECG) activities during the **2026 London Face to Fade** meeting. 
+This page will be used to help coordinate the WebExtensions Community Group's (WECG) activities during the **2026 London Face to Face** meeting. 
 
 Planning discussions are taking place in [issue 951](https://github.com/w3c/webextensions/issues/951).
 
@@ -32,11 +32,8 @@ These are not endorsed by the group, but are close to the office or have worked 
 
 | Start | 📅 [Mon (Apr 6)](#monday) | 📅 [Tues (Apr 7)](#tuesday) | 📅 [Wed (Apr 8)](#wednesday) | 📅 [Thur (Apr 9)](#thursday) | 📅 [Fri (Apr 10)](#friday) |
 |:------|:--|:--|:--|:--|:--|
-| Room  | 🛬 Travel | — | — | — | 🛫 Travel |
-| 08:30 | — | — | — | — | — |
-| 08:45 | — | — | — | — | — |
-| 09:00 | — | — | — | — | — |
-| 09:15 | — | — | — | — | — |
+| 09:00 | 🛬 Travel | 🚪 Doors Open | 🚪 Doors Open | 🚪 Doors Open | 🛬 Travel |
+| 09:15 | — | 💤 | 💤 | 💤 | — |
 | 09:30 | — | — | — | — | — |
 | 09:45 | — | — | — | — | — |
 | 10:00 | — | — | — | — | — |
@@ -67,6 +64,7 @@ These are not endorsed by the group, but are close to the office or have worked 
 | 16:15 | — | — | — | — | — |
 | 16:30 | — | — | — | — | — |
 | 16:45 | — | — | — | — | — |
+| 17:00 | - | 💤 End of Day | 💤 End of Day | 💤 End of Day | - |
 
 ---
 
@@ -87,10 +85,15 @@ Travel day.
 
 ### Tuesday – April 7, 2026 <a id="tuesday"></a>
 
-📍 **Room:** <mark>TBD</mark>  
-🕒 **Time:** <mark>TBD</mark>  
+📍 **Room:** Mange Tout, Rodney, Mange Tout - Level 2
+
+🕒 **Time:** 09:00 - 17:00 (sessions start at 09:30)
+
 ☕ **Breaks:** <mark>TBD</mark>  
-🍱 **Lunch:** <mark>TBD</mark>
+
+🍱 **Lunch:** 13:00
+
+_Self-serve pastries, orange juice, coffee and tea will be available from 9AM._
 
 #### <mark>TOPIC</mark> <a id="tu1"></a>
 <mark>Description</mark>
@@ -99,10 +102,15 @@ Travel day.
 
 ### Wednesday – April 8, 2026 <a id="wednesday"></a>
 
-📍 **Room:** <mark>TBD</mark>  
-🕒 **Time:** <mark>TBD</mark>  
-☕ **Breaks:** <mark>TBD</mark>  
-🍱 **Lunch:** <mark>TBD</mark>
+📍 **Room:** Mange Tout, Rodney, Mange Tout - Level 2
+
+🕒 **Time:** 09:00 - 17:00 (sessions start at 09:30)
+
+☕ **Breaks:** <mark>TBD</mark>
+
+🍱 **Lunch:** 13:00
+
+_Self-serve pastries, orange juice, coffee and tea will be available from 9AM._
 
 #### <mark>TOPIC</mark> <a id="w1"></a>
 <mark>Description</mark>
@@ -111,10 +119,15 @@ Travel day.
 
 ### Thursday – April 9, 2026 <a id="thursday"></a>
 
-📍 **Room:** <mark>TBD</mark>  
-🕒 **Time:** <mark>TBD</mark>  
-☕ **Breaks:** <mark>TBD</mark>  
-🍱 **Lunch:** <mark>TBD</mark>
+📍 **Room:** Mange Tout, Rodney, Mange Tout - Level 2
+
+🕒 **Time:** 09:00 - 17:00 (sessions start at 09:30)
+
+☕ **Breaks:** <mark>TBD</mark>
+
+🍱 **Lunch:** 13:00
+
+_Self-serve pastries, orange juice, coffee and tea will be available from 9AM._
 
 #### <mark>TOPIC</mark> <a id="th1"></a>
 <mark>Description</mark>
@@ -131,6 +144,6 @@ Travel day.
 
 | Name | Affiliation | Attendance |
 |:-----|:-------------|:------------|
-| <mark>Oliver Dunk</mark> | <mark>Google</mark> | <mark>All week</mark> |
-| <mark>Patrick Kettner</mark> | <mark>Google</mark> | <mark>All week</mark> |
+| Oliver Dunk | Google | All week |
+| Patrick Kettner | Google | All week |
 | <mark>NAME</mark> | <mark>Affiliation</mark> | <mark>Days/All week/Virtual</mark> |
