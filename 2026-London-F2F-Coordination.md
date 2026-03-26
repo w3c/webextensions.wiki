@@ -235,3 +235,4 @@ Travel day.
 - [ ] **Inconsistencies between browser** - @dotproto to review inconsistency issues & come up with a plan to schedule topics
 - [ ] **State of the Browsers** - @dotproto to reach out to browser reps and ask for ~10 min updates
 - [ ] **How to Write WPT Tests** - @dotproto to reach out @zombie and @kiararose
+- [ ] @dotproto to review W3C guidance for F2F meetings
