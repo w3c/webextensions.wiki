@@ -26,45 +26,56 @@ These are not endorsed by the group, but are close to the office or have worked 
 - [Sign up form](https://docs.google.com/forms/d/e/1FAIpQLSedMSYmPll5cLMewS-Fn-HI2yD27OxNVzdVClYWDGF5lYcMNQ/viewform) (closed)
 - [Public Meeting Notes (minutes)](https://docs.google.com/document/d/1LLa1rXT00ESnY26-XskmIAaBPxxAmsqLg_E6ynZec8Q/edit?usp=sharing)
 
+## Homework
+
+### Triage prep
+
+As in previous meetings, we're blocking out some time to do some backlog grooming at the F2F in London. To help prepare for this, please take a look at our [open issues](https://github.com/w3c/webextensions/issues) (especially ones you've created or care about) in order to help identify which issues we should discuss and to guide the conversation.
+
 ---
 
 ## Schedule
 
-| Start | 📅 [Mon (Apr 6)](#monday) | 📅 [Tues (Apr 7)](#tuesday)            | 📅 [Wed (Apr 8)](#wednesday)    | 📅 [Thur (Apr 9)](#thursday) | 📅 [Fri (Apr 10)](#friday)  |
-|:------|:--------------------------|:---------------------------------------|:--------------------------------|:-----------------------------|:----------------------------|
-| 09:00 | 🛫 Travel                 | 🚪 Doors Open                          | 🚪 Doors Open                   | 🚪 Doors Open                | 🛫 Travel                   |
-| 09:15 | ✈️                        | 💤                                     | 💤                              | 💤                           | ✈️                          |
-| 09:30 | ✈️                        | 🎬 [Kickoff](#tu1)                     | ☎️ [X-Context Messaging](#w1)   | 💄 [Thursday #1](#th1)       | ✈️                          |
-| 09:45 | ✈️                        | 🌐 [State of the Browsers](#tu2)       | ☎️ [X-Context Messaging](#w1)   | 💄 [Thursday #1](#th1)       | ✈️                          |
-| 10:00 | ✈️                        | 🌐 [State of the Browsers](#tu2)       | ☎️ [X-Context Messaging](#w1)   | 💄 [Thursday #1](#th1)       | ✈️                          |
-| 10:15 | ✈️                        | 🌐 [State of the Browsers](#tu2)       | ☎️ [X-Context Messaging](#w1)   | ♠️ [Thursday #2](#th2)       | ✈️                          |
-| 10:30 | ✈️                        | 🌐 [State of the Browsers](#tu2)       | ✋ [ML/AI #1](#w2)              | ♠️ [Thursday #2](#th2)       | ✈️                          |
-| 10:45 | ✈️                        | 🧶 [X-browser extension mapping](#tu3) | ✋ [ML/AI #1](#w2)              | ♠️ [Thursday #2](#th2)       | ✈️                          |
-| 11:00 | ✈️                        | 🧶 [X-browser extension mapping](#tu3) | ✋ [ML/AI #1](#w2)              | 🚾 Break                     | ✈️                          |
-| 11:15 | ✈️                        | 🧶 [X-browser extension mapping](#tu3) | ✋ [ML/AI #1](#w2)              | 🏥 [Triage #2](#th3)         | ✈️                          |
-| 11:30 | ✈️                        | 🚾 Break                               | 🚾 Break                        | 🏥 [Triage #2](#th3)         | ✈️                          |
-| 11:45 | ✈️                        | 🔒 [Secure Storage API](#tu4)          | 🤚 [ML/AI #2](#w3)              | 🏥 [Triage #2](#th3)         | ✈️                          |
-| 12:00 | ✈️                        | 🔒 [Secure Storage API](#tu4)          | 🤚 [ML/AI #2](#w3)              | 🏥 [Triage #2](#th3)         | ✈️                          |
-| 12:15 | ✈️                        | 🔒 [Secure Storage API](#tu4)          | 🤚 [ML/AI #2](#w3)              | 🏥 [Triage #2](#th3)         | ✈️                          |
-| 12:30 | ✈️                        | 🔒 [Secure Storage API](#tu4)          | 🤚 [ML/AI #2](#w3)              | 🏥 [Triage #2](#th3)         | ✈️                          |
-| 12:45 | ✈️                        | 🔭 [On Disabled Events](#tu5)          | 🍕 Lunch                        | 🍕 Lunch                     | ✈️                          |
-| 13:00 | ✈️                        | 🔭 [On Disabled Events](#tu5)          | 🍕 Lunch                        | 🍕 Lunch                     | ✈️                          |
-| 13:15 | ✈️                        | 🔭 [On Disabled Events](#tu5)          | 🍕 Lunch                        | 🍕 Lunch                     | ✈️                          |
-| 13:30 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                        | 🍕 Lunch                     | ✈️                          |
-| 13:45 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                        | 🍕 Lunch                     | ✈️                          |
-| 14:00 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                        | 🍕 Lunch                     | ✈️                          |
-| 14:15 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#w4)             | 🌀 [Thursday #4](#th4)       | ✈️                          |
-| 14:30 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#w4)             | 🌀 [Thursday #4](#th4)       | ✈️                          |
-| 14:45 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#w4)             | 🌀 [Thursday #4](#th4)       | ✈️                          |
-| 15:00 | ✈️                        | 🧪 [Web Platform Test](#tu6)           | ⛑️ [Triage #1](#w4)             | 📆 [WECG Meeting](#th5)      | ✈️                          |
-| 15:15 | ✈️                        | 🧪 [Web Platform Test](#tu6)           | ⛑️ [Triage #1](#w4)             | 📆 [WECG Meeting](#th5)      | ✈️                          |
-| 15:30 | ✈️                        | 🧪 [Web Platform Test](#tu6)           | 🚾 Break                        | 📆 [WECG Meeting](#th5)      | ✈️                          |
-| 15:45 | ✈️                        | 🧪 [Web Platform Test](#tu6)           | 👥 [Leads-only Discussion](#w5) | 📆 [WECG Meeting](#th5)      | ✈️                          |
-| 16:00 | ✈️                        | 🚔 [Click-jacking Protection](#tu7)    | 👥 [Leads-only Discussion](#w5) | 🚾 Break                     | ✈️                          |
-| 16:15 | ✈️                        | 🚔 [Click-jacking Protection](#tu7)    | 👥 [Leads-only Discussion](#w5) | 💧 [Thursday #6](#th6)       | ✈️                          |
-| 16:30 | ✈️                        | 🚔 [Click-jacking Protection](#tu7)    | 👥 [Leads-only Discussion](#w5) | 💧 [Thursday #6](#th6)       | ✈️                          |
-| 16:45 | ✈️                        | 🚔 [Click-jacking Protection](#tu7)    | 👥 [Leads-only Discussion](#w5) | 💧 [Thursday #6](#th6)       | ✈️                          |
-| 17:00 | 🛬 Travel                 | 💤 End of Day                          | 💤 End of Day                   | 💤 End of Day                | 🛬 Travel                   |
+> [!NOTE]
+> 2026-04-03T20:00:00Z (@dotproto): I'm actively working on and iterating on the schedule. If you have any specific concerns about timing or topics, please [contact me on Matrix](https://matrix.to/#/@dotproto:mozilla.org).
+
+| Start | 📅 [Mon (Apr 6)](#monday) | 📅 [Tues (Apr 7)](#tuesday)            | 📅 [Wed (Apr 8)](#wednesday)    | 📅 [Thur (Apr 9)](#thursday)         | 📅 [Fri (Apr 10)](#friday)  |
+|:------|:--------------------------|:---------------------------------------|:--------------------------------|:-------------------------------------|:----------------------------|
+| 09:00 | 🛫 Travel                 | 🚪 Doors Open                          | 🚪 Doors Open                   | 🚪 Doors Open                        | 🛫 Travel                   |
+| 09:15 | ✈️                        | 💤                                     | 💤                              | 💤                                   | ✈️                          |
+| 09:30 | ✈️                        | 🎬 [Kickoff](#tu1)                     | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
+| 09:45 | ✈️                        | ⏸️ [TBD](#tu0)                         | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
+| 10:00 | ✈️                        | ⏸️ [TBD](#tu0)                         | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
+| 10:15 | ✈️                        | ⏸️ [TBD](#tu0)                         | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
+| 10:30 | ✈️                        | ⏸️ [TBD](#tu0)                         | ✋ [ML/AI #1](#ai1)             | ♠️ [Thursday #2](#th2)               | ✈️                          |
+| 10:45 | ✈️                        | 🧶 [X-browser extension mapping](#xbm) | ✋ [ML/AI #1](#ai1)             | ♠️ [Thursday #2](#th2)               | ✈️                          |
+| 11:00 | ✈️                        | 🧶 [X-browser extension mapping](#xbm) | ✋ [ML/AI #1](#ai1)             | 🚾 Break                             | ✈️                          |
+| 11:15 | ✈️                        | 🧶 [X-browser extension mapping](#xbm) | ✋ [ML/AI #1](#ai1)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 11:30 | ✈️                        | 🚾 Break                               | 🚾 Break                        | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 11:45 | ✈️                        | 🔒 [Secure Storage API](#tu4)          | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 12:00 | ✈️                        | 🔒 [Secure Storage API](#tu4)          | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 12:15 | ✈️                        | 🔒 [Secure Storage API](#tu4)          | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 12:30 | ✈️                        | 🔒 [Secure Storage API](#tu4)          | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 12:45 | ✈️                        | 🔭 [On Disabled Events](#tu5)          | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
+| 13:00 | ✈️                        | 🔭 [On Disabled Events](#tu5)          | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
+| 13:15 | ✈️                        | 🔭 [On Disabled Events](#tu5)          | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
+| 13:30 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
+| 13:45 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
+| 14:00 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
+| 14:15 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#w4)             | 🌀 [Thursday #4](#th4)               | ✈️                          |
+| 14:30 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#w4)             | 🌀 [Thursday #4](#th4)               | ✈️                          |
+| 14:45 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#w4)             | 🌀 [Thursday #4](#th4)               | ✈️                          |
+| 15:00 | ✈️                        | 🧪 [Web Platform Test](#tu6)           | ⛑️ [Triage #1](#w4)             | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 15:15 | ✈️                        | 🧪 [Web Platform Test](#tu6)           | ⛑️ [Triage #1](#w4)             | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 15:30 | ✈️                        | 🧪 [Web Platform Test](#tu6)           | 🚾 Break                        | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 15:45 | ✈️                        | 🧪 [Web Platform Test](#tu6)           | 👥 [Leads meeting](#leads)      | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 16:00 | ✈️                        | ⏸️ [TBD](#tu0)                         | 👥 [Leads meeting](#leads)      | 🚾 Break                             | ✈️                          |
+| 16:15 | ✈️                        | ⏸️ [TBD](#tu0)                         | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
+| 16:30 | ✈️                        | ⏸️ [TBD](#tu0)                         | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
+| 16:45 | ✈️                        | ⏸️ [TBD](#tu0)                         | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
+| 17:00 | 🛬 Travel                 | 💤 End of Day                          | 💤 End of Day                   | 💤 End of Day                        | 🛬 Travel                   |
+
+Each day will be a mix of scheduled topics and unconference-style sessions identified on the same day. We will also update the schedule here to reflect updates to the agenda as they happen. The intent of this structure is to provide enough structure for participants to plan their participation while enabling the group to pursue discussions that wouldn't otherwise be possible.
 
 ---
 
@@ -107,11 +118,11 @@ Travel day.
 
 <mark>Description</mark>
 
-#### 🌐 State of the Browsers (60 min) <a id="tu2"></a>
+#### 🌐 State of the Browsers (60 min) <a id="sotb"></a>
 
 <mark>Description</mark>
 
-#### 🧶 Cross-browser extension mapping (45 min) <a id="tu3"></a>
+#### 🧶 Cross-browser extension mapping (45 min) <a id="xbm"></a>
 
 <mark>Description</mark>
 
@@ -156,17 +167,23 @@ Travel day.
 </tbody>
 </table>
 
-#### ☎️ X-Context Messaging (60 min) <a id="w1"></a>
+#### ☎️ X-Context Messaging (60 min) <a id="xcm"></a>
 
 <mark>Description</mark>
 
-#### ✋ ML/AI #1 (60 min) <a id="w2"></a>
+#### ✋ ML/AI #1 (60 min) <a id="ai1"></a>
 
 <mark>Description</mark>
 
-<https://github.com/webmachinelearning/webmcp/issues/74>
+Topics:
+- Exposing a website's WebMCP capabilities to extensions (https://github.com/webmachinelearning/webmcp/issues/74)
+  - Possible via content scripts and manual routing.
+- Allowing extensions to register MCP capabilities with the browser
+  - Not clear what if any support currently exists here.
+- Exposing extension MCP capabilities to websites
+  - Similar concept being discussed for iframes in https://github.com/webmachinelearning/webmcp/issues/57
 
-#### 🤚 ML/AI #2 (60 min) <a id="w3"></a>
+#### 🤚 ML/AI #2 (60 min) <a id="ai2"></a>
 
 <mark>Description</mark>
 
@@ -174,7 +191,7 @@ Travel day.
 
 <mark>Description</mark>
 
-#### 👥 Leads-only Discussion (75 min) <a id="w5"></a>
+#### 👥 Leads-only Discussion (75 min) <a id="leads"></a>
 
 <mark>Description</mark>
 
