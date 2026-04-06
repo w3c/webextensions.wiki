@@ -260,6 +260,7 @@ Travel day.
 | Patrick Kettner   | Google                   | All week                           |
 | Devlin Cronin     | Google                   | All week                           |
 | Simeon Vincent    | Unaffiliated             | All week                           |
+| Mukul Purohit     | Microsoft                | All week                           |
 | <mark>NAME</mark> | <mark>Affiliation</mark> | <mark>Days/All week/Virtual</mark> |
 
 ## [META] Notes & TODOs
