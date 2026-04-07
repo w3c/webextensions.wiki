@@ -142,6 +142,8 @@ Review previous discussions and align on rough plan for steps.
 
 Review previous discussions and align on rough plan for steps.
 
+Related reading: https://github.com/w3c/webextensions/issues/235
+
 #### ⛑️ Triage #0 (90 min) <a id="triage0"></a>
 
 https://github.com/w3c/webextensions/issues
