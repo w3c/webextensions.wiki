@@ -48,9 +48,9 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 10:00 | ✈️                        | ⏸️ [Tuesday #2](#tu2)                  | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
 | 10:15 | ✈️                        | ⏸️ [Tuesday #2](#tu2)                  | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
 | 10:30 | ✈️                        | ⏸️ [Tuesday #2](#tu2)                  | ✋ [ML/AI #1](#ai1)             | ♠️ [Thursday #2](#th2)               | ✈️                          |
-| 10:45 | ✈️                        | 🧶 [X-browser extension mapping](#xbm) | ✋ [ML/AI #1](#ai1)             | ♠️ [Thursday #2](#th2)               | ✈️                          |
-| 11:00 | ✈️                        | 🧶 [X-browser extension mapping](#xbm) | ✋ [ML/AI #1](#ai1)             | 🚾 Break                             | ✈️                          |
-| 11:15 | ✈️                        | 🧶 [X-browser extension mapping](#xbm) | ✋ [ML/AI #1](#ai1)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 10:45 | ✈️                        |                                        | ✋ [ML/AI #1](#ai1)             | ♠️ [Thursday #2](#th2)               | ✈️                          |
+| 11:00 | ✈️                        |                                        | ✋ [ML/AI #1](#ai1)             | 🚾 Break                             | ✈️                          |
+| 11:15 | ✈️                        |                                        | ✋ [ML/AI #1](#ai1)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
 | 11:30 | ✈️                        | 🚾 Break                               | 🚾 Break                        | 🏥 [Triage #2](#th3)                 | ✈️                          |
 | 11:45 | ✈️                        | 🔒 [Secure Storage API](#tu4)          | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
 | 12:00 | ✈️                        | 🔒 [Secure Storage API](#tu4)          | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
@@ -116,15 +116,7 @@ Travel day.
 
 #### 🎬 Kickoff <a id="tu1"></a>
 
-<mark>Description</mark>
-
-#### 🌐 State of the Browsers (60 min) <a id="sotb"></a>
-
-<mark>Description</mark>
-
-#### 🧶 Cross-browser extension mapping (45 min) <a id="xbm"></a>
-
-<mark>Description</mark>
+Welcome! Simeon will ramble a bit about the structure of the meeting.
 
 #### 🔒 Secure Storage API (60 min) <a id="tu4"></a>
 
@@ -193,6 +185,11 @@ Topics:
 
 <mark>Description</mark>
 
+
+#### 🧶 Cross-browser extension mapping (45 min) <a id="xbm"></a>
+
+<mark>Description</mark>
+
 #### 👥 Leads-only Discussion (75 min) <a id="leads"></a>
 
 <mark>Description</mark>
@@ -221,6 +218,10 @@ Topics:
   </tr>
 </tbody>
 </table>
+
+#### 🌐 State of the Browsers (60 min) <a id="sotb"></a>
+
+<mark>Description</mark>
 
 #### 💄 Thursday #1 (45 min) <a id="th1"></a>
 
