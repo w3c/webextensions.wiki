@@ -128,8 +128,6 @@ Travel day.
 
 #### 🔒 Secure Storage API (60 min) <a id="tu4"></a>
 
-<mark>Description</mark>
-
 [Secure Cache Proposal](https://github.com/simpleplaces/webextensions/blob/secure-key-cache-revamp/proposals/secure-cache.md)
 
 #### 🔭 onDisabled Events (45 min) <a id="tu5"></a>
