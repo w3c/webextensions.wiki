@@ -52,28 +52,34 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 11:00 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | ✋ [ML/AI #1](#ai1)             | 🚾 Break                             | ✈️                          |
 | 11:15 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | ✋ [ML/AI #1](#ai1)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
 | 11:30 | ✈️                        | 🚾 Break                               | 🚾 Break                        | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 11:45 | ✈️                        | ⏸️ [Tuesday #4](#tu4)                  | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 12:00 | ✈️                        | ⏸️ [Tuesday #4](#tu4)                  | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 12:15 | ✈️                        | ⏸️ [Tuesday #4](#tu4)                  | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 12:30 | ✈️                        | ⏸️ [Tuesday #4](#tu4)                  | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 12:45 | ✈️                        | ⏸️ [Tuesday #5](#tu5)                  | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
-| 13:00 | ✈️                        | ⏸️ [Tuesday #5](#tu5)                  | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
-| 13:15 | ✈️                        | ⏸️ [Tuesday #5](#tu5)                  | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
+| 11:45 | ✈️                        | ⏸️ [Data persistence](#data)           | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 12:00 | ✈️                        | ⏸️ [Data persistence](#data)           | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 12:15 | ✈️                        | ⏸️ [Data persistence](#data)           | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 12:30 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 12:45 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
+| 13:00 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
+| 13:15 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
 | 13:30 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
 | 13:45 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
 | 14:00 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
 | 14:15 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#w4)             | 🌀 [Thursday #4](#th4)               | ✈️                          |
 | 14:30 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#w4)             | 🌀 [Thursday #4](#th4)               | ✈️                          |
 | 14:45 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#w4)             | 🌀 [Thursday #4](#th4)               | ✈️                          |
-| 15:00 | ✈️                        | 🧪 [Web Platform Test](#tu6)           | ⛑️ [Triage #1](#w4)             | 📆 [WECG Meeting](#th5)              | ✈️                          |
-| 15:15 | ✈️                        | 🧪 [Web Platform Test](#tu6)           | ⛑️ [Triage #1](#w4)             | 📆 [WECG Meeting](#th5)              | ✈️                          |
-| 15:30 | ✈️                        | 🧪 [Web Platform Test](#tu6)           | 🚾 Break                        | 📆 [WECG Meeting](#th5)              | ✈️                          |
-| 15:45 | ✈️                        | 🧪 [Web Platform Test](#tu6)           | 👥 [Leads meeting](#leads)      | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 15:00 | ✈️                        | ⏸️ [Tuesday #5](#tu6)                  | ⛑️ [Triage #1](#w4)             | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 15:15 | ✈️                        | ⏸️ [Tuesday #5](#tu6)                  | ⛑️ [Triage #1](#w4)             | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 15:30 | ✈️                        | ⏸️ [Tuesday #5](#tu6)                  | 🚾 Break                        | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 15:45 | ✈️                        | ⏸️ [Tuesday #5](#tu6)                  | 👥 [Leads meeting](#leads)      | 📆 [WECG Meeting](#th5)              | ✈️                          |
 | 16:00 | ✈️                        | ⏸️ [Tuesday #7](#tu7)                  | 👥 [Leads meeting](#leads)      | 🚾 Break                             | ✈️                          |
 | 16:15 | ✈️                        | ⏸️ [Tuesday #7](#tu7)                  | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
 | 16:30 | ✈️                        | ⏸️ [Tuesday #7](#tu7)                  | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
 | 16:45 | ✈️                        | ⏸️ [Tuesday #7](#tu7)                  | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
 | 17:00 | 🛬 Travel                 | 💤 End of Day                          | 💤 End of Day                   | 💤 End of Day                        | 🛬 Travel                   |
+
+Potentially more triage
+
+
+⏸️ [Tuesday #5](#tu5)
+
 
 Each day will be a mix of scheduled topics and unconference-style sessions identified on the same day. We will also update the schedule here to reflect updates to the agenda as they happen. The intent of this structure is to provide enough structure for participants to plan their participation while enabling the group to pursue discussions that wouldn't otherwise be possible.
 
@@ -128,9 +134,13 @@ Welcome! Simeon will ramble a bit about the structure of the meeting.
 * [Issue 353](https://github.com/w3c/webextensions/issues/353): Support onEnabled event when the extension from disabled state to enabled state
 * [Issue 836](https://github.com/w3c/webextensions/issues/836): Allow extensions to track their own disable/uninstall events #836
 
-#### 🧪 Web Platform Test (60 min) <a id="tu6"></a>
+#### Data persistence (60 min) <a id="data"></a>
 
-Kiara will show a
+This topic was suggested during the morning session. Oliver Dunk would like to discuss general rules for when browsers persist data related to an extension and when that data is removed.
+
+#### 🧪 Web Platform Test (60 min) <a id="wpt"></a>
+
+Kiara will give a walk through of how to write new web platform test. We will also discuss next steps for building out our test suite.
 
 #### 🚔 Click-jacking Protection (60 min) <a id="tu7"></a>
 
