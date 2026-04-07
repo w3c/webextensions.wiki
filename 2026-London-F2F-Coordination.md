@@ -65,23 +65,15 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 14:15 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#w4)             | 🌀 [Thursday #4](#th4)               | ✈️                          |
 | 14:30 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#w4)             | 🌀 [Thursday #4](#th4)               | ✈️                          |
 | 14:45 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#w4)             | 🌀 [Thursday #4](#th4)               | ✈️                          |
-| 15:00 | ✈️                        | ⏸️ [Tuesday #5](#tu6)                  | ⛑️ [Triage #1](#w4)             | 📆 [WECG Meeting](#th5)              | ✈️                          |
-| 15:15 | ✈️                        | ⏸️ [Tuesday #5](#tu6)                  | ⛑️ [Triage #1](#w4)             | 📆 [WECG Meeting](#th5)              | ✈️                          |
-| 15:30 | ✈️                        | ⏸️ [Tuesday #5](#tu6)                  | 🚾 Break                        | 📆 [WECG Meeting](#th5)              | ✈️                          |
-| 15:45 | ✈️                        | ⏸️ [Tuesday #5](#tu6)                  | 👥 [Leads meeting](#leads)      | 📆 [WECG Meeting](#th5)              | ✈️                          |
-| 16:00 | ✈️                        | ⏸️ [Tuesday #7](#tu7)                  | 👥 [Leads meeting](#leads)      | 🚾 Break                             | ✈️                          |
-| 16:15 | ✈️                        | ⏸️ [Tuesday #7](#tu7)                  | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
-| 16:30 | ✈️                        | ⏸️ [Tuesday #7](#tu7)                  | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
-| 16:45 | ✈️                        | ⏸️ [Tuesday #7](#tu7)                  | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
+| 15:00 | ✈️                        | 🔩 [Sidebar](#sidebar)                 | ⛑️ [Triage #1](#w4)             | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 15:15 | ✈️                        | 🚔 [Click-jacking Protection](#cj)     | ⛑️ [Triage #1](#w4)             | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 15:30 | ✈️                        | 🚑 [Triage #0](#triage0)               | 🚾 Break                        | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 15:45 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Leads meeting](#leads)      | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 16:00 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Leads meeting](#leads)      | 🚾 Break                             | ✈️                          |
+| 16:15 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
+| 16:30 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
+| 16:45 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
 | 17:00 | 🛬 Travel                 | 💤 End of Day                          | 💤 End of Day                   | 💤 End of Day                        | 🛬 Travel                   |
-
-Potentially more triage
-
-
-⏸️ [Tuesday #5](#tu5)
-
-
-Each day will be a mix of scheduled topics and unconference-style sessions identified on the same day. We will also update the schedule here to reflect updates to the agenda as they happen. The intent of this structure is to provide enough structure for participants to plan their participation while enabling the group to pursue discussions that wouldn't otherwise be possible.
 
 ---
 
@@ -142,9 +134,17 @@ This topic was suggested during the morning session. Oliver Dunk would like to d
 
 Kiara will give a walk through of how to write new web platform test. We will also discuss next steps for building out our test suite.
 
-#### 🚔 Click-jacking Protection (60 min) <a id="tu7"></a>
+#### 🔩 Sidebar (15 min) <a id="sidebar"></a>
 
-<mark>Description</mark>
+Review previous discussions and align on rough plan for steps.
+
+#### 🚔 Click-jacking Protection (15 min) <a id="cj"></a>
+
+Review previous discussions and align on rough plan for steps.
+
+#### ⛑️ Triage #0 (90 min) <a id="triage0"></a>
+
+https://github.com/w3c/webextensions/issues
 
 ---
 
@@ -173,7 +173,10 @@ Kiara will give a walk through of how to write new web platform test. We will al
 
 #### ☎️ X-Context Messaging (60 min) <a id="xcm"></a>
 
-<mark>Description</mark>
+- Cross-world messaging -
+- Cross-extension messaging
+- Messaging a web page without injecting content scripts
+-
 
 #### ✋ ML/AI #1 (60 min) <a id="ai1"></a>
 
