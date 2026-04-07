@@ -19,6 +19,21 @@ These are not endorsed by the group, but are close to the office or have worked 
 - [Premier Inn London St Pancras hotel](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-st-pancras.html) (10 min walk)
 - [Radisson Blu Hotel, London Euston Square](https://www.radissonhotels.com/en-us/hotels/radisson-blu-london-euston-square) (15 min using underground, 25 min walk)
 
+### Meeting places / food
+
+Suggestions for places to eat food or hang out.
+
+#### Places to hang out:
+
+- Lighterman: https://maps.app.goo.gl/r49aAQkz5GLnLbeR7
+- RAILS: https://maps.app.goo.gl/pLPGCBH6ma2uzqie8
+
+#### Places to eat:
+
+- Dishoom: https://maps.app.goo.gl/ksNnG85TkQAamqAE6
+- Caravan: https://maps.app.goo.gl/Fu497kv27c74RqTX9
+- Mildreds (Vegan): https://maps.app.goo.gl/y29JhUZ66CRcFatP8
+
 ---
 
 ## Links
