@@ -44,10 +44,10 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 09:00 | 🛫 Travel                 | 🚪 Doors Open                          | 🚪 Doors Open                   | 🚪 Doors Open                        | 🛫 Travel                   |
 | 09:15 | ✈️                        | 💤                                     | 💤                              | 💤                                   | ✈️                          |
 | 09:30 | ✈️                        | 🎬 [Kickoff](#tu1)                     | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
-| 09:45 | ✈️                        | ⏸️ [TBD](#tu0)                         | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
-| 10:00 | ✈️                        | ⏸️ [TBD](#tu0)                         | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
-| 10:15 | ✈️                        | ⏸️ [TBD](#tu0)                         | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
-| 10:30 | ✈️                        | ⏸️ [TBD](#tu0)                         | ✋ [ML/AI #1](#ai1)             | ♠️ [Thursday #2](#th2)               | ✈️                          |
+| 09:45 | ✈️                        | ⏸️ [Tuesday #2](#tu2)                  | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
+| 10:00 | ✈️                        | ⏸️ [Tuesday #2](#tu2)                  | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
+| 10:15 | ✈️                        | ⏸️ [Tuesday #2](#tu2)                  | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
+| 10:30 | ✈️                        | ⏸️ [Tuesday #2](#tu2)                  | ✋ [ML/AI #1](#ai1)             | ♠️ [Thursday #2](#th2)               | ✈️                          |
 | 10:45 | ✈️                        | 🧶 [X-browser extension mapping](#xbm) | ✋ [ML/AI #1](#ai1)             | ♠️ [Thursday #2](#th2)               | ✈️                          |
 | 11:00 | ✈️                        | 🧶 [X-browser extension mapping](#xbm) | ✋ [ML/AI #1](#ai1)             | 🚾 Break                             | ✈️                          |
 | 11:15 | ✈️                        | 🧶 [X-browser extension mapping](#xbm) | ✋ [ML/AI #1](#ai1)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
@@ -69,10 +69,10 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 15:15 | ✈️                        | 🧪 [Web Platform Test](#tu6)           | ⛑️ [Triage #1](#w4)             | 📆 [WECG Meeting](#th5)              | ✈️                          |
 | 15:30 | ✈️                        | 🧪 [Web Platform Test](#tu6)           | 🚾 Break                        | 📆 [WECG Meeting](#th5)              | ✈️                          |
 | 15:45 | ✈️                        | 🧪 [Web Platform Test](#tu6)           | 👥 [Leads meeting](#leads)      | 📆 [WECG Meeting](#th5)              | ✈️                          |
-| 16:00 | ✈️                        | ⏸️ [TBD](#tu0)                         | 👥 [Leads meeting](#leads)      | 🚾 Break                             | ✈️                          |
-| 16:15 | ✈️                        | ⏸️ [TBD](#tu0)                         | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
-| 16:30 | ✈️                        | ⏸️ [TBD](#tu0)                         | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
-| 16:45 | ✈️                        | ⏸️ [TBD](#tu0)                         | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
+| 16:00 | ✈️                        | ⏸️ [Tuesday #7](#tu7)                  | 👥 [Leads meeting](#leads)      | 🚾 Break                             | ✈️                          |
+| 16:15 | ✈️                        | ⏸️ [Tuesday #7](#tu7)                  | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
+| 16:30 | ✈️                        | ⏸️ [Tuesday #7](#tu7)                  | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
+| 16:45 | ✈️                        | ⏸️ [Tuesday #7](#tu7)                  | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
 | 17:00 | 🛬 Travel                 | 💤 End of Day                          | 💤 End of Day                   | 💤 End of Day                        | 🛬 Travel                   |
 
 Each day will be a mix of scheduled topics and unconference-style sessions identified on the same day. We will also update the schedule here to reflect updates to the agenda as they happen. The intent of this structure is to provide enough structure for participants to plan their participation while enabling the group to pursue discussions that wouldn't otherwise be possible.
