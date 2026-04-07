@@ -56,9 +56,9 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 12:00 | ✈️                        | 🔒 [Secure Storage API](#tu4)          | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
 | 12:15 | ✈️                        | 🔒 [Secure Storage API](#tu4)          | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
 | 12:30 | ✈️                        | 🔒 [Secure Storage API](#tu4)          | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 12:45 | ✈️                        | 🔭 [On Disabled Events](#tu5)          | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
-| 13:00 | ✈️                        | 🔭 [On Disabled Events](#tu5)          | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
-| 13:15 | ✈️                        | 🔭 [On Disabled Events](#tu5)          | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
+| 12:45 | ✈️                        | 🔭 [onDisabled Events](#tu5)           | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
+| 13:00 | ✈️                        | 🔭 [onDisabled Events](#tu5)           | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
+| 13:15 | ✈️                        | 🔭 [onDisabled Events](#tu5)           | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
 | 13:30 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
 | 13:45 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
 | 14:00 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
@@ -130,13 +130,15 @@ Travel day.
 
 <mark>Description</mark>
 
-#### 🔭 On Disabled Events (45 min) <a id="tu5"></a>
+#### 🔭 onDisabled Events (45 min) <a id="tu5"></a>
 
-<mark>Description</mark>
+* [Issue 138](https://github.com/w3c/webextensions/issues/138): Proposal: let content scripts listen for event to detect when the extension is unloaded (for various reasons)
+* [Issue 353](https://github.com/w3c/webextensions/issues/353): Support onEnabled event when the extension from disabled state to enabled state
+* [Issue 836](https://github.com/w3c/webextensions/issues/836): Allow extensions to track their own disable/uninstall events #836
 
 #### 🧪 Web Platform Test (60 min) <a id="tu6"></a>
 
-<mark>Description</mark>
+Kiara will show a
 
 #### 🚔 Click-jacking Protection (60 min) <a id="tu7"></a>
 
