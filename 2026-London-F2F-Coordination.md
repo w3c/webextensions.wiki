@@ -130,6 +130,8 @@ Travel day.
 
 <mark>Description</mark>
 
+[Secure Cache Proposal](https://github.com/simpleplaces/webextensions/blob/secure-key-cache-revamp/proposals/secure-cache.md)
+
 #### 🔭 onDisabled Events (45 min) <a id="tu5"></a>
 
 * [Issue 138](https://github.com/w3c/webextensions/issues/138): Proposal: let content scripts listen for event to detect when the extension is unloaded (for various reasons)
