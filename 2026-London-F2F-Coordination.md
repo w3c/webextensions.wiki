@@ -67,13 +67,17 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 14:45 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#w4)             | 🌀 [Thursday #4](#th4)               | ✈️                          |
 | 15:00 | ✈️                        | 🔩 [Sidebar](#sidebar)                 | ⛑️ [Triage #1](#w4)             | 📆 [WECG Meeting](#th5)              | ✈️                          |
 | 15:15 | ✈️                        | 🚔 [Click-jacking Protection](#cj)     | ⛑️ [Triage #1](#w4)             | 📆 [WECG Meeting](#th5)              | ✈️                          |
-| 15:30 | ✈️                        | 🚑 [Triage #0](#triage0)               | 🚾 Break                        | 📆 [WECG Meeting](#th5)              | ✈️                          |
-| 15:45 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Leads meeting](#leads)      | 📆 [WECG Meeting](#th5)              | ✈️                          |
-| 16:00 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Leads meeting](#leads)      | 🚾 Break                             | ✈️                          |
+| 15:30 | ✈️                        | 🚔 [Click-jacking Protection](#cj)     | 🚾 Break                        | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 15:45 | ✈️                        | 🚔 [Click-jacking Protection](#cj)     | 👥 [Leads meeting](#leads)      | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 16:00 | ✈️                        | 🚾 Break                               | 👥 [Leads meeting](#leads)      | 🚾 Break                             | ✈️                          |
 | 16:15 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
 | 16:30 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
 | 16:45 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
 | 17:00 | 🛬 Travel                 | 💤 End of Day                          | 💤 End of Day                   | 💤 End of Day                        | 🛬 Travel                   |
+
+TOPICS TO INTEGRATE
+
+- X-frame options
 
 ---
 
