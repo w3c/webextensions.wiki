@@ -298,4 +298,5 @@ Travel day.
 | Devlin Cronin     | Google                   | All week                           |
 | Simeon Vincent    | Unaffiliated             | All week                           |
 | Mukul Purohit     | Microsoft                | All week                           |
+| Kiara Rose        | Apple                    | All week                           |
 | <mark>NAME</mark> | <mark>Affiliation</mark> | <mark>Days/All week/Virtual</mark> |
