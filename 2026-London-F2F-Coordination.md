@@ -77,7 +77,7 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 13:30 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                          | 🍕 Lunch                             | ✈️                          |
 | 13:45 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                          | 🍕 Lunch                             | ✈️                          |
 | 14:00 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                          | 🍕 Lunch                             | ✈️                          |
-| 14:15 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#triage1)          | 🌀 [Thursday #4](#th4)               | ✈️                          |
+| 14:15 | ✈️                        | 🍕 Lunch                               | 📦 [Site storage](#site-store)    | 🌀 [Thursday #4](#th4)               | ✈️                          |
 | 14:30 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#triage1)          | 🌀 [Thursday #4](#th4)               | ✈️                          |
 | 14:45 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#triage1)          | 🌀 [Thursday #4](#th4)               | ✈️                          |
 | 15:00 | ✈️                        | 🔩 [Sidebar](#sidebar)                 | ⛑️ [Triage #1](#triage1)          | 📆 [WECG Meeting](#th5)              | ✈️                          |
@@ -225,6 +225,10 @@ Topics:
 - X-frame options
 - CSP relaxation for extension resources
 
+#### 📦 Site storage <a id="site-store"></a>
+
+@zombie to share a rough idea on how to approach site-specific per-domain storage.
+
 #### ⛑️ Triage #1 (90 min) <a id="triage1"></a>
 
 <mark>Description</mark>
@@ -233,9 +237,6 @@ Topics:
 
 <mark>Description</mark>
 
-#### 👥 Leads-only Discussion (75 min) <a id="leads"></a>
-
-<mark>Description</mark>
 
 ---
 
