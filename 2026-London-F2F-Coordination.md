@@ -89,6 +89,8 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 16:30 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Follow-ups](#follow)          | 💧 [Thursday #6](#th6)               | ✈️                          |
 | 16:45 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Follow-ups](#follow)          | 💧 [Thursday #6](#th6)               | ✈️                          |
 | 17:00 | 🛬 Travel                 | 💤 End of Day                          | 💤 End of Day                     | 💤 End of Day                        | 🛬 Travel                   |
+
+
 TOPICS TO INTEGRATE
 
 - Cross-extension messaging
