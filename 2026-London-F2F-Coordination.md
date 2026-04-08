@@ -61,16 +61,16 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 09:30 | ✈️                        | 🎬 [Kickoff](#tu1)                     | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
 | 09:45 | ✈️                        | 🔒 [Secure Storage API](#ssapi)        | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
 | 10:00 | ✈️                        | 🔒 [Secure Storage API](#ssapi)        | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
-| 10:15 | ✈️                        | 🔒 [Secure Storage API](#ssapi)        | ☎️ [X-Context Messaging](#xcm)  | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
+| 10:15 | ✈️                        | 🔒 [Secure Storage API](#ssapi)        | ✋ [ML/AI #1](#ai1)             | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
 | 10:30 | ✈️                        | 🔒 [Secure Storage API](#ssapi)        | ✋ [ML/AI #1](#ai1)             | ♠️ [Thursday #2](#th2)               | ✈️                          |
 | 10:45 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | ✋ [ML/AI #1](#ai1)             | ♠️ [Thursday #2](#th2)               | ✈️                          |
-| 11:00 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | ✋ [ML/AI #1](#ai1)             | 🚾 Break                             | ✈️                          |
-| 11:15 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | ✋ [ML/AI #1](#ai1)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 11:30 | ✈️                        | 🚾 Break                               | 🚾 Break                        | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 11:45 | ✈️                        | ⏸️ [Data persistence](#data)           | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 12:00 | ✈️                        | ⏸️ [Data persistence](#data)           | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 12:15 | ✈️                        | ⏸️ [Data persistence](#data)           | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 12:30 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 11:00 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | 🚾 Break                        | 🚾 Break                             | ✈️                          |
+| 11:15 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | ✋ [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 11:30 | ✈️                        | 🚾 Break                               | ✋ [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 11:45 | ✈️                        | ⏸️ [Data persistence](#data)           | ✋ [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 12:00 | ✈️                        | ⏸️ [Data persistence](#data)           | 🔳 [Embedding websites](#embed) | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 12:15 | ✈️                        | ⏸️ [Data persistence](#data)           | 🔳 [Embedding websites](#embed) | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 12:30 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🔳 [Embedding websites](#embed) | 🏥 [Triage #2](#th3)                 | ✈️                          |
 | 12:45 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
 | 13:00 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
 | 13:15 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🍕 Lunch                        | 🍕 Lunch                             | ✈️                          |
@@ -89,10 +89,10 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 16:30 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
 | 16:45 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Leads meeting](#leads)      | 💧 [Thursday #6](#th6)               | ✈️                          |
 | 17:00 | 🛬 Travel                 | 💤 End of Day                          | 💤 End of Day                   | 💤 End of Day                        | 🛬 Travel                   |
-
 TOPICS TO INTEGRATE
 
-- X-frame options
+- Cross-extension messaging
+- Messaging a web page without injecting content scripts
 
 ---
 
@@ -194,10 +194,9 @@ https://github.com/w3c/webextensions/issues
 
 #### ☎️ X-Context Messaging (60 min) <a id="xcm"></a>
 
-- Cross-world messaging -
-- Cross-extension messaging
-- Messaging a web page without injecting content scripts
--
+* Cross-world messaging
+    * [Issue 679](https://github.com/w3c/webextensions/pull/679): Proposal: dom.createPort()
+    * [Issue 678](https://github.com/w3c/webextensions/pull/678): Proposal: dom.execute()
 
 #### ✋ ML/AI #1 (60 min) <a id="ai1"></a>
 
@@ -211,9 +210,11 @@ Topics:
 - Exposing extension MCP capabilities to websites
   - Similar concept being discussed for iframes in https://github.com/webmachinelearning/webmcp/issues/57
 
-#### 🤚 ML/AI #2 (60 min) <a id="ai2"></a>
+#### 🔳 Embedding websites in extension pages (60 min) <a id="embed"></a>
 
-<mark>Description</mark>
+- X-frame options
+- CSP relaxation for extension resources
+
 
 #### ⛑️ Triage #1 (90 min) <a id="w4"></a>
 
