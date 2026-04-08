@@ -65,9 +65,9 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 10:30 | ✈️                        | 🔒 [Secure Storage API](#ssapi)        | ✋ [ML/AI #1](#ai1)             | ♠️ [Thursday #2](#th2)               | ✈️                          |
 | 10:45 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | ✋ [ML/AI #1](#ai1)             | ♠️ [Thursday #2](#th2)               | ✈️                          |
 | 11:00 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | 🚾 Break                        | 🚾 Break                             | ✈️                          |
-| 11:15 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | ✋ [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 11:30 | ✈️                        | 🚾 Break                               | ✋ [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 11:45 | ✈️                        | ⏸️ [Data persistence](#data)           | ✋ [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 11:15 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 11:30 | ✈️                        | 🚾 Break                               | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 11:45 | ✈️                        | ⏸️ [Data persistence](#data)           | 🤚 [ML/AI #2](#ai2)             | 🏥 [Triage #2](#th3)                 | ✈️                          |
 | 12:00 | ✈️                        | ⏸️ [Data persistence](#data)           | 🔳 [Embedding websites](#embed) | 🏥 [Triage #2](#th3)                 | ✈️                          |
 | 12:15 | ✈️                        | ⏸️ [Data persistence](#data)           | 🔳 [Embedding websites](#embed) | 🏥 [Triage #2](#th3)                 | ✈️                          |
 | 12:30 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🔳 [Embedding websites](#embed) | 🏥 [Triage #2](#th3)                 | ✈️                          |
@@ -192,13 +192,13 @@ https://github.com/w3c/webextensions/issues
 </tbody>
 </table>
 
-#### ☎️ X-Context Messaging (60 min) <a id="xcm"></a>
+#### ☎️ X-Context Messaging (45 min) <a id="xcm"></a>
 
 * Cross-world messaging
     * [Issue 679](https://github.com/w3c/webextensions/pull/679): Proposal: dom.createPort()
     * [Issue 678](https://github.com/w3c/webextensions/pull/678): Proposal: dom.execute()
 
-#### ✋ ML/AI #1 (60 min) <a id="ai1"></a>
+#### ✋ ML/AI #1 (45 min) <a id="ai1"></a>
 
 <mark>Description</mark>
 
@@ -209,6 +209,9 @@ Topics:
   - Not clear what if any support currently exists here.
 - Exposing extension MCP capabilities to websites
   - Similar concept being discussed for iframes in https://github.com/webmachinelearning/webmcp/issues/57
+
+#### ✋ ML/AI #2 (45 min) <a id="ai1"></a>
+
 
 #### 🔳 Embedding websites in extension pages (60 min) <a id="embed"></a>
 
