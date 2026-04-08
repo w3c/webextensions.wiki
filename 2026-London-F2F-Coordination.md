@@ -86,10 +86,9 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 15:45 | ✈️                        | 🚔 [Click-jacking Protection](#cj)     | 🚾 Break                          | 📆 [WECG Meeting](#th5)              | ✈️                          |
 | 16:00 | ✈️                        | 🚾 Break                               | 👥 [Cross-browser mapping](#xbm)  | 🚾 Break                             | ✈️                          |
 | 16:15 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Cross-browser mapping](#xbm)  | 💧 [Thursday #6](#th6)               | ✈️                          |
-| 16:30 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Follow-ups](#follow)          | 💧 [Thursday #6](#th6)               | ✈️                          |
-| 16:45 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Follow-ups](#follow)          | 💧 [Thursday #6](#th6)               | ✈️                          |
+| 16:30 | ✈️                        | 🚑 [Triage #0](#triage0)               | ↩️ [Follow-ups](#follow)          | 💧 [Thursday #6](#th6)               | ✈️                          |
+| 16:45 | ✈️                        | 🚑 [Triage #0](#triage0)               | ↩️ [Follow-ups](#follow)          | 💧 [Thursday #6](#th6)               | ✈️                          |
 | 17:00 | 🛬 Travel                 | 💤 End of Day                          | 💤 End of Day                     | 💤 End of Day                        | 🛬 Travel                   |
-
 
 TOPICS TO INTEGRATE
 
@@ -237,8 +236,14 @@ Topics:
 
 #### 🧶 Cross-browser extension mapping (45 min) <a id="xbm"></a>
 
-<mark>Description</mark>
+David Johnson suggested we discuss an open, community-maintained mapping of extensions between browsers.
 
+- Where do we host it?
+- How do we verify contributions?
+
+#### ↩️ Follow-ups <a id="follow"></a>
+
+Dedicated breakout time for participants to follow up on previous discussions.
 
 ---
 
