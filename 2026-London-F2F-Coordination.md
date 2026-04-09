@@ -77,12 +77,12 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 13:30 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                          | 🍕 Lunch                             | ✈️                          |
 | 13:45 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                          | 🍕 Lunch                             | ✈️                          |
 | 14:00 | ✈️                        | 🍕 Lunch                               | 🍕 Lunch                          | 🍕 Lunch                             | ✈️                          |
-| 14:15 | ✈️                        | 🍕 Lunch                               | 📦 [Site storage](#site-store)    | 🌀 [Thursday #4](#th4)               | ✈️                          |
-| 14:30 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#triage1)          | 🌀 [Thursday #4](#th4)               | ✈️                          |
-| 14:45 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#triage1)          | 🌀 [Thursday #4](#th4)               | ✈️                          |
-| 15:00 | ✈️                        | 🔩 [Sidebar](#sidebar)                 | ⛑️ [Triage #1](#triage1)          | 💧 [Thursday #6](#th6)               | ✈️                          |
-| 15:15 | ✈️                        | 🚔 [Click-jacking Protection](#cj)     | ⛑️ [Triage #1](#triage1)          | 💧 [Thursday #6](#th6)               | ✈️                          |
-| 15:30 | ✈️                        | 🚔 [Click-jacking Protection](#cj)     | ⛑️ [Triage #1](#triage1)          | 💧 [Thursday #6](#th6)               | ✈️                          |
+| 14:15 | ✈️                        | 🍕 Lunch                               | 📦 [Site storage](#site-store)    | 🌀 [onInvalidated](#th4)             | ✈️                          |
+| 14:30 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#triage1)          | 🪢 [Pull triage](#th4)               | ✈️                          |
+| 14:45 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#triage1)          | 🪢 [Pull triage](#th4)               | ✈️                          |
+| 15:00 | ✈️                        | 🔩 [Sidebar](#sidebar)                 | ⛑️ [Triage #1](#triage1)          | 🪢 [Pull triage](#th6)               | ✈️                          |
+| 15:15 | ✈️                        | 🚔 [Click-jacking Protection](#cj)     | ⛑️ [Triage #1](#triage1)          | 💧 [TBD](#th6)                       | ✈️                          |
+| 15:30 | ✈️                        | 🚔 [Click-jacking Protection](#cj)     | ⛑️ [Triage #1](#triage1)          | 💧 [TBD](#th6)                       | ✈️                          |
 | 15:45 | ✈️                        | 🚔 [Click-jacking Protection](#cj)     | 🚾 Break                          | 🚾 Break                             | ✈️                          |
 | 16:00 | ✈️                        | 🚾 Break                               | 👥 [Cross-browser mapping](#xbm)  | 📆 [WECG Meeting](#th5)              | ✈️                          |
 | 16:15 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Cross-browser mapping](#xbm)  | 📆 [WECG Meeting](#th5)              | ✈️                          |
@@ -92,19 +92,10 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 
 TOPICS TO INTEGRATE
 
-- Extenison origin - Rob
-
-- Cross-extension messaging
-- Messaging a web page without injecting content scripts
-
-
-Synchronous data access
-
-
-TypeScript packages
-
 WECG
-OnInvalidated - some additional thoughts on that pro
+OnInvalidated - some additional thoughts on that proposal
+
+
 
 ---
 
