@@ -61,16 +61,16 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 09:30 | ✈️                        | 🎬 [Kickoff](#tu1)                     | ☎️ [X-Context Messaging](#xcm)    | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
 | 09:45 | ✈️                        | 🔒 [Secure Storage API](#ssapi)        | ☎️ [X-Context Messaging](#xcm)    | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
 | 10:00 | ✈️                        | 🔒 [Secure Storage API](#ssapi)        | ✍️ [Content script props](#props) | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
-| 10:15 | ✈️                        | 🔒 [Secure Storage API](#ssapi)        | ✍️ [Content script props](#props) | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
+| 10:15 | ✈️                        | 🔒 [Secure Storage API](#ssapi)        | ✍️ [Content script props](#props) | 🚀 [Extension Origins](#origins)     | ✈️                          |
 | 10:30 | ✈️                        | 🔒 [Secure Storage API](#ssapi)        | 🚾 Break                          | 🚀 [Extension Origins](#origins)     | ✈️                          |
 | 10:45 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | ✋ [ML/AI](#ai1)                  | 🚀 [Extension Origins](#origins)     | ✈️                          |
-| 11:00 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | ✋ [ML/AI](#ai1)                  | 🚀 [Extension Origins](#origins)     | ✈️                          |
-| 11:15 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | 🤚 [ML/AI](#ai1)                  | 🚾 Break                             | ✈️                          |
-| 11:30 | ✈️                        | 🚾 Break                               | 🤚 [ML/AI](#ai1)                  | 📜 [User Script Shared Params](#usp) | ✈️                          |
-| 11:45 | ✈️                        | ⏸️ [Data persistence](#data)           | 🚾 Break                          | 📜 [User Script Shared Params](#usp) | ✈️                          |
-| 12:00 | ✈️                        | ⏸️ [Data persistence](#data)           | 🔳 [Embedding websites](#embed)   | 📜 [User Script Shared Params](#usp) | ✈️                          |
-| 12:15 | ✈️                        | ⏸️ [Data persistence](#data)           | 🔳 [Embedding websites](#embed)   | 🌀 [Thursday #3](#th3)               | ✈️                          |
-| 12:30 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🔳 [Embedding websites](#embed)   | 🌀 [Thursday #3](#th3)               | ✈️                          |
+| 11:00 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | ✋ [ML/AI](#ai1)                  | 🚾 Break                             | ✈️                          |
+| 11:15 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | 🤚 [ML/AI](#ai1)                  | 📜 [Main World Shared Params](#sp)   | ✈️                          |
+| 11:30 | ✈️                        | 🚾 Break                               | 🤚 [ML/AI](#ai1)                  | 📜 [Main World Shared Params](#sp)   | ✈️                          |
+| 11:45 | ✈️                        | ⏸️ [Data persistence](#data)           | 🚾 Break                          | 📜 [Main World Shared Params](#sp)   | ✈️                          |
+| 12:00 | ✈️                        | ⏸️ [Data persistence](#data)           | 🔳 [Embedding websites](#embed)   | 🌀 [WebExt Types](#types)            | ✈️                          |
+| 12:15 | ✈️                        | ⏸️ [Data persistence](#data)           | 🔳 [Embedding websites](#embed)   | 🌀 [WebExt Types](#types)            | ✈️                          |
+| 12:30 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🔳 [Embedding websites](#embed)   | 🌀 [WebExt Types](#types)            | ✈️                          |
 | 12:45 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🍕 Lunch                          | 🍕 Lunch                             | ✈️                          |
 | 13:00 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🍕 Lunch                          | 🍕 Lunch                             | ✈️                          |
 | 13:15 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🍕 Lunch                          | 🍕 Lunch                             | ✈️                          |
@@ -97,6 +97,14 @@ TOPICS TO INTEGRATE
 - Cross-extension messaging
 - Messaging a web page without injecting content scripts
 
+
+Synchronous data access
+
+
+TypeScript packages
+
+WECG
+OnInvalidated - some additional thoughts on that pro
 
 ---
 
@@ -279,9 +287,13 @@ Dedicated breakout time for participants to follow up on previous discussions.
 
 @rob--w suggested this topic.
 
-#### 🚀 User Script Shared Params (45 min) <a id="usp"></a>
+#### 📜 Main World Shared Params (45 min) <a id="usp"></a>
 
 https://github.com/w3c/webextensions/issues/284
+
+#### 🌀 WebExtensions Types (45 min) <a id="th2"></a>
+
+
 
 #### ♠️ Thursday #2 (45 min) <a id="th2"></a>
 
