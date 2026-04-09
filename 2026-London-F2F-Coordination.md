@@ -62,15 +62,15 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 09:45 | ✈️                        | 🔒 [Secure Storage API](#ssapi)        | ☎️ [X-Context Messaging](#xcm)    | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
 | 10:00 | ✈️                        | 🔒 [Secure Storage API](#ssapi)        | ✍️ [Content script props](#props) | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
 | 10:15 | ✈️                        | 🔒 [Secure Storage API](#ssapi)        | ✍️ [Content script props](#props) | 🌐 [State of the Browsers](#sotb)    | ✈️                          |
-| 10:30 | ✈️                        | 🔒 [Secure Storage API](#ssapi)        | 🚾 Break                          | ♠️ [Thursday #2](#th2)               | ✈️                          |
-| 10:45 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | ✋ [ML/AI](#ai1)                  | ♠️ [Thursday #2](#th2)               | ✈️                          |
-| 11:00 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | ✋ [ML/AI](#ai1)                  | 🚾 Break                             | ✈️                          |
-| 11:15 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | 🤚 [ML/AI](#ai1)                  | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 11:30 | ✈️                        | 🚾 Break                               | 🤚 [ML/AI](#ai1)                  | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 11:45 | ✈️                        | ⏸️ [Data persistence](#data)           | 🚾 Break                          | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 12:00 | ✈️                        | ⏸️ [Data persistence](#data)           | 🔳 [Embedding websites](#embed)   | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 12:15 | ✈️                        | ⏸️ [Data persistence](#data)           | 🔳 [Embedding websites](#embed)   | 🏥 [Triage #2](#th3)                 | ✈️                          |
-| 12:30 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🔳 [Embedding websites](#embed)   | 🏥 [Triage #2](#th3)                 | ✈️                          |
+| 10:30 | ✈️                        | 🔒 [Secure Storage API](#ssapi)        | 🚾 Break                          | 🚀 [Extension Origins](#origins)     | ✈️                          |
+| 10:45 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | ✋ [ML/AI](#ai1)                  | 🚀 [Extension Origins](#origins)     | ✈️                          |
+| 11:00 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | ✋ [ML/AI](#ai1)                  | 🚀 [Extension Origins](#origins)     | ✈️                          |
+| 11:15 | ✈️                        | 🔭 [onDisabled Events](#ondisabled)    | 🤚 [ML/AI](#ai1)                  | 🚾 Break                             | ✈️                          |
+| 11:30 | ✈️                        | 🚾 Break                               | 🤚 [ML/AI](#ai1)                  | 📜 [User Script Shared Params](#usp) | ✈️                          |
+| 11:45 | ✈️                        | ⏸️ [Data persistence](#data)           | 🚾 Break                          | 📜 [User Script Shared Params](#usp) | ✈️                          |
+| 12:00 | ✈️                        | ⏸️ [Data persistence](#data)           | 🔳 [Embedding websites](#embed)   | 📜 [User Script Shared Params](#usp) | ✈️                          |
+| 12:15 | ✈️                        | ⏸️ [Data persistence](#data)           | 🔳 [Embedding websites](#embed)   | 🌀 [Thursday #3](#th3)               | ✈️                          |
+| 12:30 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🔳 [Embedding websites](#embed)   | 🌀 [Thursday #3](#th3)               | ✈️                          |
 | 12:45 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🍕 Lunch                          | 🍕 Lunch                             | ✈️                          |
 | 13:00 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🍕 Lunch                          | 🍕 Lunch                             | ✈️                          |
 | 13:15 | ✈️                        | 🧪 [Web Platform Test](#wpt)           | 🍕 Lunch                          | 🍕 Lunch                             | ✈️                          |
@@ -80,21 +80,22 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 | 14:15 | ✈️                        | 🍕 Lunch                               | 📦 [Site storage](#site-store)    | 🌀 [Thursday #4](#th4)               | ✈️                          |
 | 14:30 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#triage1)          | 🌀 [Thursday #4](#th4)               | ✈️                          |
 | 14:45 | ✈️                        | 🍕 Lunch                               | ⛑️ [Triage #1](#triage1)          | 🌀 [Thursday #4](#th4)               | ✈️                          |
-| 15:00 | ✈️                        | 🔩 [Sidebar](#sidebar)                 | ⛑️ [Triage #1](#triage1)          | 📆 [WECG Meeting](#th5)              | ✈️                          |
-| 15:15 | ✈️                        | 🚔 [Click-jacking Protection](#cj)     | ⛑️ [Triage #1](#triage1)          | 📆 [WECG Meeting](#th5)              | ✈️                          |
-| 15:30 | ✈️                        | 🚔 [Click-jacking Protection](#cj)     | ⛑️ [Triage #1](#triage1)          | 📆 [WECG Meeting](#th5)              | ✈️                          |
-| 15:45 | ✈️                        | 🚔 [Click-jacking Protection](#cj)     | 🚾 Break                          | 📆 [WECG Meeting](#th5)              | ✈️                          |
-| 16:00 | ✈️                        | 🚾 Break                               | 👥 [Cross-browser mapping](#xbm)  | 🚾 Break                             | ✈️                          |
-| 16:15 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Cross-browser mapping](#xbm)  | 💧 [Thursday #6](#th6)               | ✈️                          |
-| 16:30 | ✈️                        | 🚑 [Triage #0](#triage0)               | ↩️ [Follow-ups](#follow)          | 💧 [Thursday #6](#th6)               | ✈️                          |
-| 16:45 | ✈️                        | 🚑 [Triage #0](#triage0)               | ↩️ [Follow-ups](#follow)          | 💧 [Thursday #6](#th6)               | ✈️                          |
+| 15:00 | ✈️                        | 🔩 [Sidebar](#sidebar)                 | ⛑️ [Triage #1](#triage1)          | 💧 [Thursday #6](#th6)               | ✈️                          |
+| 15:15 | ✈️                        | 🚔 [Click-jacking Protection](#cj)     | ⛑️ [Triage #1](#triage1)          | 💧 [Thursday #6](#th6)               | ✈️                          |
+| 15:30 | ✈️                        | 🚔 [Click-jacking Protection](#cj)     | ⛑️ [Triage #1](#triage1)          | 💧 [Thursday #6](#th6)               | ✈️                          |
+| 15:45 | ✈️                        | 🚔 [Click-jacking Protection](#cj)     | 🚾 Break                          | 🚾 Break                             | ✈️                          |
+| 16:00 | ✈️                        | 🚾 Break                               | 👥 [Cross-browser mapping](#xbm)  | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 16:15 | ✈️                        | 🚑 [Triage #0](#triage0)               | 👥 [Cross-browser mapping](#xbm)  | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 16:30 | ✈️                        | 🚑 [Triage #0](#triage0)               | ↩️ [Follow-ups](#follow)          | 📆 [WECG Meeting](#th5)              | ✈️                          |
+| 16:45 | ✈️                        | 🚑 [Triage #0](#triage0)               | ↩️ [Follow-ups](#follow)          | 📆 [WECG Meeting](#th5)              | ✈️                          |
 | 17:00 | 🛬 Travel                 | 💤 End of Day                          | 💤 End of Day                     | 💤 End of Day                        | 🛬 Travel                   |
 
 TOPICS TO INTEGRATE
 
+- Extenison origin - Rob
+
 - Cross-extension messaging
 - Messaging a web page without injecting content scripts
-- #284
 
 
 ---
@@ -274,9 +275,13 @@ Dedicated breakout time for participants to follow up on previous discussions.
 
 <mark>Description</mark>
 
-#### 💄 Thursday #1 (45 min) <a id="th1"></a>
+#### 🚀 Extension Origins (45 min) <a id="origins"></a>
 
-<mark>Description</mark>
+@rob--w suggested this topic.
+
+#### 🚀 User Script Shared Params (45 min) <a id="usp"></a>
+
+https://github.com/w3c/webextensions/issues/284
 
 #### ♠️ Thursday #2 (45 min) <a id="th2"></a>
 
