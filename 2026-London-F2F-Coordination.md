@@ -287,13 +287,14 @@ Dedicated breakout time for participants to follow up on previous discussions.
 
 @rob--w suggested this topic.
 
-#### 📜 Main World Shared Params (45 min) <a id="usp"></a>
+#### 📜 Main World Shared Params (45 min) <a id="sp"></a>
 
 https://github.com/w3c/webextensions/issues/284
 
-#### 🌀 WebExtensions Types (45 min) <a id="th2"></a>
+#### 🌀 WebExtensions Types (45 min) <a id="types"></a>
 
-
+- TypeScript types
+- Type definitions
 
 #### ♠️ Thursday #2 (45 min) <a id="th2"></a>
 
