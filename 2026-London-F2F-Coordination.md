@@ -103,6 +103,8 @@ OnInvalidated - some additional thoughts on that proposal
 
 To suggest topics or discuss the draft agenda, please add a comment to our [topic discussion issue (#951)](https://github.com/w3c/webextensions/issues/951) or post in our Matrix channel: [#wecg:mozilla.org](https://matrix.to/#/#wecg:mozilla.org)
 
+The final agenda is listed in the published meeting minutes, an overview is listed at https://github.com/w3c/webextensions/pull/979
+
 ---
 
 ### Monday – April 6, 2026 <a id="monday"></a>
