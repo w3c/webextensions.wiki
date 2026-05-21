@@ -51,9 +51,6 @@ As in previous meetings, we're blocking out some time to do some backlog groomin
 
 ## Schedule
 
-> [!NOTE]
-> 2026-04-03T20:00:00Z (@dotproto): I'm actively working on and iterating on the schedule. If you have any specific concerns about timing or topics, please [contact me on Matrix](https://matrix.to/#/@dotproto:mozilla.org).
-
 | Start | 📅 [Mon (Apr 6)](#monday) | 📅 [Tues (Apr 7)](#tuesday)            | 📅 [Wed (Apr 8)](#wednesday)      | 📅 [Thur (Apr 9)](#thursday)         | 📅 [Fri (Apr 10)](#friday)  |
 |:------|:--------------------------|:---------------------------------------|:----------------------------------|:-------------------------------------|:----------------------------|
 | 09:00 | 🛫 Travel                 | 🚪 Doors Open                          | 🚪 Doors Open                     | 🚪 Doors Open                        | 🛫 Travel                   |
