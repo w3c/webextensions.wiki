@@ -10,7 +10,7 @@ See also: [`topic: run-on-click`](#run-on-click)
 
 ## [`topic: run-on-click`](https://github.com/w3c/webextensions/issues?q=label%3A%22topic%3A%20run%20on%20click%22) <a id="run-on-click"></a>
 
-"Run on click" is the behavior where a browser will, when an extension doesn't have host permissions, receive a user invocation (action click, keyboard shortcut, etc.), grant activeTab permissions on the current page, and late-inject the content scripts declared in the extension's manifest. This is related to but distinct from [`topic: activeTab`](#activetab). 
+"Run on click" refers to the way that browsers handle injecting an extension's content scripts in response to user invocation (action click, keyboard shortcut, etc.) when the user has not granted the extension permission to run on those sites. This is related to the ability for users to managed what sites an extension is allowed to run on.
 
 See also: [`topic: activeTab`](#activetab)
 
