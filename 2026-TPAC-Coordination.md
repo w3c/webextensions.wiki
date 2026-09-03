@@ -17,7 +17,7 @@ This page will be used to help coordinate the WebExtensions Community and Workin
 
 ## Schedule
 
-| Start | 📅 [Mon (Oct 26)](#monday) | 📅 [Tues (Oct 27)](#tuessday) | 📅 [Wed (Oct 28)](#wednesday) | 📅 [Thur (Oct 29)](#thursday) | 📅 [Fri (Oct 30)](#friday) |
+| Start | 📅&nbsp;[Mon&nbsp;(Oct&nbsp;26)](#monday) | 📅&nbsp;[Tues&nbsp;(Oct&nbsp;27)](#tuessday) | 📅&nbsp;[Wed&nbsp;(Oct&nbsp;28)](#wednesday) | 📅&nbsp;[Thur&nbsp;(Oct&nbsp;29)](#thursday) | 📅&nbsp;[Fri&nbsp;(Oct&nbsp;30)](#friday) |
 | ----- | -------------------------- | ----------------------------- | ----------------------------- | ----------------------------- | --------------------------- |
 | Room  | 🚪 TBD | 🚪 TBD | 🚪 TBD | 🚪 TBD | 🚪 TBD |
 | 08:30 | — | — | — | — | — |
