@@ -1,4 +1,4 @@
-This page will be used to help coordinate the WebExtensions Community and Working Groups' (WEWG and WECG) activities during the **2026 TPAC in Dublin, Ireland**.
+This page will be used to help coordinate the WebExtensions Community and Working Groups' (WEWG and WECG) activities during the **2026 TPAC in Dublin, Ireland**. Planning discussions are taking place in [issue 1072](https://github.com/w3c/webextensions/issues/1072).
 
 ## Official TPAC Links
 
