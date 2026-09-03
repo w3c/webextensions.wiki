@@ -97,11 +97,11 @@ TPAC [Monday calendar of events](https://www.w3.org/calendar/tpac2026/#d20261026
 
 https://www.w3.org/news-events/tpac/2026/participation/#welcome-session-for-tpac-newcomers
 
-#### Alpha (Monday Session 1) <a id="m1"></a>
+#### Alpha <a id="m1"></a>
 
 TBD
 
-#### Bravo (Monday Session )2 <a id="m2"></a>
+#### Bravo <a id="m2"></a>
 
 TBD
 
@@ -109,11 +109,11 @@ TBD
 
 TPAC [Tuesday calendar of events](https://www.w3.org/calendar/tpac2026/#d20261027).
 
-#### Charlie (Tuesday Session 1) <a id="tu1"></a>
+#### Charlie <a id="tu1"></a>
 
 TBD
 
-#### Delta (Tuesday Session 2) <a id="tu2"></a>
+#### Delta <a id="tu2"></a>
 
 TBD
 
@@ -125,27 +125,27 @@ TBD
 
 TPAC [Thursday calendar of events](https://www.w3.org/calendar/tpac2026/#d20261029).
 
-#### Echo (Thursday Session 1) <a id="#th1"></a>
+#### Echo <a id="#th1"></a>
 
 TBD
 
-#### Foxtrot (Thursday Session 2) <a id="#th2"></a>
+#### Foxtrot <a id="#th2"></a>
 
 TBD
 
-#### Golf (Thursday Session 3) <a id="#th3"></a>
+#### Golf <a id="#th3"></a>
 
 TBD
 
-#### Hotel (Thursday Session 4) <a id="#th4"></a>
+#### Hotel <a id="#th4"></a>
 
 TBD
 
-#### India (Thursday Session 5) <a id="#th5"></a>
+#### India <a id="#th5"></a>
 
 TBD
 
-#### Juliet (Thursday Session 6) <a id="#th6"></a>
+#### Juliet <a id="#th6"></a>
 
 TBD
 
@@ -153,27 +153,27 @@ TBD
 
 TPAC [Friday calendar of events](https://www.w3.org/calendar/tpac2026/#d20261030).
 
-#### Kilo (Friday Session 1) <a id="#f1"></a>
+#### Kilo <a id="#f1"></a>
 
 TBD
 
-#### Lima (Friday Session 2) <a id="#f2"></a>
+#### Lima <a id="#f2"></a>
 
 TBD
 
-#### Mike (Friday Session 3) <a id="#f3"></a>
+#### Mike <a id="#f3"></a>
 
 TBD
 
-#### November (Friday Session 4) <a id="#f4"></a>
+#### November <a id="#f4"></a>
 
 TBD
 
-#### Oscar (Friday Session 5) <a id="#f5"></a>
+#### Oscar <a id="#f5"></a>
 
 TBD
 
-#### Papa (Friday Session 6) <a id="#f6"></a>
+#### Papa <a id="#f6"></a>
 
 TBD
 
