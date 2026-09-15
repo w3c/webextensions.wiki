@@ -217,3 +217,4 @@ TBD
 | Name | Affiliation | Attendance |
 |:-----|:-------------|:------------|
 | Simeon Vincent | Invited expert | All week |
+| Kiara Rose | Apple | All week |
