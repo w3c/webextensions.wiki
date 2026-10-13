@@ -101,6 +101,8 @@ WebExtensions meeting: [WG and CG joint meeting](https://www.w3.org/events/meeti
 
 A welcome and general introduction to W3C and the event for anyone attending TPAC for the first time. Organized by W3C, not WebExtensions. [Meeting page](https://www.w3.org/events/meetings/97c1a38e-0ed3-443e-bbba-1c42d0ce0dbd/).
 
+---
+
 #### 🧭 State of the Browsers <a id="m1"></a>
 
 - 📅 **Day:** Monday, October 26
@@ -108,6 +110,8 @@ A welcome and general introduction to W3C and the event for anyone attending TPA
 - 🚪 **Room:** Lansdowne Room (ground floor)
 
 Each browser vendor gives a short overview (about 15 minutes each) of the current state of extensions in their browser.
+
+---
 
 #### 📜 Spec Progress <a id="m2"></a>
 
@@ -117,6 +121,8 @@ Each browser vendor gives a short overview (about 15 minutes each) of the curren
 
 We've had some discussions in recent weeks about contributions from a couple of members to the spec. Review the progress on those items and discuss where to go next.
 
+---
+
 #### 🛠️ Hackathon <a id="hackathon"></a>
 
 - 📅 **Day:** Monday, October 26
@@ -124,6 +130,8 @@ We've had some discussions in recent weeks about contributions from a couple of 
 - 🚪 **Room:** Leinster Suite (ground floor)
 
 An informal evening event where in-person TPAC attendees collaborate, experiment, and build ideas that advance the web. Organized by W3C, not WebExtensions. Limited to 30 participants, [register to attend](https://www.w3.org/register/tpac2026-hackathon). [Meeting page](https://www.w3.org/events/meetings/a32ca796-0293-4ea6-a0e7-4149757cb2da/).
+
+---
 
 ### Tuesday - October 27 2026 <a id="tuesday"></a>
 
@@ -147,6 +155,8 @@ Goal: go through the 1Password proposal in detail and identify major challenges 
 
 See [1032](https://github.com/w3c/webextensions/issues/1032) for a comparison of [798](https://github.com/w3c/webextensions/issues/798) and [883](https://github.com/w3c/webextensions/issues/883).
 
+---
+
 #### 🖼️ Sidebar API <a id="tu2"></a>
 
 - 📅 **Day:** Tuesday, October 27
@@ -157,6 +167,8 @@ Work on the unified sidebar API hasn't started yet. Align on direction and next 
 
 See issues [128](https://github.com/w3c/webextensions/issues/128), [1080](https://github.com/w3c/webextensions/issues/1080), [1081](https://github.com/w3c/webextensions/issues/1081) for background.
 
+---
+
 #### 🔍 Supports API <a id="tu3"></a>
 
 - 📅 **Day:** Tuesday, October 27
@@ -165,6 +177,8 @@ See issues [128](https://github.com/w3c/webextensions/issues/128), [1080](https:
 
 Discuss adding a method like `browser.runtime.supports()`, similar to `CSS.supports()`, so extensions can check whether an API is supported. It could also cover related checks, such as which declarativeNetRequest rule features are supported.
 
+---
+
 #### 👥 All-Community Meeting <a id="com"></a>
 
 - 📅 **Day:** Tuesday, October 27
@@ -172,6 +186,8 @@ Discuss adding a method like `browser.runtime.supports()`, similar to `CSS.suppo
 - 🚪 **Room:** Herbert Room (ground floor)
 
 Plenary session for all TPAC participants to share and develop a common vision of the challenges and priorities shaping the future of the web. Organized by W3C, not WebExtensions. [Meeting page](https://www.w3.org/events/meetings/a62725ed-a980-49f8-a0bb-34df5de13714/).
+
+---
 
 ### Wednesday - October 28 2026 <a id="wednesday"></a>
 
@@ -199,6 +215,8 @@ The session will collect requirements from extension developers and browser vend
 
 Goal: a shared list of extension use cases and requirements for WebMCP. For each item, identify whether it belongs in the WebMCP specification, the WebExtensions specification, or both, and identify owners for follow-up issues.
 
+---
+
 ### Thursday - October 29 2026 <a id="thursday"></a>
 
 TPAC [Thursday calendar of events](https://www.w3.org/calendar/tpac2026/#d20261029).
@@ -224,6 +242,8 @@ We'll start with whether APIs should reject unknown method properties and non-ma
 - Alarms: [1055](https://github.com/w3c/webextensions/issues/1055), [1107](https://github.com/w3c/webextensions/issues/1107), [422](https://github.com/w3c/webextensions/issues/422), [433](https://github.com/w3c/webextensions/issues/433)
 - Other: [1056](https://github.com/w3c/webextensions/issues/1056), [1105](https://github.com/w3c/webextensions/issues/1105), [915](https://github.com/w3c/webextensions/issues/915), [787](https://github.com/w3c/webextensions/issues/787), [877](https://github.com/w3c/webextensions/issues/877), [273](https://github.com/w3c/webextensions/issues/273), [270](https://github.com/w3c/webextensions/issues/270), [40](https://github.com/w3c/webextensions/issues/40), [407](https://github.com/w3c/webextensions/issues/407), [426](https://github.com/w3c/webextensions/issues/426), [27](https://github.com/w3c/webextensions/issues/27), [498](https://github.com/w3c/webextensions/issues/498), [570](https://github.com/w3c/webextensions/issues/570)
 
+---
+
 #### 🪲 Bug Triage #1 <a id="th2"></a>
 
 - 📅 **Day:** Thursday, October 29
@@ -231,6 +251,8 @@ We'll start with whether APIs should reject unknown method properties and non-ma
 - 🚪 **Room:** Room 6 (second floor)
 
 Review open GitHub issues and pull requests.
+
+---
 
 #### 🏷️ Exposing Types and Constants <a id="th3"></a>
 
@@ -242,6 +264,8 @@ Discuss exposing types and constants in the `browser.*` namespaces.
 
 See issues [1114](https://github.com/w3c/webextensions/issues/1114), [1065](https://github.com/w3c/webextensions/issues/1065) for background.
 
+---
+
 #### 🌀 WebExtensions Types Repo <a id="th4"></a>
 
 - 📅 **Day:** Thursday, October 29
@@ -252,6 +276,8 @@ Align on next steps for the WebExtensions types repo, following the [discussion 
 
 See [1071](https://github.com/w3c/webextensions/issues/1071) for background.
 
+---
+
 #### 🆕 Open Alpha <a id="th5"></a>
 
 - 📅 **Day:** Thursday, October 29
@@ -259,6 +285,8 @@ See [1071](https://github.com/w3c/webextensions/issues/1071) for background.
 - 🚪 **Room:** Room 6 (second floor)
 
 TBD. Available for topics that come up during the week.
+
+---
 
 #### 🆕 Open Bravo <a id="th6"></a>
 
@@ -268,6 +296,8 @@ TBD. Available for topics that come up during the week.
 
 TBD. Available for topics that come up during the week.
 
+---
+
 #### 🆕 Open Charlie <a id="th7"></a>
 
 - 📅 **Day:** Thursday, October 29
@@ -276,6 +306,8 @@ TBD. Available for topics that come up during the week.
 
 TBD. Available for topics that come up during the week.
 
+---
+
 #### 🏁 Wrap-up <a id="th8"></a>
 
 - 📅 **Day:** Thursday, October 29
@@ -283,6 +315,8 @@ TBD. Available for topics that come up during the week.
 - 🚪 **Room:** Room 6 (second floor)
 
 Review decisions and action items from the week and agree on next steps.
+
+---
 
 ### Friday - October 30 2026 <a id="friday"></a>
 
@@ -302,6 +336,8 @@ WebExtensions meeting: [WG and CG joint meeting](https://www.w3.org/events/meeti
 
 Continue reviewing open GitHub issues and pull requests.
 
+---
+
 #### 🆕 Open Delta <a id="f2"></a>
 
 - 📅 **Day:** Friday, October 30
@@ -309,6 +345,8 @@ Continue reviewing open GitHub issues and pull requests.
 - 🚪 **Room:** Leinster Suite (ground floor)
 
 TBD. Available for topics that come up during the week.
+
+---
 
 #### 🆕 Open Echo <a id="f3"></a>
 
@@ -318,6 +356,8 @@ TBD. Available for topics that come up during the week.
 
 TBD. Available for topics that come up during the week.
 
+---
+
 #### 🆕 Open Foxtrot <a id="f4"></a>
 
 - 📅 **Day:** Friday, October 30
@@ -326,6 +366,8 @@ TBD. Available for topics that come up during the week.
 
 TBD. Available for topics that come up during the week.
 
+---
+
 #### 🆕 Open Golf <a id="f5"></a>
 
 - 📅 **Day:** Friday, October 30
@@ -333,6 +375,8 @@ TBD. Available for topics that come up during the week.
 - 🚪 **Room:** Leinster Suite (ground floor)
 
 TBD. Available for topics that come up during the week.
+
+---
 
 #### 🆕 Open Hotel <a id="f6"></a>
 
@@ -350,3 +394,4 @@ TBD. Available for topics that come up during the week.
 |:-----|:-------------|:------------|
 | Simeon Vincent | Invited expert | All week |
 | Kiara Rose | Apple | All week |
+
