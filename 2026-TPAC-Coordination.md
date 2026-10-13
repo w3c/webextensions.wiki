@@ -29,26 +29,26 @@ This page will be used to help coordinate the WebExtensions Community and Workin
 | 09:45 - 10:00 |                                           | 🔍 [Supports API](#tu3)                     | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🪲 [Bug Triage #1](#th2)                     | 🪲 [Bug Triage #2](#f1)                            |
 | 10:00 - 10:15 |                                           | 🚾 Break                                    | 🚾 Break                                     | 🪲 [Bug Triage #1](#th2)                     | 🪲 [Bug Triage #2](#f1)                            |
 | 10:15 - 10:30 |                                           | 🚾 Break                                    | 🚾 Break                                     | 🪲 [Bug Triage #1](#th2)                     | 🪲 [Bug Triage #2](#f1)                            |
-| 10:30 - 10:45 | 🚾 Break                                  |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🚾 Break                                     | 🆕 [Open Delta](#f2)                            |
-| 10:45 - 11:00 | 🚾 Break                                  |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🚾 Break                                     | 🆕 [Open Delta](#f2)                            |
+| 10:30 - 10:45 | 🚾 Break                                  |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🚾 Break                                     | 🆕 [Open Echo](#f2)                            |
+| 10:45 - 11:00 | 🚾 Break                                  |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🚾 Break                                     | 🆕 [Open Echo](#f2)                            |
 | 11:00 - 11:15 |                                           |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🏷️ [Exposing Types and Constants](#th3)      | 🚾 Break                                  |
 | 11:15 - 11:30 |                                           |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🌀 [WebExtensions Types Repo](#th4)           | 🚾 Break                                  |
-| 11:30 - 11:45 |                                           |                                             | 🚾 Break                                      | 🆕 [Open Alpha](#th5)                               | 🆕 [Open Echo](#f3)                            |
-| 11:45 - 12:00 |                                           |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🆕 [Open Bravo](#th6)                     | 🆕 [Open Echo](#f3)                            |
-| 12:00 - 12:15 |                                           | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🆕 [Open Bravo](#th6)                     | 🆕 [Open Foxtrot](#f4)                        |
-| 12:15 - 12:30 |                                           | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🆕 [Open Bravo](#th6)                     | 🆕 [Open Foxtrot](#f4)                        |
-| 12:30 - 12:45 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🍝 Lunch                                     | 🆕 [Open Foxtrot](#f4)                        |
+| 11:30 - 11:45 |                                           |                                             | 🚾 Break                                      | 🆕 [Open Alpha](#th5)                               | 🆕 [Open Foxtrot](#f3)                            |
+| 11:45 - 12:00 |                                           |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🆕 [Open Bravo](#th6)                     | 🆕 [Open Foxtrot](#f3)                            |
+| 12:00 - 12:15 |                                           | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🆕 [Open Bravo](#th6)                     | 🆕 [Open Golf](#f4)                        |
+| 12:15 - 12:30 |                                           | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🆕 [Open Bravo](#th6)                     | 🆕 [Open Golf](#f4)                        |
+| 12:30 - 12:45 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🍝 Lunch                                     | 🆕 [Open Golf](#f4)                        |
 | 12:45 - 13:00 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
 | 13:00 - 13:15 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
 | 13:15 - 13:30 | 🍕 Lunch                                  |                                             | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
 | 13:30 - 13:45 | 🍕 Lunch                                  |                                             | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
 | 13:45 - 14:00 |                                           |                                             | 🍜 Lunch                                     | 🆕 [Open Charlie](#th7)                               | 🥪 Lunch                                  |
-| 14:00 - 14:15 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🆕 [Open Charlie](#th7)                               | 🆕 [Open Golf](#f5)                           |
-| 14:15 - 14:30 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🆕 [Open Charlie](#th7)                               | 🆕 [Open Golf](#f5)                           |
-| 14:30 - 14:45 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🏁 [Wrap-up](#th8)                           | 🆕 [Open Golf](#f5)                           |
-| 14:45 - 15:00 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🏁 [Wrap-up](#th8)                           | 🆕 [Open Hotel](#f6)                            |
-| 15:00 - 15:15 | 🚾 Break                                  | 🚾 Break                                    | 🚾 Break                                      | 🚾 Break                                     | 🆕 [Open Hotel](#f6)                            |
-| 15:15 - 15:30 | 🚾 Break                                  | 🚾 Break                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    | 🚾 Break                                     | 🆕 [Open Hotel](#f6)                            |
+| 14:00 - 14:15 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🆕 [Open Charlie](#th7)                               | 🆕 [Open Hotel](#f5)                           |
+| 14:15 - 14:30 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🆕 [Open Charlie](#th7)                               | 🆕 [Open Hotel](#f5)                           |
+| 14:30 - 14:45 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🆕 [Open Delta](#th8)                           | 🆕 [Open Hotel](#f5)                           |
+| 14:45 - 15:00 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🆕 [Open Delta](#th8)                           | 🏁 [Wrap-up](#f6)                            |
+| 15:00 - 15:15 | 🚾 Break                                  | 🚾 Break                                    | 🚾 Break                                      | 🚾 Break                                     | 🏁 [Wrap-up](#f6)                            |
+| 15:15 - 15:30 | 🚾 Break                                  | 🚾 Break                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    | 🚾 Break                                     | 🏁 [Wrap-up](#f6)                            |
 | 15:30 - 15:45 | 🧭 [State of the Browsers](#m1)             | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261027) | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    |                                              | 🚾 Break                                  |
 | 15:45 - 16:00 | 🧭 [State of the Browsers](#m1)             | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261027) | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    |                                              | 🚾 Break                                  |
 | 16:00 - 16:15 | 🧭 [State of the Browsers](#m1)             | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261027) | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    |                                              |                                           |
@@ -318,13 +318,13 @@ TBD. Available for topics that come up during the week.
 
 ---
 
-#### 🏁 Wrap-up <a id="th8"></a>
+#### 🆕 Open Delta <a id="th8"></a>
 
 - 📅 **Day:** Thursday, October 29
 - 🕒 **Time:** 14:30 – 15:00 (30 min)
 - 🚪 **Room:** Room 6 (second floor)
 
-Review decisions and action items from the week and agree on next steps.
+TBD. Available for topics that come up during the week.
 
 ---
 
@@ -348,7 +348,7 @@ Continue reviewing open GitHub issues and pull requests.
 
 ---
 
-#### 🆕 Open Delta <a id="f2"></a>
+#### 🆕 Open Echo <a id="f2"></a>
 
 - 📅 **Day:** Friday, October 30
 - 🕒 **Time:** 10:30 – 11:00 (30 min)
@@ -358,7 +358,7 @@ TBD. Available for topics that come up during the week.
 
 ---
 
-#### 🆕 Open Echo <a id="f3"></a>
+#### 🆕 Open Foxtrot <a id="f3"></a>
 
 - 📅 **Day:** Friday, October 30
 - 🕒 **Time:** 11:30 – 12:00 (30 min)
@@ -368,7 +368,7 @@ TBD. Available for topics that come up during the week.
 
 ---
 
-#### 🆕 Open Foxtrot <a id="f4"></a>
+#### 🆕 Open Golf <a id="f4"></a>
 
 - 📅 **Day:** Friday, October 30
 - 🕒 **Time:** 12:00 – 12:45 (45 min)
@@ -378,7 +378,7 @@ TBD. Available for topics that come up during the week.
 
 ---
 
-#### 🆕 Open Golf <a id="f5"></a>
+#### 🆕 Open Hotel <a id="f5"></a>
 
 - 📅 **Day:** Friday, October 30
 - 🕒 **Time:** 14:00 – 14:45 (45 min)
@@ -388,13 +388,13 @@ TBD. Available for topics that come up during the week.
 
 ---
 
-#### 🆕 Open Hotel <a id="f6"></a>
+#### 🏁 Wrap-up <a id="f6"></a>
 
 - 📅 **Day:** Friday, October 30
 - 🕒 **Time:** 14:45 – 15:30 (45 min)
 - 🚪 **Room:** Leinster Suite (ground floor)
 
-TBD. Available for topics that come up during the week.
+Review decisions and action items from the week and agree on next steps.
 
 ---
 
