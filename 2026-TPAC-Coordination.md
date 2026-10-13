@@ -61,18 +61,18 @@ This page will be used to help coordinate the WebExtensions Community and Workin
 | 17:45 - 18:00 | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261026)                       | 👥 [All-Community Meeting](#com)            |                                              | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261029)                          |                                           |
 | 18:00 - 18:15 |                                           | 👥 [All-Community Meeting](#com)            |                                              | 🌙 EOD                                        |                                           |
 | 18:15 - 18:30 |                                           | 👥 [All-Community Meeting](#com)            |                                              |                                              |                                           |
-| 18:30 - 18:45 |                                           | 🌙 EOD                                       | 🎊 Evening reception                         |                                              |                                           |
-| 18:45 - 19:00 |                                           |                                             | 🎊 Evening reception                         |                                              |                                           |
-| 19:00 - 19:15 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 Evening reception                         |                                              |                                           |
-| 19:15 - 19:30 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 Evening reception                         |                                              |                                           |
-| 19:30 - 19:45 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 Evening reception                         |                                              |                                           |
-| 19:45 - 20:00 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 Evening reception                         |                                              |                                           |
-| 20:00 - 20:15 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 Evening reception                         |                                              |                                           |
-| 20:15 - 20:30 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 Evening reception                         |                                              |                                           |
-| 20:30 - 20:45 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 Evening reception                         |                                              |                                           |
-| 20:45 - 21:00 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 Evening reception                         |                                              |                                           |
-| 21:00 - 21:15 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 Evening reception                          |                                              |                                           |
-| 21:15 - 21:30 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 Evening reception                          |                                              |                                           |
+| 18:30 - 18:45 |                                           | 🌙 EOD                                       | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
+| 18:45 - 19:00 |                                           |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
+| 19:00 - 19:15 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
+| 19:15 - 19:30 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
+| 19:30 - 19:45 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
+| 19:45 - 20:00 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
+| 20:00 - 20:15 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
+| 20:15 - 20:30 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
+| 20:30 - 20:45 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
+| 20:45 - 21:00 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
+| 21:00 - 21:15 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                          |                                              |                                           |
+| 21:15 - 21:30 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                          |                                              |                                           |
 | 21:30 - 21:45 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🌙 EOD                                        |                                              |                                           |
 | 21:45 - 22:00 | 🛠️ [Hackathon](#hackathon)                              |                                             |                                              |                                              |                                           |
 | 22:00 - 22:15 | 🛠️ [Hackathon](#hackathon)                              |                                             |                                              |                                              |                                           |
@@ -214,6 +214,16 @@ The session will collect requirements from extension developers and browser vend
 - Gaps: what other use cases should be considered before stabilizing the API design?
 
 Goal: a shared list of extension use cases and requirements for WebMCP. For each item, identify whether it belongs in the WebMCP specification, the WebExtensions specification, or both, and identify owners for follow-up issues.
+
+---
+
+#### 🎊 Evening Reception <a id="reception"></a>
+
+- 📅 **Day:** Wednesday, October 28
+- 🕒 **Time:** 18:30 – 21:20
+- 🚪 **Room:** Herbert Room (ground floor)
+
+Drinks and light food will be served, and a cash bar will be available from 19:30. Organized by W3C, not WebExtensions. [Meeting page](https://www.w3.org/events/meetings/ab8b91ef-ef40-4341-95ab-f1ce44475c14/).
 
 ---
 
