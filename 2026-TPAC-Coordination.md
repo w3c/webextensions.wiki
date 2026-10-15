@@ -33,7 +33,7 @@ This page will be used to help coordinate the WebExtensions Community and Workin
 | 10:45 - 11:00 | 🚾 Break                                  |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🚾 Break                                     | 🆕 [Open Echo](#f2)                            |
 | 11:00 - 11:15 |                                           |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🏷️ [Exposing Types and Constants](#th3)      | 🚾 Break                                  |
 | 11:15 - 11:30 |                                           |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🌀 [WebExtensions Types Repo](#th4)           | 🚾 Break                                  |
-| 11:30 - 11:45 |                                           |                                             | 🚾 Break                                      | 🆕 [Open Alpha](#th5)                               | 🆕 [Open Foxtrot](#f3)                            |
+| 11:30 - 11:45 |                                           |                                             | 🚾 Break                                      | 🆕 [Open Alfa](#th5)                               | 🆕 [Open Foxtrot](#f3)                            |
 | 11:45 - 12:00 |                                           |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🆕 [Open Bravo](#th6)                     | 🆕 [Open Foxtrot](#f3)                            |
 | 12:00 - 12:15 |                                           | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🆕 [Open Bravo](#th6)                     | 🆕 [Open Golf](#f4)                        |
 | 12:15 - 12:30 |                                           | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🆕 [Open Bravo](#th6)                     | 🆕 [Open Golf](#f4)                        |
@@ -288,7 +288,7 @@ See [1071](https://github.com/w3c/webextensions/issues/1071) for background.
 
 ---
 
-#### 🆕 Open Alpha <a id="th5"></a>
+#### 🆕 Open Alfa <a id="th5"></a>
 
 - 📅 **Day:** Thursday, October 29
 - 🕒 **Time:** 11:30 – 11:45 (15 min)
