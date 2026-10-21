@@ -26,11 +26,11 @@ This page will be used to help coordinate the WebExtensions Community and Workin
 | 09:00 - 09:15 |                                           | 🔑 [Deferred Permissions](#tu1)             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🧩 [Inconsistencies](#th1)                   | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261030)                       |
 | 09:15 - 09:30 |                                           | 🖼️ [Sidebar API](#tu2)                     | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🧩 [Inconsistencies](#th1)                   | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261030)                       |
 | 09:30 - 09:45 |                                           | 🖼️ [Sidebar API](#tu2)                     | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🧩 [Inconsistencies](#th1)                   |                                           |
-| 09:45 - 10:00 |                                           | 🖼️ [Sidebar API](#tu2)                     | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🪲 [Bug Triage #1](#th2)                     | 🪲 [Bug Triage #2](#f1)                            |
-| 10:00 - 10:15 |                                           | 🚾 Break                                    | 🚾 Break                                     | 🪲 [Bug Triage #1](#th2)                     | 🪲 [Bug Triage #2](#f1)                            |
-| 10:15 - 10:30 |                                           | 🚾 Break                                    | 🚾 Break                                     | 🪲 [Bug Triage #1](#th2)                     | 🪲 [Bug Triage #2](#f1)                            |
-| 10:30 - 10:45 | 🚾 Break                                  |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🚾 Break                                     | 📡 [Prefetch Activation Beacon](#f2)                            |
-| 10:45 - 11:00 | 🚾 Break                                  |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🚾 Break                                     | 📡 [Prefetch Activation Beacon](#f2)                            |
+| 09:45 - 10:00 |                                           | 🖼️ [Sidebar API](#tu2)                     | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🪲 [Bug Triage #1](#th2)                     | 📡 [Prefetch Activation Beacon](#f1)               |
+| 10:00 - 10:15 |                                           | 🚾 Break                                    | 🚾 Break                                     | 🪲 [Bug Triage #1](#th2)                     | 📡 [Prefetch Activation Beacon](#f1)               |
+| 10:15 - 10:30 |                                           | 🚾 Break                                    | 🚾 Break                                     | 🪲 [Bug Triage #1](#th2)                     | 🪲 [Bug Triage #2](#f2)                            |
+| 10:30 - 10:45 | 🚾 Break                                  |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🚾 Break                                     | 🪲 [Bug Triage #2](#f2)                                         |
+| 10:45 - 11:00 | 🚾 Break                                  |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🚾 Break                                     | 🪲 [Bug Triage #2](#f2)                                         |
 | 11:00 - 11:15 |                                           |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🏷️ [Exposing Types and Constants](#th3)      | 🚾 Break                                  |
 | 11:15 - 11:30 |                                           |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🌀 [WebExtensions Types Repo](#th4)           | 🚾 Break                                  |
 | 11:30 - 11:45 |                                           |                                             | 🚾 Break                                      | 🔍 [Supports API](#th5)                            | 📣 [Developer Outreach](#f3)                            |
@@ -320,23 +320,23 @@ TPAC [breakout sessions grid](https://www.w3.org/calendar/tpac2026/breakout-sess
 
 WebExtensions meeting: [WG and CG joint meeting](https://www.w3.org/events/meetings/b30369a3-0364-455b-a4d4-05ffbc24f102/).
 
-#### 🪲 Bug Triage #2 <a id="f1"></a>
+#### 📡 Prefetch Activation Beacon <a id="f1"></a>
 
 - 📅 **Day:** Friday, October 30
-- 🕒 **Time:** 09:45 – 10:30 (45 min)
-- 🚪 **Room:** Leinster Suite (ground floor)
-
-Continue reviewing open GitHub issues and pull requests.
-
----
-
-#### 📡 Prefetch Activation Beacon <a id="f2"></a>
-
-- 📅 **Day:** Friday, October 30
-- 🕒 **Time:** 10:30 – 11:00 (30 min)
+- 🕒 **Time:** 09:45 – 10:15 (30 min)
 - 🚪 **Room:** Leinster Suite (ground floor)
 
 Discuss how the [Prefetch Activation Beacon](https://github.com/explainers-by-googlers/prefetch-activation-beacon) interacts with extensions. The API is proposed as a reliable signal for the activation of prefetched pages, and extension filters are one source of lost signals. [Requested on issue 1072](https://github.com/w3c/webextensions/issues/1072#issuecomment-6310204997).
+
+---
+
+#### 🪲 Bug Triage #2 <a id="f2"></a>
+
+- 📅 **Day:** Friday, October 30
+- 🕒 **Time:** 10:15 – 11:00 (45 min)
+- 🚪 **Room:** Leinster Suite (ground floor)
+
+Continue reviewing open GitHub issues and pull requests.
 
 ---
 
