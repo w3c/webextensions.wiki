@@ -19,34 +19,34 @@ This page will be used to help coordinate the WebExtensions Community and Workin
 |         Room  | 🚪 Lansdowne Room                         | 🚪 Lansdowne Room                           | 🚪 Lansdowne Room                            | 🚪 Room 6                                    | 🚪 Leinster Suite                         |
 | 07:30 - 07:45 | ®️ Registration opens                      |                                             |                                              |                                              |                                           |
 | 07:45 - 08:00 |                                           |                                             |                                              |                                              |                                           |
-| 08:00 - 08:15 | 👋 [TPAC Welcome](#welcome)               | ®️ Registration Opens                        |                                              |                                              | ®️ Registration Opens                      |
-| 08:15 - 08:30 | 👋 [TPAC Welcome](#welcome)               |                                             | ®️ Registration Opens                         | ®️ Registration Opens                         |                                           |
-| 08:30 - 08:45 | 👋 [TPAC Welcome](#welcome)               | 🔑 [Deferred Permissions](#tu1)             |                                              |                                              | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261030)                       |
-| 08:45 - 09:00 | 👋 [TPAC Welcome](#welcome)               | 🔑 [Deferred Permissions](#tu1)             |                                              |                                              | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261030)                       |
+| 08:00 - 08:15 | 🌐 [TPAC Welcome](#welcome)               | ®️ Registration Opens                        |                                              |                                              | ®️ Registration Opens                      |
+| 08:15 - 08:30 | 🌐 [TPAC Welcome](#welcome)               |                                             | ®️ Registration Opens                         | ®️ Registration Opens                         |                                           |
+| 08:30 - 08:45 | 🌐 [TPAC Welcome](#welcome)               | 🔑 [Deferred Permissions](#tu1)             |                                              |                                              | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261030)                       |
+| 08:45 - 09:00 | 🌐 [TPAC Welcome](#welcome)               | 🔑 [Deferred Permissions](#tu1)             |                                              |                                              | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261030)                       |
 | 09:00 - 09:15 |                                           | 🔑 [Deferred Permissions](#tu1)             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🧩 [Inconsistencies](#th1)                   | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261030)                       |
 | 09:15 - 09:30 |                                           | 🖼️ [Sidebar API](#tu2)                     | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🧩 [Inconsistencies](#th1)                   | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261030)                       |
 | 09:30 - 09:45 |                                           | 🖼️ [Sidebar API](#tu2)                     | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🧩 [Inconsistencies](#th1)                   |                                           |
-| 09:45 - 10:00 |                                           | 🔍 [Supports API](#tu3)                     | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🪲 [Bug Triage #1](#th2)                     | 🪲 [Bug Triage #2](#f1)                            |
+| 09:45 - 10:00 |                                           | 🖼️ [Sidebar API](#tu2)                     | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🪲 [Bug Triage #1](#th2)                     | 🪲 [Bug Triage #2](#f1)                            |
 | 10:00 - 10:15 |                                           | 🚾 Break                                    | 🚾 Break                                     | 🪲 [Bug Triage #1](#th2)                     | 🪲 [Bug Triage #2](#f1)                            |
 | 10:15 - 10:30 |                                           | 🚾 Break                                    | 🚾 Break                                     | 🪲 [Bug Triage #1](#th2)                     | 🪲 [Bug Triage #2](#f1)                            |
-| 10:30 - 10:45 | 🚾 Break                                  |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🚾 Break                                     | 🆕 [Open Echo](#f2)                            |
-| 10:45 - 11:00 | 🚾 Break                                  |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🚾 Break                                     | 🆕 [Open Echo](#f2)                            |
+| 10:30 - 10:45 | 🚾 Break                                  |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🚾 Break                                     | 📡 [Prefetch Activation Beacon](#f2)                            |
+| 10:45 - 11:00 | 🚾 Break                                  |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🚾 Break                                     | 📡 [Prefetch Activation Beacon](#f2)                            |
 | 11:00 - 11:15 |                                           |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🏷️ [Exposing Types and Constants](#th3)      | 🚾 Break                                  |
 | 11:15 - 11:30 |                                           |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🌀 [WebExtensions Types Repo](#th4)           | 🚾 Break                                  |
-| 11:30 - 11:45 |                                           |                                             | 🚾 Break                                      | 🆕 [Open Alfa](#th5)                               | 🆕 [Open Foxtrot](#f3)                            |
-| 11:45 - 12:00 |                                           |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🆕 [Open Bravo](#th6)                     | 🆕 [Open Foxtrot](#f3)                            |
-| 12:00 - 12:15 |                                           | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🆕 [Open Bravo](#th6)                     | 🆕 [Open Golf](#f4)                        |
-| 12:15 - 12:30 |                                           | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🆕 [Open Bravo](#th6)                     | 🆕 [Open Golf](#f4)                        |
-| 12:30 - 12:45 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🍝 Lunch                                     | 🆕 [Open Golf](#f4)                        |
+| 11:30 - 11:45 |                                           |                                             | 🚾 Break                                      | 🔍 [Supports API](#th5)                            | 📣 [Developer Outreach](#f3)                            |
+| 11:45 - 12:00 |                                           |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🔐 [Secure Cache](#th6)                     | 📣 [Developer Outreach](#f3)                            |
+| 12:00 - 12:15 |                                           | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🔐 [Secure Cache](#th6)                     | 📣 [Developer Outreach](#f3)                |
+| 12:15 - 12:30 |                                           | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🔐 [Secure Cache](#th6)                     | 🆕 [Open Bravo](#f4)          |
+| 12:30 - 12:45 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🍝 Lunch                                     | 🆕 [Open Bravo](#f4)          |
 | 12:45 - 13:00 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
 | 13:00 - 13:15 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
 | 13:15 - 13:30 | 🍕 Lunch                                  |                                             | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
 | 13:30 - 13:45 | 🍕 Lunch                                  |                                             | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
-| 13:45 - 14:00 |                                           |                                             | 🍜 Lunch                                     | 🆕 [Open Charlie](#th7)                               | 🥪 Lunch                                  |
-| 14:00 - 14:15 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🆕 [Open Charlie](#th7)                               | 🆕 [Open Hotel](#f5)                           |
-| 14:15 - 14:30 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🆕 [Open Charlie](#th7)                               | 🆕 [Open Hotel](#f5)                           |
-| 14:30 - 14:45 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🆕 [Open Delta](#th8)                           | 🆕 [Open Hotel](#f5)                           |
-| 14:45 - 15:00 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🆕 [Open Delta](#th8)                           | 🏁 [Wrap-up](#f6)                            |
+| 13:45 - 14:00 |                                           |                                             | 🍜 Lunch                                     | 📝 [DOM Autofill](#th7)                            | 🥪 Lunch                                  |
+| 14:00 - 14:15 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 📝 [DOM Autofill](#th7)                            | 🆕 [Open Charlie](#f5)                           |
+| 14:15 - 14:30 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🆕 [Open Alfa](#th8)                               | 🆕 [Open Charlie](#f5)                           |
+| 14:30 - 14:45 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🆕 [Open Alfa](#th8)                            | 🆕 [Open Charlie](#f5)                           |
+| 14:45 - 15:00 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🆕 [Open Alfa](#th8)                            | 🏁 [Wrap-up](#f6)                            |
 | 15:00 - 15:15 | 🚾 Break                                  | 🚾 Break                                    | 🚾 Break                                      | 🚾 Break                                     | 🏁 [Wrap-up](#f6)                            |
 | 15:15 - 15:30 | 🚾 Break                                  | 🚾 Break                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    | 🚾 Break                                     | 🏁 [Wrap-up](#f6)                            |
 | 15:30 - 15:45 | 🧭 [State of the Browsers](#m1)             | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261027) | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    |                                              | 🚾 Break                                  |
@@ -54,30 +54,14 @@ This page will be used to help coordinate the WebExtensions Community and Workin
 | 16:00 - 16:15 | 🧭 [State of the Browsers](#m1)             | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261027) | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    |                                              |                                           |
 | 16:15 - 16:30 | 📜 [Spec Progress](#m2)                   | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261027) | 🚾 Break                                     |                                              |                                           |
 | 16:30 - 16:45 | 📜 [Spec Progress](#m2)                   |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    |                                              |                                          |
-| 16:45 - 17:00 |                                           | 👥 [All-Community Meeting](#com)            | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    |                                              |                                           |
-| 17:00 - 17:15 | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261026)                       | 👥 [All-Community Meeting](#com)            | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261029)                          |                                           |
-| 17:15 - 17:30 | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261026)                       | 👥 [All-Community Meeting](#com)            | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261029)                          |                                           |
-| 17:30 - 17:45 | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261026)                       | 👥 [All-Community Meeting](#com)            |                                              | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261029)                          | 🌙 EOD                                     |
-| 17:45 - 18:00 | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261026)                       | 👥 [All-Community Meeting](#com)            |                                              | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261029)                          |                                           |
-| 18:00 - 18:15 |                                           | 👥 [All-Community Meeting](#com)            |                                              | 🌙 EOD                                        |                                           |
-| 18:15 - 18:30 |                                           | 👥 [All-Community Meeting](#com)            |                                              |                                              |                                           |
-| 18:30 - 18:45 |                                           | 🌙 EOD                                       | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
-| 18:45 - 19:00 |                                           |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
-| 19:00 - 19:15 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
-| 19:15 - 19:30 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
-| 19:30 - 19:45 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
-| 19:45 - 20:00 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
-| 20:00 - 20:15 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
-| 20:15 - 20:30 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
-| 20:30 - 20:45 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
-| 20:45 - 21:00 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                         |                                              |                                           |
-| 21:00 - 21:15 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                          |                                              |                                           |
-| 21:15 - 21:30 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🎊 [Evening Reception](#reception)                          |                                              |                                           |
-| 21:30 - 21:45 | 🛠️ [Hackathon](#hackathon)                              |                                             | 🌙 EOD                                        |                                              |                                           |
-| 21:45 - 22:00 | 🛠️ [Hackathon](#hackathon)                              |                                             |                                              |                                              |                                           |
-| 22:00 - 22:15 | 🛠️ [Hackathon](#hackathon)                              |                                             |                                              |                                              |                                           |
-| 22:15 - 22:30 | 🛠️ [Hackathon](#hackathon)                              |                                             |                                              |                                              |                                           |
-| 22:30 - 22:45 | 🌙 EOD                                     |                                             |                                              |                                              |                                           |
+| 16:45 - 17:00 |                                           | 🌐 [All-Community Meeting](#com)            | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    |                                              |                                           |
+| 17:00 - 17:15 | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261026)                       | 🌐 [All-Community Meeting](#com)            | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261029)                          |                                           |
+| 17:15 - 17:30 | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261026)                       | 🌐 [All-Community Meeting](#com)            | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261029)                          |                                           |
+| 17:30 - 17:45 | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261026)                       | 🌐 [All-Community Meeting](#com)            |                                              | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261029)                          | 🌙 EOD                                     |
+| 17:45 - 18:00 | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261026)                       | 🌐 [All-Community Meeting](#com)            |                                              | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261029)                          |                                           |
+| 18:00 - 18:15 |                                           | 🌐 [All-Community Meeting](#com)            |                                              | 🌙 EOD                                        |                                           |
+| 18:15 - 18:30 |                                           | 🌐 [All-Community Meeting](#com)            |                                              |                                              |                                           |
+| 18:30 - 22:30 | 🌐 [Hackathon](#hackathon) (19:00 – 22:30)| 🌙 EOD                                      | 🌐 [Evening Reception](#reception) (18:30 – 21:20)|                                             |                                          |
 
 ---
 
@@ -93,7 +77,7 @@ TPAC [breakout sessions grid](https://www.w3.org/calendar/tpac2026/breakout-sess
 
 WebExtensions meeting: [WG and CG joint meeting](https://www.w3.org/events/meetings/857cc800-1383-4882-a86e-7b7239f967cc/).
 
-#### 👋 TPAC Welcome <a id="welcome"></a>
+#### 🌐 TPAC Welcome <a id="welcome"></a>
 
 - 📅 **Day:** Monday, October 26
 - 🕒 **Time:** 08:00 – 09:00
@@ -109,7 +93,7 @@ A welcome and general introduction to W3C and the event for anyone attending TPA
 - 🕒 **Time:** 15:30 – 16:15 (45 min)
 - 🚪 **Room:** Lansdowne Room (ground floor)
 
-Each browser vendor gives a short overview (about 15 minutes each) of the current state of extensions in their browser.
+Each browser vendor gives a short overview (about 15 minutes each) of what has happened with extensions in their browser over the past year.
 
 ---
 
@@ -121,9 +105,13 @@ Each browser vendor gives a short overview (about 15 minutes each) of the curren
 
 We've had some discussions in recent weeks about contributions from a couple of members to the spec. Review the progress on those items and discuss where to go next.
 
+Open pull requests: [PR 1110](https://github.com/w3c/webextensions/pull/1110) (Alarms API IDL), [PR 1123](https://github.com/w3c/webextensions/pull/1123) (background manifest key and background content), and [PR 1134](https://github.com/w3c/webextensions/pull/1134) (`icons` and `icon_variants`).
+
+Related inconsistencies: [1119](https://github.com/w3c/webextensions/issues/1119), [1122](https://github.com/w3c/webextensions/issues/1122), [1127](https://github.com/w3c/webextensions/issues/1127), [1136](https://github.com/w3c/webextensions/issues/1136).
+
 ---
 
-#### 🛠️ Hackathon <a id="hackathon"></a>
+#### 🌐 Hackathon <a id="hackathon"></a>
 
 - 📅 **Day:** Monday, October 26
 - 🕒 **Time:** 19:00 – 22:30
@@ -153,33 +141,23 @@ Discuss how extensions can add new permissions to an installed extension without
 
 Goal: go through the 1Password proposal in detail and identify major challenges and blockers.
 
-See [1032](https://github.com/w3c/webextensions/issues/1032) for a comparison of [798](https://github.com/w3c/webextensions/issues/798) and [883](https://github.com/w3c/webextensions/issues/883).
+See [1032](https://github.com/w3c/webextensions/issues/1032) for a comparison of [798](https://github.com/w3c/webextensions/issues/798) and [883](https://github.com/w3c/webextensions/pull/883), and [PR 1109](https://github.com/w3c/webextensions/pull/1109) for a narrower proposal (`deferrable_permissions` and `deferrable_host_permissions`).
 
 ---
 
 #### 🖼️ Sidebar API <a id="tu2"></a>
 
 - 📅 **Day:** Tuesday, October 27
-- 🕒 **Time:** 09:15 – 09:45 (30 min)
+- 🕒 **Time:** 09:15 – 10:00 (45 min)
 - 🚪 **Room:** Lansdowne Room (ground floor)
 
-Work on the unified sidebar API hasn't started yet. Align on direction and next steps.
+Work on the unified sidebar API hasn't started yet. Align on direction and next steps. Highlight the remaining inconsistencies between implementations and how to resolve them.
 
 See issues [128](https://github.com/w3c/webextensions/issues/128), [1080](https://github.com/w3c/webextensions/issues/1080), [1081](https://github.com/w3c/webextensions/issues/1081) for background.
 
 ---
 
-#### 🔍 Supports API <a id="tu3"></a>
-
-- 📅 **Day:** Tuesday, October 27
-- 🕒 **Time:** 09:45 – 10:00 (15 min)
-- 🚪 **Room:** Lansdowne Room (ground floor)
-
-Discuss adding a method like `browser.runtime.supports()`, similar to `CSS.supports()`, so extensions can check whether an API is supported. It could also cover related checks, such as which declarativeNetRequest rule features are supported.
-
----
-
-#### 👥 All-Community Meeting <a id="com"></a>
+#### 🌐 All-Community Meeting <a id="com"></a>
 
 - 📅 **Day:** Tuesday, October 27
 - 🕒 **Time:** 16:45 – 18:30
@@ -217,7 +195,7 @@ Goal: a shared list of extension use cases and requirements for WebMCP. For each
 
 ---
 
-#### 🎊 Evening Reception <a id="reception"></a>
+#### 🌐 Evening Reception <a id="reception"></a>
 
 - 📅 **Day:** Wednesday, October 28
 - 🕒 **Time:** 18:30 – 21:20
@@ -247,9 +225,9 @@ A grab-bag of cross-browser inconsistency issues from across the group. Goal: tu
 
 We'll start with whether APIs should reject unknown method properties and non-matching signatures.
 
-- Validation: [1115](https://github.com/w3c/webextensions/issues/1115), [1101](https://github.com/w3c/webextensions/issues/1101), [254](https://github.com/w3c/webextensions/issues/254)
+- Validation: [1115](https://github.com/w3c/webextensions/issues/1115), [1101](https://github.com/w3c/webextensions/issues/1101), [254](https://github.com/w3c/webextensions/issues/254), [1118](https://github.com/w3c/webextensions/issues/1118), [1124](https://github.com/w3c/webextensions/issues/1124), [1135](https://github.com/w3c/webextensions/issues/1135)
 - Menus: [1086](https://github.com/w3c/webextensions/issues/1086), [1088](https://github.com/w3c/webextensions/issues/1088), [1090](https://github.com/w3c/webextensions/issues/1090), [774](https://github.com/w3c/webextensions/issues/774)
-- Alarms: [1055](https://github.com/w3c/webextensions/issues/1055), [1107](https://github.com/w3c/webextensions/issues/1107), [422](https://github.com/w3c/webextensions/issues/422), [433](https://github.com/w3c/webextensions/issues/433)
+- Alarms: [1107](https://github.com/w3c/webextensions/issues/1107), [422](https://github.com/w3c/webextensions/issues/422), [433](https://github.com/w3c/webextensions/issues/433)
 - Other: [1056](https://github.com/w3c/webextensions/issues/1056), [1105](https://github.com/w3c/webextensions/issues/1105), [915](https://github.com/w3c/webextensions/issues/915), [787](https://github.com/w3c/webextensions/issues/787), [877](https://github.com/w3c/webextensions/issues/877), [273](https://github.com/w3c/webextensions/issues/273), [270](https://github.com/w3c/webextensions/issues/270), [40](https://github.com/w3c/webextensions/issues/40), [407](https://github.com/w3c/webextensions/issues/407), [426](https://github.com/w3c/webextensions/issues/426), [27](https://github.com/w3c/webextensions/issues/27), [498](https://github.com/w3c/webextensions/issues/498), [570](https://github.com/w3c/webextensions/issues/570)
 
 ---
@@ -288,40 +266,44 @@ See [1071](https://github.com/w3c/webextensions/issues/1071) for background.
 
 ---
 
-#### 🆕 Open Alfa <a id="th5"></a>
+#### 🔍 Supports API <a id="th5"></a>
 
 - 📅 **Day:** Thursday, October 29
 - 🕒 **Time:** 11:30 – 11:45 (15 min)
 - 🚪 **Room:** Room 6 (second floor)
 
-TBD. Available for topics that come up during the week.
+Discuss adding a method like `browser.runtime.supports()`, similar to `CSS.supports()`, so extensions can check whether an API is supported. It could also cover related checks, such as which declarativeNetRequest rule features are supported.
 
 ---
 
-#### 🆕 Open Bravo <a id="th6"></a>
+#### 🔐 Secure Cache <a id="th6"></a>
 
 - 📅 **Day:** Thursday, October 29
 - 🕒 **Time:** 11:45 – 12:30 (45 min)
 - 🚪 **Room:** Room 6 (second floor)
 
-TBD. Available for topics that come up during the week.
+Revisit the [secure cache proposal](https://github.com/simpleplaces/webextensions/blob/secure-key-cache-revamp/proposals/secure-cache.md), an update to the `browser.secureStorage` proposal ([issue 154](https://github.com/w3c/webextensions/issues/154)). It stores small amounts of sensitive data in platform key stores, with a time to live and no durability guarantees.
+
+The proposal was last discussed at the [London face to face](https://github.com/w3c/webextensions/blob/main/_minutes/2026-04-07-london-f2f.md#secure-storage-api). Review the current state of the proposal and agree on next steps.
 
 ---
 
-#### 🆕 Open Charlie <a id="th7"></a>
+#### 📝 DOM Autofill <a id="th7"></a>
 
 - 📅 **Day:** Thursday, October 29
-- 🕒 **Time:** 13:45 – 14:30 (45 min)
+- 🕒 **Time:** 13:45 – 14:15 (30 min)
 - 🚪 **Room:** Room 6 (second floor)
 
-TBD. Available for topics that come up during the week.
+Discuss [`dom.didPerformAutoFill()`](https://github.com/w3c/webextensions/issues/954), which lets an extension tell the browser it has already filled a field so the browser can avoid conflicting UI, for example by not offering to save the filled credentials or by applying autofill styling.
+
+Follows the [2026-09-24 WECG discussion](https://github.com/w3c/webextensions/blob/main/_minutes/2026-09-24-wecg.md).
 
 ---
 
-#### 🆕 Open Delta <a id="th8"></a>
+#### 🆕 Open Alfa <a id="th8"></a>
 
 - 📅 **Day:** Thursday, October 29
-- 🕒 **Time:** 14:30 – 15:00 (30 min)
+- 🕒 **Time:** 14:15 – 15:00 (45 min)
 - 🚪 **Room:** Room 6 (second floor)
 
 TBD. Available for topics that come up during the week.
@@ -348,37 +330,37 @@ Continue reviewing open GitHub issues and pull requests.
 
 ---
 
-#### 🆕 Open Echo <a id="f2"></a>
+#### 📡 Prefetch Activation Beacon <a id="f2"></a>
 
 - 📅 **Day:** Friday, October 30
 - 🕒 **Time:** 10:30 – 11:00 (30 min)
 - 🚪 **Room:** Leinster Suite (ground floor)
 
-TBD. Available for topics that come up during the week.
+Discuss how the [Prefetch Activation Beacon](https://github.com/explainers-by-googlers/prefetch-activation-beacon) interacts with extensions. The API is proposed as a reliable signal for the activation of prefetched pages, and extension filters are one source of lost signals. [Requested on issue 1072](https://github.com/w3c/webextensions/issues/1072#issuecomment-6310204997).
 
 ---
 
-#### 🆕 Open Foxtrot <a id="f3"></a>
+#### 📣 Developer Outreach <a id="f3"></a>
 
 - 📅 **Day:** Friday, October 30
-- 🕒 **Time:** 11:30 – 12:00 (30 min)
+- 🕒 **Time:** 11:30 – 12:15 (45 min)
+- 🚪 **Room:** Leinster Suite (ground floor)
+
+How can we better keep the extension development community informed about what is changing, why, and how to adapt? Today this is mostly left to individual browser vendors. Discuss current strategies and channels, how well they work, and where we could collaborate on shared resources. [Proposed on issue 1072](https://github.com/w3c/webextensions/issues/1072#issuecomment-6046784756).
+
+---
+
+#### 🆕 Open Bravo <a id="f4"></a>
+
+- 📅 **Day:** Friday, October 30
+- 🕒 **Time:** 12:15 – 12:45 (30 min)
 - 🚪 **Room:** Leinster Suite (ground floor)
 
 TBD. Available for topics that come up during the week.
 
 ---
 
-#### 🆕 Open Golf <a id="f4"></a>
-
-- 📅 **Day:** Friday, October 30
-- 🕒 **Time:** 12:00 – 12:45 (45 min)
-- 🚪 **Room:** Leinster Suite (ground floor)
-
-TBD. Available for topics that come up during the week.
-
----
-
-#### 🆕 Open Hotel <a id="f5"></a>
+#### 🆕 Open Charlie <a id="f5"></a>
 
 - 📅 **Day:** Friday, October 30
 - 🕒 **Time:** 14:00 – 14:45 (45 min)
@@ -404,4 +386,5 @@ Review decisions and action items from the week and agree on next steps.
 |:-----|:-------------|:------------|
 | Simeon Vincent | Invited expert | All week |
 | Kiara Rose | Apple | All week |
-
+| Timothy Hatcher | Apple | Virtual |
+| Ricky Mondello | Apple | All week |
