@@ -296,7 +296,7 @@ The proposal was last discussed at the [London face to face](https://github.com/
 
 Discuss [`dom.didPerformAutoFill()`](https://github.com/w3c/webextensions/issues/954), which lets an extension tell the browser it has already filled a field so the browser can avoid conflicting UI, for example by not offering to save the filled credentials or by applying autofill styling.
 
-Follows the [2026-09-24 WECG discussion](https://github.com/w3c/webextensions/blob/main/_minutes/2026-09-24-wecg.md).
+Follows the [2026-09-24 WECG discussion](https://github.com/w3c/webextensions/blob/main/_minutes/2026-09-24-wecg.md), and can also cover anything that comes up at Wednesday's [Autofill CG breakout](https://github.com/w3c/tpac2026-breakouts/issues/19).
 
 ---
 
@@ -388,3 +388,4 @@ Review decisions and action items from the week and agree on next steps.
 | Kiara Rose | Apple | All week |
 | Timothy Hatcher | Apple | Virtual |
 | Ricky Mondello | Apple | All week |
+
