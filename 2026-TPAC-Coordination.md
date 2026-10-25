@@ -241,7 +241,7 @@ We'll start with whether APIs should reject unknown method properties and non-ma
 - 🕒 **Time:** 09:45 – 10:30 (45 min)
 - 🚪 **Room:** Room 6 (second floor)
 
-Triage open GitHub issues and pull requests unrelated to Inconsistencies and the spec PRs, which are covered in their own sessions. Attendees nominate items in the first 5-10 minutes, then we work through them in the remaining time, with a maximum of about 3 minutes per topic as at the London face to face.
+Triage open GitHub issues and pull requests unrelated to Inconsistencies and the spec PRs, which are covered in their own sessions. Attendees nominate items in the first 5-10 minutes, then we work through them in the remaining time, with a maximum of about 3 minutes per topic.
 
 ---
 
