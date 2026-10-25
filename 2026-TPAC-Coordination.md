@@ -225,7 +225,7 @@ WebExtensions meeting: [WG and CG joint meeting](https://www.w3.org/events/meeti
 - 🕒 **Time:** 09:00 – 09:45 (45 min)
 - 🚪 **Room:** Room 6 (second floor)
 
-A grab-bag of cross-browser inconsistency issues from across the group. Goal: turn these into call-outs in the spec text.
+A grab-bag of cross-browser inconsistency issues from across the group. Goal: resolve these ahead of the spec text.
 
 We'll start with whether APIs should reject unknown method properties and non-matching signatures. Part 1 covers validation, menus and action; the remaining issues continue on Friday in [Part 2](#f5).
 
@@ -369,7 +369,7 @@ Two proposals for `runtime` contexts: [`runtime.Context.associatedTabId`](https:
 - 🕒 **Time:** 14:00 – 14:45 (45 min)
 - 🚪 **Room:** Leinster Suite (ground floor)
 
-Continues the Thursday Inconsistencies session. Goal: turn these into call-outs in the spec text. If Part 1 gets through the whole list, this slot is released as an open slot.
+Continues the Thursday Inconsistencies session. Goal: resolve these ahead of the spec text. If Part 1 gets through the whole list, this slot is released as an open slot.
 
 - Alarms: [1107](https://github.com/w3c/webextensions/issues/1107), [422](https://github.com/w3c/webextensions/issues/422), [433](https://github.com/w3c/webextensions/issues/433)
 - DNR: [372](https://github.com/w3c/webextensions/issues/372), [439](https://github.com/w3c/webextensions/issues/439)
