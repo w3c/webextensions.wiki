@@ -36,8 +36,8 @@ This page will be used to help coordinate the WebExtensions Community and Workin
 | 11:30 - 11:45 |                                           |                                             | 🚾 Break                                      | 🔍 [Supports API](#th5)                            | 📣 [Developer Outreach](#f3)                            |
 | 11:45 - 12:00 |                                           |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🔐 [Secure Cache](#th6)                     | 📣 [Developer Outreach](#f3)                            |
 | 12:00 - 12:15 |                                           | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🔐 [Secure Cache](#th6)                     | 📣 [Developer Outreach](#f3)                |
-| 12:15 - 12:30 |                                           | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🔐 [Secure Cache](#th6)                     | 🆕 [Open Bravo](#f4)          |
-| 12:30 - 12:45 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🍝 Lunch                                     | 🆕 [Open Bravo](#f4)          |
+| 12:15 - 12:30 |                                           | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🔐 [Secure Cache](#th6)                     | 🔗 [Runtime Context Proposals](#f4)          |
+| 12:30 - 12:45 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🍝 Lunch                                     | 🔗 [Runtime Context Proposals](#f4)          |
 | 12:45 - 13:00 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
 | 13:00 - 13:15 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
 | 13:15 - 13:30 | 🍕 Lunch                                  |                                             | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
@@ -355,13 +355,13 @@ How can we better keep the extension development community informed about what i
 
 ---
 
-#### 🆕 Open Bravo <a id="f4"></a>
+#### 🔗 Runtime Context Proposals <a id="f4"></a>
 
 - 📅 **Day:** Friday, October 30
 - 🕒 **Time:** 12:15 – 12:45 (30 min)
 - 🚪 **Room:** Leinster Suite (ground floor)
 
-TBD. Available for topics that come up during the week.
+Two proposals for `runtime` contexts: [`runtime.Context.associatedTabId`](https://github.com/w3c/webextensions/issues/1146) (1146) and [`runtime.getOwnContext()`](https://github.com/w3c/webextensions/issues/1147) (1147). Requested by Carlos on [issue 1072](https://github.com/w3c/webextensions/issues/1072).
 
 ---
 
