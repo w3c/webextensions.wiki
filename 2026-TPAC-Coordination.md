@@ -241,7 +241,7 @@ We'll start with whether APIs should reject unknown method properties and non-ma
 - 🕒 **Time:** 09:45 – 10:30 (45 min)
 - 🚪 **Room:** Room 6 (second floor)
 
-Review open GitHub issues and pull requests. New issues that are not clear inconsistencies, such as [1145](https://github.com/w3c/webextensions/issues/1145), are triaged here.
+Review open GitHub issues and pull requests.
 
 ---
 
