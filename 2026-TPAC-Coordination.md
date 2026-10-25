@@ -36,17 +36,17 @@ This page will be used to help coordinate the WebExtensions Community and Workin
 | 11:30 - 11:45 |                                           |                                             | 🚾 Break                                      | 🔍 [Supports API](#th5)                            | 📣 [Developer Outreach](#f3)                            |
 | 11:45 - 12:00 |                                           |                                             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🔐 [Secure Cache](#th6)                     | 📣 [Developer Outreach](#f3)                            |
 | 12:00 - 12:15 |                                           | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🔐 [Secure Cache](#th6)                     | 📣 [Developer Outreach](#f3)                |
-| 12:15 - 12:30 |                                           | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🔐 [Secure Cache](#th6)                     | 🔧 [Dashlane MV3 Feedback](#f4)          |
-| 12:30 - 12:45 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🍝 Lunch                                     | 🔧 [Dashlane MV3 Feedback](#f4)          |
+| 12:15 - 12:30 |                                           | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🔐 [Secure Cache](#th6)                     | 🆕 [Open Bravo](#f4)          |
+| 12:30 - 12:45 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🍝 Lunch                                     | 🆕 [Open Bravo](#f4)          |
 | 12:45 - 13:00 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
 | 13:00 - 13:15 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
 | 13:15 - 13:30 | 🍕 Lunch                                  |                                             | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
 | 13:30 - 13:45 | 🍕 Lunch                                  |                                             | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
 | 13:45 - 14:00 |                                           |                                             | 🍜 Lunch                                     | 📝 [DOM Autofill](#th7)                            | 🥪 Lunch                                  |
 | 14:00 - 14:15 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 📝 [DOM Autofill](#th7)                            | 🆕 [Open Charlie](#f5)                           |
-| 14:15 - 14:30 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🆕 [Open Alfa](#th8)                               | 🆕 [Open Charlie](#f5)                           |
-| 14:30 - 14:45 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🆕 [Open Alfa](#th8)                            | 🆕 [Open Charlie](#f5)                           |
-| 14:45 - 15:00 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🆕 [Open Alfa](#th8)                            | 🏁 [Wrap-up](#f6)                            |
+| 14:15 - 14:30 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🔧 [Dashlane MV3 Feedback](#th8)                               | 🆕 [Open Charlie](#f5)                           |
+| 14:30 - 14:45 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🔧 [Dashlane MV3 Feedback](#th8)                            | 🆕 [Open Charlie](#f5)                           |
+| 14:45 - 15:00 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🔧 [Dashlane MV3 Feedback](#th8)                            | 🏁 [Wrap-up](#f6)                            |
 | 15:00 - 15:15 | 🚾 Break                                  | 🚾 Break                                    | 🚾 Break                                      | 🚾 Break                                     | 🏁 [Wrap-up](#f6)                            |
 | 15:15 - 15:30 | 🚾 Break                                  | 🚾 Break                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    | 🚾 Break                                     | 🏁 [Wrap-up](#f6)                            |
 | 15:30 - 15:45 | 🧭 [State of the Browsers](#m1)             | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261027) | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    |                                              | 🚾 Break                                  |
@@ -109,6 +109,8 @@ Open pull requests: [PR 1110](https://github.com/w3c/webextensions/pull/1110) (A
 
 Related inconsistencies: [1119](https://github.com/w3c/webextensions/issues/1119), [1122](https://github.com/w3c/webextensions/issues/1122), [1127](https://github.com/w3c/webextensions/issues/1127), [1136](https://github.com/w3c/webextensions/issues/1136), [949](https://github.com/w3c/webextensions/issues/949), [785](https://github.com/w3c/webextensions/issues/785).
 
+Open questions on [PR 1134](https://github.com/w3c/webextensions/pull/1134): whether to support non-square size keys such as `16x16`, and whether to follow the [parent `darkmode` member](https://github.com/w3c/manifest/pull/1205) used by the Web Applications WG. See [Carlos's comment](https://github.com/w3c/webextensions/pull/1134#issuecomment-6398386953).
+
 ---
 
 #### 🌐 Hackathon <a id="hackathon"></a>
@@ -153,7 +155,7 @@ See [1032](https://github.com/w3c/webextensions/issues/1032) for a comparison of
 
 Work on the unified sidebar API hasn't started yet. Align on direction and next steps. Highlight the remaining inconsistencies between implementations and how to resolve them.
 
-See issues [128](https://github.com/w3c/webextensions/issues/128), [1080](https://github.com/w3c/webextensions/issues/1080), [1081](https://github.com/w3c/webextensions/issues/1081) for background. Also [1126](https://github.com/w3c/webextensions/issues/1126) (configure and determine action click behavior).
+See issues [128](https://github.com/w3c/webextensions/issues/128), [1080](https://github.com/w3c/webextensions/issues/1080), [1081](https://github.com/w3c/webextensions/issues/1081) for background. Also [1126](https://github.com/w3c/webextensions/issues/1126) (configure and determine action click behavior). Carlos posted an [overview of discussion points](https://github.com/w3c/webextensions/issues/128#issuecomment-6399339421) to walk through.
 
 See https://github.com/w3c/webextensions/issues/128#issuecomment-6399339421 for the starting list of sidebar issues to discuss and agree on.
 
@@ -227,11 +229,11 @@ A grab-bag of cross-browser inconsistency issues from across the group. Goal: tu
 
 We'll start with whether APIs should reject unknown method properties and non-matching signatures.
 
-- Validation: [1115](https://github.com/w3c/webextensions/issues/1115), [1101](https://github.com/w3c/webextensions/issues/1101), [254](https://github.com/w3c/webextensions/issues/254), [1118](https://github.com/w3c/webextensions/issues/1118), [1124](https://github.com/w3c/webextensions/issues/1124), [1135](https://github.com/w3c/webextensions/issues/1135), [1138](https://github.com/w3c/webextensions/issues/1138)
+- Validation: [1115](https://github.com/w3c/webextensions/issues/1115), [1101](https://github.com/w3c/webextensions/issues/1101), [254](https://github.com/w3c/webextensions/issues/254), [1124](https://github.com/w3c/webextensions/issues/1124), [1138](https://github.com/w3c/webextensions/issues/1138)
 - Menus: [1086](https://github.com/w3c/webextensions/issues/1086), [1088](https://github.com/w3c/webextensions/issues/1088), [1090](https://github.com/w3c/webextensions/issues/1090), [774](https://github.com/w3c/webextensions/issues/774), [1116](https://github.com/w3c/webextensions/issues/1116)
 - Action: [1142](https://github.com/w3c/webextensions/issues/1142), [1143](https://github.com/w3c/webextensions/issues/1143)
 - Alarms: [1107](https://github.com/w3c/webextensions/issues/1107), [422](https://github.com/w3c/webextensions/issues/422), [433](https://github.com/w3c/webextensions/issues/433)
-- Other: [1056](https://github.com/w3c/webextensions/issues/1056), [1105](https://github.com/w3c/webextensions/issues/1105), [915](https://github.com/w3c/webextensions/issues/915), [787](https://github.com/w3c/webextensions/issues/787), [877](https://github.com/w3c/webextensions/issues/877), [273](https://github.com/w3c/webextensions/issues/273), [270](https://github.com/w3c/webextensions/issues/270), [40](https://github.com/w3c/webextensions/issues/40), [407](https://github.com/w3c/webextensions/issues/407), [426](https://github.com/w3c/webextensions/issues/426), [27](https://github.com/w3c/webextensions/issues/27), [498](https://github.com/w3c/webextensions/issues/498), [570](https://github.com/w3c/webextensions/issues/570), [511](https://github.com/w3c/webextensions/issues/511), [1120](https://github.com/w3c/webextensions/issues/1120), [1128](https://github.com/w3c/webextensions/issues/1128)
+- Other: [1105](https://github.com/w3c/webextensions/issues/1105), [915](https://github.com/w3c/webextensions/issues/915), [787](https://github.com/w3c/webextensions/issues/787), [877](https://github.com/w3c/webextensions/issues/877), [273](https://github.com/w3c/webextensions/issues/273), [270](https://github.com/w3c/webextensions/issues/270), [40](https://github.com/w3c/webextensions/issues/40), [407](https://github.com/w3c/webextensions/issues/407), [426](https://github.com/w3c/webextensions/issues/426), [27](https://github.com/w3c/webextensions/issues/27), [498](https://github.com/w3c/webextensions/issues/498), [807](https://github.com/w3c/webextensions/issues/807), [570](https://github.com/w3c/webextensions/issues/570), [511](https://github.com/w3c/webextensions/issues/511), [1120](https://github.com/w3c/webextensions/issues/1120)
 
 ---
 
@@ -303,13 +305,13 @@ Follows the [2026-09-24 WECG discussion](https://github.com/w3c/webextensions/bl
 
 ---
 
-#### 🆕 Open Alfa <a id="th8"></a>
+#### 🔧 Dashlane MV3 Feedback <a id="th8"></a>
 
 - 📅 **Day:** Thursday, October 29
 - 🕒 **Time:** 14:15 – 15:00 (45 min)
 - 🚪 **Room:** Room 6 (second floor)
 
-TBD. Available for topics that come up during the week.
+Dashlane's experience with Manifest V3 background execution, mostly on Chromium: the cost of waking a service worker and the lack of other contexts to move work to. Discuss where the platform could help and which parts are browser bugs versus API design. See [1144](https://github.com/w3c/webextensions/issues/1144), and the related [72](https://github.com/w3c/webextensions/issues/72) and [416](https://github.com/w3c/webextensions/issues/416).
 
 ---
 
@@ -353,13 +355,13 @@ How can we better keep the extension development community informed about what i
 
 ---
 
-#### 🔧 Dashlane MV3 Feedback <a id="f4"></a>
+#### 🆕 Open Bravo <a id="f4"></a>
 
 - 📅 **Day:** Friday, October 30
 - 🕒 **Time:** 12:15 – 12:45 (30 min)
 - 🚪 **Room:** Leinster Suite (ground floor)
 
-Dashlane's experience with Manifest V3 background execution, mostly on Chromium: the cost of waking a service worker and the lack of other contexts to move work to. Discuss where the platform could help and which parts are browser bugs versus API design. See [1144](https://github.com/w3c/webextensions/issues/1144), and the related [72](https://github.com/w3c/webextensions/issues/72) and [416](https://github.com/w3c/webextensions/issues/416).
+TBD. Available for topics that come up during the week.
 
 ---
 
