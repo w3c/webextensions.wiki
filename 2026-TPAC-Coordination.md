@@ -155,6 +155,8 @@ Work on the unified sidebar API hasn't started yet. Align on direction and next 
 
 See issues [128](https://github.com/w3c/webextensions/issues/128), [1080](https://github.com/w3c/webextensions/issues/1080), [1081](https://github.com/w3c/webextensions/issues/1081) for background. Also [1126](https://github.com/w3c/webextensions/issues/1126) (configure and determine action click behavior).
 
+See https://github.com/w3c/webextensions/issues/128#issuecomment-6399339421 for the starting list of sidebar issues to discuss and agree on.
+
 ---
 
 #### 🌐 All-Community Meeting <a id="com"></a>
