@@ -23,9 +23,9 @@ This page will be used to help coordinate the WebExtensions Community and Workin
 | 08:15 - 08:30 | 🌐 [TPAC Welcome](#welcome)               |                                             | ®️ Registration Opens                         | ®️ Registration Opens                         |                                           |
 | 08:30 - 08:45 | 🌐 [TPAC Welcome](#welcome)               | 🔑 [Deferred Permissions](#tu1)             |                                              |                                              | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261030)                       |
 | 08:45 - 09:00 | 🌐 [TPAC Welcome](#welcome)               | 🔑 [Deferred Permissions](#tu1)             |                                              |                                              | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261030)                       |
-| 09:00 - 09:15 |                                           | 🔑 [Deferred Permissions](#tu1)             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🧩 [Inconsistencies](#th1)                   | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261030)                       |
-| 09:15 - 09:30 |                                           | 🖼️ [Sidebar API](#tu2)                     | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🧩 [Inconsistencies](#th1)                   | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261030)                       |
-| 09:30 - 09:45 |                                           | 🖼️ [Sidebar API](#tu2)                     | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🧩 [Inconsistencies](#th1)                   |                                           |
+| 09:00 - 09:15 |                                           | 🔑 [Deferred Permissions](#tu1)             | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🧩 [Inconsistencies #1](#th1)                   | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261030)                       |
+| 09:15 - 09:30 |                                           | 🖼️ [Sidebar API](#tu2)                     | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🧩 [Inconsistencies #1](#th1)                   | 🌐 [TPAC Breakout Sessions](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261030)                       |
+| 09:30 - 09:45 |                                           | 🖼️ [Sidebar API](#tu2)                     | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🧩 [Inconsistencies #1](#th1)                   |                                           |
 | 09:45 - 10:00 |                                           | 🖼️ [Sidebar API](#tu2)                     | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                  | 🪲 [Bug Triage #1](#th2)                     | 📡 [Prefetch Activation Beacon](#f1)               |
 | 10:00 - 10:15 |                                           | 🚾 Break                                    | 🚾 Break                                     | 🪲 [Bug Triage #1](#th2)                     | 📡 [Prefetch Activation Beacon](#f1)               |
 | 10:15 - 10:30 |                                           | 🚾 Break                                    | 🚾 Break                                     | 🪲 [Bug Triage #1](#th2)                     | 🪲 [Bug Triage #2](#f2)                            |
@@ -43,9 +43,9 @@ This page will be used to help coordinate the WebExtensions Community and Workin
 | 13:15 - 13:30 | 🍕 Lunch                                  |                                             | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
 | 13:30 - 13:45 | 🍕 Lunch                                  |                                             | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
 | 13:45 - 14:00 |                                           |                                             | 🍜 Lunch                                     | 📝 [DOM Autofill](#th7)                            | 🥪 Lunch                                  |
-| 14:00 - 14:15 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 📝 [DOM Autofill](#th7)                            | 🧩 [Inconsistencies, Part 2](#f5)                           |
-| 14:15 - 14:30 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🔧 [Dashlane MV3 Feedback](#th8)                               | 🧩 [Inconsistencies, Part 2](#f5)                           |
-| 14:30 - 14:45 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🔧 [Dashlane MV3 Feedback](#th8)                            | 🧩 [Inconsistencies, Part 2](#f5)                           |
+| 14:00 - 14:15 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 📝 [DOM Autofill](#th7)                            | 🧩 [Inconsistencies #2](#f5)                           |
+| 14:15 - 14:30 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🔧 [Dashlane MV3 Feedback](#th8)                               | 🧩 [Inconsistencies #2](#f5)                           |
+| 14:30 - 14:45 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🔧 [Dashlane MV3 Feedback](#th8)                            | 🧩 [Inconsistencies #2](#f5)                           |
 | 14:45 - 15:00 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🔧 [Dashlane MV3 Feedback](#th8)                            | 🏁 [Wrap-up](#f6)                            |
 | 15:00 - 15:15 | 🚾 Break                                  | 🚾 Break                                    | 🚾 Break                                      | 🚾 Break                                     | 🏁 [Wrap-up](#f6)                            |
 | 15:15 - 15:30 | 🚾 Break                                  | 🚾 Break                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                    | 🚾 Break                                     | 🏁 [Wrap-up](#f6)                            |
@@ -219,7 +219,7 @@ TPAC [breakout sessions grid](https://www.w3.org/calendar/tpac2026/breakout-sess
 
 WebExtensions meeting: [WG and CG joint meeting](https://www.w3.org/events/meetings/0620ccbb-e491-49b6-a557-4bcc1a37f87e/).
 
-#### 🧩 Inconsistencies <a id="th1"></a>
+#### 🧩 Inconsistencies #1 <a id="th1"></a>
 
 - 📅 **Day:** Thursday, October 29
 - 🕒 **Time:** 09:00 – 09:45 (45 min)
@@ -227,7 +227,7 @@ WebExtensions meeting: [WG and CG joint meeting](https://www.w3.org/events/meeti
 
 A grab-bag of cross-browser inconsistency issues from across the group. Goal: resolve these ahead of the spec text.
 
-We'll start with whether APIs should reject unknown method properties and non-matching signatures. Part 1 covers validation, menus and action; the remaining issues continue on Friday in [Part 2](#f5).
+We'll start with whether APIs should reject unknown method properties and non-matching signatures. This session covers validation, menus and action; the remaining issues continue on Friday in [Inconsistencies #2](#f5).
 
 - Validation: [1115](https://github.com/w3c/webextensions/issues/1115), [1101](https://github.com/w3c/webextensions/issues/1101), [254](https://github.com/w3c/webextensions/issues/254), [1124](https://github.com/w3c/webextensions/issues/1124), [1138](https://github.com/w3c/webextensions/issues/1138)
 - Menus: [1086](https://github.com/w3c/webextensions/issues/1086), [1088](https://github.com/w3c/webextensions/issues/1088), [1090](https://github.com/w3c/webextensions/issues/1090), [774](https://github.com/w3c/webextensions/issues/774), [1116](https://github.com/w3c/webextensions/issues/1116)
@@ -339,7 +339,7 @@ Discuss how the [Prefetch Activation Beacon](https://github.com/explainers-by-go
 - 🕒 **Time:** 10:15 – 11:00 (45 min)
 - 🚪 **Room:** Leinster Suite (ground floor)
 
-Continue the list from Bug Triage #1, with the same scope. Late nominations are welcome in the first few minutes.
+Same scope and format as Bug Triage #1. Attendees nominate items in the first 5-10 minutes, in addition to any carryover from #1 that we ran out of time for.
 
 ---
 
@@ -363,13 +363,13 @@ Two proposals for `runtime` contexts: [`runtime.Context.associatedTabId`](https:
 
 ---
 
-#### 🧩 Inconsistencies, Part 2 <a id="f5"></a>
+#### 🧩 Inconsistencies #2 <a id="f5"></a>
 
 - 📅 **Day:** Friday, October 30
 - 🕒 **Time:** 14:00 – 14:45 (45 min)
 - 🚪 **Room:** Leinster Suite (ground floor)
 
-Continues the Thursday Inconsistencies session. Goal: resolve these ahead of the spec text. If Part 1 gets through the whole list, this slot is released as an open slot.
+Continues [Inconsistencies #1](#th1) from Thursday. Goal: resolve these ahead of the spec text. If #1 gets through the whole list, this slot is released as an open slot.
 
 - Alarms: [1107](https://github.com/w3c/webextensions/issues/1107), [422](https://github.com/w3c/webextensions/issues/422), [433](https://github.com/w3c/webextensions/issues/433)
 - DNR: [372](https://github.com/w3c/webextensions/issues/372), [439](https://github.com/w3c/webextensions/issues/439)
