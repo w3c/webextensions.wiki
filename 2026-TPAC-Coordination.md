@@ -241,7 +241,7 @@ We'll start with whether APIs should reject unknown method properties and non-ma
 - 🕒 **Time:** 09:45 – 10:30 (45 min)
 - 🚪 **Room:** Room 6 (second floor)
 
-Review open GitHub issues and pull requests.
+Triage open GitHub issues and pull requests unrelated to Inconsistencies and the spec PRs, which are covered in their own sessions. Attendees nominate items in the first 5-10 minutes, then we work through them in the remaining time, with a maximum of about 3 minutes per topic as at the London face to face.
 
 ---
 
@@ -339,7 +339,7 @@ Discuss how the [Prefetch Activation Beacon](https://github.com/explainers-by-go
 - 🕒 **Time:** 10:15 – 11:00 (45 min)
 - 🚪 **Room:** Leinster Suite (ground floor)
 
-Continue reviewing open GitHub issues and pull requests.
+Continue the list from Bug Triage #1, with the same scope. Late nominations are welcome in the first few minutes.
 
 ---
 
