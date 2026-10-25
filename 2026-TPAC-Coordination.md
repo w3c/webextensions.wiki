@@ -225,7 +225,7 @@ WebExtensions meeting: [WG and CG joint meeting](https://www.w3.org/events/meeti
 - 🕒 **Time:** 09:00 – 09:45 (45 min)
 - 🚪 **Room:** Room 6 (second floor)
 
-A grab-bag of cross-browser inconsistency issues from across the group. Goal: resolve these ahead of the spec text.
+A grab-bag of cross-browser inconsistency issues. Goal: resolve these ahead of the spec text.
 
 We'll start with whether APIs should reject unknown method properties and non-matching signatures. This session covers validation, menus and action; the remaining issues continue on Friday in [Inconsistencies #2](#f5).
 
