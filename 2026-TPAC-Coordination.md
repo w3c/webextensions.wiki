@@ -8,7 +8,7 @@ This page will be used to help coordinate the WebExtensions Community and Workin
 
 ## Other links
 
-* Notes document (TBD)
+* [Notes document](https://docs.google.com/document/d/1cJeAIZ_DQbZ3A3DWwPfIdE5uJuE52eY8d0O2TjHzCt0/edit?tab=t.0)
 
 ---
 
@@ -397,4 +397,7 @@ Review decisions and action items from the week and agree on next steps.
 | Kiara Rose | Apple | All week |
 | Timothy Hatcher | Apple | Virtual |
 | Ricky Mondello | Apple | All week |
+| Rob Wu | Mozilla | All week |
+
+(this table is incomplete; see meeting minutes for actual attendees)
 
