@@ -40,9 +40,9 @@ This page will be used to help coordinate the WebExtensions Community and Workin
 | 12:30 - 12:45 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🌐 [TPAC Workshops and Breakout Sessions](https://www.w3.org/calendar/tpac2026/grid/#d20261028)                   | 🍝 Lunch                                     | 🔗 [Runtime Context Proposals](#f4)          |
 | 12:45 - 13:00 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
 | 13:00 - 13:15 | 🍕 Lunch                                  | 🥙 Lunch                                    | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
-| 13:15 - 13:30 | 🍕 Lunch                                  | 🔗 [WebML / WebExtensions joint session](#tu3) | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
-| 13:30 - 13:45 | 🍕 Lunch                                  | 🔗 [WebML / WebExtensions joint session](#tu3) | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
-| 13:45 - 14:00 |                                           | 🔗 [WebML / WebExtensions joint session](#tu3) | 🍜 Lunch                                     | 📝 [DOM Autofill](#th7)                            | 🥪 Lunch                                  |
+| 13:15 - 13:30 | 🍕 Lunch                                  | 🔗 [WebML / WebExtensions Joint Session](#tu3) | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
+| 13:30 - 13:45 | 🍕 Lunch                                  | 🔗 [WebML / WebExtensions Joint Session](#tu3) | 🍜 Lunch                                     | 🍝 Lunch                                     | 🥪 Lunch                                  |
+| 13:45 - 14:00 |                                           | 🔗 [WebML / WebExtensions Joint Session](#tu3) | 🍜 Lunch                                     | 📝 [DOM Autofill](#th7)                            | 🥪 Lunch                                  |
 | 14:00 - 14:15 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 📝 [DOM Autofill](#th7)                            | 🧩 [Inconsistencies #2](#f5)                           |
 | 14:15 - 14:30 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🔧 [Dashlane MV3 Feedback](#th8)                               | 🧩 [Inconsistencies #2](#f5)                           |
 | 14:30 - 14:45 |                                           |                                             | 🔵 [WebMCP in WebExtensions](#b4)                            | 🔧 [Dashlane MV3 Feedback](#th8)                            | 🧩 [Inconsistencies #2](#f5)                           |
@@ -161,7 +161,7 @@ See https://github.com/w3c/webextensions/issues/128#issuecomment-6399339421 for 
 
 ---
 
-#### 🖼️ WebML / WebExtensions joint session <a id="tu3"></a>
+#### 🖼️ WebML / WebExtensions Joint Session <a id="tu3"></a>
 
 - 📅 **Day:** Tuesday, October 27
 - 🕒 **Time:** 13:15 – 14:00 (45 min)
@@ -213,7 +213,7 @@ The session will collect requirements from extension developers and browser vend
 
 Goal: a shared list of extension use cases and requirements for WebMCP. For each item, identify whether it belongs in the WebMCP specification, the WebExtensions specification, or both, and identify owners for follow-up issues.
 
-**See also:** [WebML / WebExtensions joint session](#tu3)
+**See also:** [WebML / WebExtensions Joint Session](#tu3)
 
 ---
 
