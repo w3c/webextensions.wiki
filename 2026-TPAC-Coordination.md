@@ -109,7 +109,7 @@ Open pull requests: [PR 1110](https://github.com/w3c/webextensions/pull/1110) (A
 
 Related inconsistencies: [1119](https://github.com/w3c/webextensions/issues/1119), [1122](https://github.com/w3c/webextensions/issues/1122), [1127](https://github.com/w3c/webextensions/issues/1127), [1136](https://github.com/w3c/webextensions/issues/1136), [949](https://github.com/w3c/webextensions/issues/949), [785](https://github.com/w3c/webextensions/issues/785).
 
-Open questions on [PR 1134](https://github.com/w3c/webextensions/pull/1134): whether to support non-square size keys such as `16x16`, and whether to follow the [parent `darkmode` member](https://github.com/w3c/manifest/pull/1205) used by the Web Applications WG. See [Carlos's comment](https://github.com/w3c/webextensions/pull/1134#issuecomment-6398386953).
+Open questions on [PR 1134](https://github.com/w3c/webextensions/pull/1134): `any` priority, whether to support non-square size keys such as `16x16`, and keep track of Web Applications WG decisions on dark mode icons (like potentially using a parent `darkmode` member](https://github.com/w3c/manifest/pull/1205). See [Carlos's comment](https://github.com/w3c/webextensions/pull/1134#issuecomment-6398386953).
 
 ---
 
