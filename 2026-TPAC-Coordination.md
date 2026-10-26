@@ -277,6 +277,8 @@ See [1071](https://github.com/w3c/webextensions/issues/1071) for background.
 
 Discuss adding a method like `browser.runtime.supports()`, similar to `CSS.supports()`, so extensions can check whether an API is supported. It could also cover related checks, such as which declarativeNetRequest rule features are supported.
 
+Issue: https://github.com/w3c/webextensions/issues/1151
+
 ---
 
 #### 🔐 Secure Cache <a id="th6"></a>
