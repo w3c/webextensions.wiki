@@ -105,7 +105,7 @@ Each browser vendor gives a short overview (about 10 minutes each) of what has h
 
 We've had some discussions in recent weeks about contributions from a couple of members to the spec. Review the progress on those items and discuss where to go next.
 
-Open pull requests: [PR 1110](https://github.com/w3c/webextensions/pull/1110) (Alarms API IDL), [PR 1123](https://github.com/w3c/webextensions/pull/1123) (background manifest key and background content), [PR 1134](https://github.com/w3c/webextensions/pull/1134) (`icons` and `icon_variants`), and [PR 1137](https://github.com/w3c/webextensions/pull/1137) (Bikeshed conventions for IDs and links).
+Open pull requests: [PR 1110](https://github.com/w3c/webextensions/pull/1110) (Alarms API IDL), [PR 1123](https://github.com/w3c/webextensions/pull/1123) (background manifest key and background content), [PR 1134](https://github.com/w3c/webextensions/pull/1134) (`icons` and `icon_variants`), [PR 1137](https://github.com/w3c/webextensions/pull/1137) (Bikeshed conventions for IDs and links), and [PR 1152](https://github.com/w3c/webextensions/pull/1152) (`activeTab` permission).
 
 Related inconsistencies: [1119](https://github.com/w3c/webextensions/issues/1119), [1122](https://github.com/w3c/webextensions/issues/1122), [1127](https://github.com/w3c/webextensions/issues/1127), [1136](https://github.com/w3c/webextensions/issues/1136), [949](https://github.com/w3c/webextensions/issues/949), [785](https://github.com/w3c/webextensions/issues/785).
 
