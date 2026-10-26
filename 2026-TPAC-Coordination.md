@@ -107,8 +107,6 @@ We've had some discussions in recent weeks about contributions from a couple of 
 
 Open pull requests: [PR 1110](https://github.com/w3c/webextensions/pull/1110) (Alarms API IDL), [PR 1123](https://github.com/w3c/webextensions/pull/1123) (background manifest key and background content), [PR 1134](https://github.com/w3c/webextensions/pull/1134) (`icons` and `icon_variants`), [PR 1137](https://github.com/w3c/webextensions/pull/1137) (Bikeshed conventions for IDs and links), and [PR 1152](https://github.com/w3c/webextensions/pull/1152) (`activeTab` permission).
 
-Related inconsistencies: [1119](https://github.com/w3c/webextensions/issues/1119), [1122](https://github.com/w3c/webextensions/issues/1122), [1127](https://github.com/w3c/webextensions/issues/1127), [1136](https://github.com/w3c/webextensions/issues/1136), [949](https://github.com/w3c/webextensions/issues/949), [785](https://github.com/w3c/webextensions/issues/785).
-
 Open questions on [PR 1134](https://github.com/w3c/webextensions/pull/1134): `any` priority, whether to support non-square size keys such as `16x16`, and keep track of Web Applications WG decisions on dark mode icons (like potentially using a parent `darkmode` member](https://github.com/w3c/manifest/pull/1205). See [Carlos's comment](https://github.com/w3c/webextensions/pull/1134#issuecomment-6398386953).
 
 ---
@@ -245,11 +243,13 @@ WebExtensions meeting: [WG and CG joint meeting](https://www.w3.org/events/meeti
 
 A grab-bag of cross-browser inconsistency issues. Goal: resolve these ahead of the spec text.
 
-We'll start with whether APIs should reject unknown method properties and non-matching signatures. This session covers validation, menus and action; the remaining issues continue on Friday in [Inconsistencies #2](#f5).
+We'll start with whether APIs should reject unknown method properties and non-matching signatures. This session covers validation, menus, action, icons and background; the remaining issues continue on Friday in [Inconsistencies #2](#f5). Maximum of 2 minutes per issue so we get through the whole list.
 
 - Validation: [1115](https://github.com/w3c/webextensions/issues/1115), [1101](https://github.com/w3c/webextensions/issues/1101), [254](https://github.com/w3c/webextensions/issues/254), [1124](https://github.com/w3c/webextensions/issues/1124), [1138](https://github.com/w3c/webextensions/issues/1138)
 - Menus: [1086](https://github.com/w3c/webextensions/issues/1086), [1088](https://github.com/w3c/webextensions/issues/1088), [1090](https://github.com/w3c/webextensions/issues/1090), [774](https://github.com/w3c/webextensions/issues/774), [1116](https://github.com/w3c/webextensions/issues/1116)
-- Action: [1142](https://github.com/w3c/webextensions/issues/1142), [1143](https://github.com/w3c/webextensions/issues/1143)
+- Action: [1142](https://github.com/w3c/webextensions/issues/1142), [1143](https://github.com/w3c/webextensions/issues/1143), [1122](https://github.com/w3c/webextensions/issues/1122)
+- Icons: [1119](https://github.com/w3c/webextensions/issues/1119), [1136](https://github.com/w3c/webextensions/issues/1136), [949](https://github.com/w3c/webextensions/issues/949)
+- Background: [1127](https://github.com/w3c/webextensions/issues/1127), [785](https://github.com/w3c/webextensions/issues/785)
 
 ---
 
@@ -389,7 +389,7 @@ Two proposals for `runtime` contexts: [`runtime.Context.associatedTabId`](https:
 - 🕒 **Time:** 14:00 – 14:45 (45 min)
 - 🚪 **Room:** Leinster Suite (ground floor)
 
-Continues [Inconsistencies #1](#th1) from Thursday. Goal: resolve these ahead of the spec text. If #1 gets through the whole list, this slot is released as an open slot.
+Continues [Inconsistencies #1](#th1) from Thursday. Goal: resolve these ahead of the spec text. Maximum of 2 minutes per issue so we get through the whole list. If #1 gets through the whole list, this slot is released as an open slot.
 
 - Alarms: [1107](https://github.com/w3c/webextensions/issues/1107), [422](https://github.com/w3c/webextensions/issues/422), [433](https://github.com/w3c/webextensions/issues/433)
 - DNR: [372](https://github.com/w3c/webextensions/issues/372), [439](https://github.com/w3c/webextensions/issues/439)
