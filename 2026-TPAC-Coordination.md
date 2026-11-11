@@ -8,7 +8,7 @@ This page will be used to help coordinate the WebExtensions Community and Workin
 
 ## Other links
 
-* [Notes document](https://docs.google.com/document/d/1cJeAIZ_DQbZ3A3DWwPfIdE5uJuE52eY8d0O2TjHzCt0/edit?tab=t.0)
+* [Notes document](https://docs.google.com/document/d/1cJeAIZ_DQbZ3A3DWwPfIdE5uJuE52eY8d0O2TjHzCt0/edit?tab=t.0) (published at https://github.com/w3c/webextensions/pull/1188)
 
 ---
 
